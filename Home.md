@@ -1,3 +1,9 @@
+Kindly note that having a shower 🚿 is based on need. We are not ROBOTS 👾 🤖 mate 😇.
+
+If you're sick 🤢 🤒 🤕 🤧. Just inform your workplace via messaging like SMS or a message over an email or something like that to avoid over injure yourself or infect others, so you can heal in a good way and re-start working effectively. 
+
+***
+
 ![1](https://user-images.githubusercontent.com/17825804/215682908-5c221a5b-23d6-494e-8fca-8cf29c82b81a.jpg)
 
 ![Cleaning-And-Personal-Hygiene-In-The-Workplace-image](https://user-images.githubusercontent.com/17825804/215682955-17626c56-6e7c-4b1b-ab1c-e0f43e52c0e1.jpg)

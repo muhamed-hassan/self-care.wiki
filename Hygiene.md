@@ -1,3 +1,5 @@
 # Suggested Readings:
 
-1. [Hygiene (unicef)](https://www.unicef.org/wash/hygiene) 
+* [Hygiene (unicef)](https://www.unicef.org/wash/hygiene) 
+
+* [personal-hygiene](https://www.encyclopedia.com/caregiving/encyclopedias-almanacs-transcripts-and-maps/personal-hygiene)

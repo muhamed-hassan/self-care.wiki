@@ -1,6 +1,6 @@
 # Suggested Readings:
 
-* [How to => Personal-Hygiene](https://www.wikihow.com/Category:Personal-Hygiene)
+* [Collections of useful "How to" articles regarding personal hygiene](https://www.wikihow.com/Category:Personal-Hygiene)
 
 * [Hygiene (unicef)](https://www.unicef.org/wash/hygiene) 
 

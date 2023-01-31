@@ -14,6 +14,8 @@ Balanced routine example:
   - [Exercise](https://en.wikipedia.org/wiki/Exercise) 
   - [Physical fitness](https://en.wikipedia.org/wiki/Physical_fitness)
 
+***
+
 [Nutritioning](https://en.wikipedia.org/wiki/Nutrition) tips on exercise day: 
 
 * Nice to have a look at [`Human digestive system`](https://en.wikipedia.org/wiki/Human_digestive_system)

@@ -2,6 +2,6 @@ Civilized people ✅ 💯 uses this method because people are not available (24 
 
 ***
 
-### [Wrong Habit](https://en.wikipedia.org/wiki/Immature_personality_disorder) ☠:
+### [`Wrong Habit`](https://en.wikipedia.org/wiki/Immature_personality_disorder) ☠:
 
 Countryside savage attitude AKA ex-criminal uses direct calls 📲 ☎ 📞 📠 📵 via a mobile, then they add a negative killing pressure to kill others indirectly.

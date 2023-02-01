@@ -21,7 +21,7 @@ Thanks,
 
 ```
 
-`period` => 1 January 2023 to 10 January 2023
+**Example `period` => 1 January 2023 to 10 January 2023**
 
 ***
 

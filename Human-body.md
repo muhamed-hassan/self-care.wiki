@@ -1,6 +1,6 @@
 [Overview over Human Body](https://en.wikipedia.org/wiki/Human_body) 👀 👂 👃 👣 👅 👄 🧠
 
-[Male](https://en.wikipedia.org/wiki/Male) 👦 ♂️ vs. [Female](https://en.wikipedia.org/wiki/Female) 👧 ♀️
+[Male](https://en.wikipedia.org/wiki/Male) 👦 ♂️ vs. [Female](https://en.wikipedia.org/wiki/Female) 👧 ♀️ AKA know your gender so you can handle it later properly during your lifetime without embarrass or hurt yourself
 
 ***
 

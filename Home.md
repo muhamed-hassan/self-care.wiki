@@ -2,7 +2,7 @@ Kindly note that having a shower 🚿 is based on need. We are not ROBOTS 👾 �
 
 Having a shower via warm (acceptable temperature via body) water is preferred and using COLD ❄ water is for special purposes so it's not a daily routine. 
 
-If you're [sick 🤢 🤒 🤮 💊 🤕 🤧](https://en.wikipedia.org/wiki/Disease). Just inform your workplace via **messaging** like SMS 💬 📱 or a message over an email 📧 or something like that to avoid over injure yourself or infect others, so you can heal in a good way and re-start working effectively. 
+If you're [sick 🤢 🤒 🤮 💊 🤕 🤧](https://en.wikipedia.org/wiki/Disease). Just inform your workplace via **messaging** like SMS 💬 📱 or a message over an email 📧 or something like that to avoid over injure yourself or [infect](https://en.wikipedia.org/wiki/Infection) others, so you can heal in a good way and re-start working effectively. 
 
 ***
 

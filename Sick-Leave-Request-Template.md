@@ -10,3 +10,13 @@ Kindly note I'll sort it out when I come back.
 Thanks,
 
 ```
+
+***
+
+Manager shall reply back as below.
+
+```
+Thanks `employee-name`. Your request is confirmed.
+
+Take care.
+```

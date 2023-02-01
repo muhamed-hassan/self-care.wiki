@@ -2,3 +2,4 @@
 2. [Hygiene](https://github.com/muhamed-hassan/self-care/wiki/Hygiene)
 3. [Balanced Routine](https://github.com/muhamed-hassan/self-care/wiki/Balanced-Routine)
 4. [Civilized Human Communication](https://github.com/muhamed-hassan/self-care/wiki/Human-Communication-Via-Messaging)
+5. [Sick Leave Request Template](https://github.com/muhamed-hassan/self-care/wiki/Sick-Leave-Request-Template)

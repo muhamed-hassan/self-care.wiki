@@ -4,7 +4,7 @@ This represents a mutual respect to your co-workers which translates as a sign o
 
 ***
 
-Always avoid [ex-criminals countryside savage attitude](https://en.wikipedia.org/wiki/Immature_personality_disorder) who just fucken disappear and appear 🤡 💩 👻 suddenly.
+Always avoid 🚫 [ex-criminals countryside savage attitude](https://en.wikipedia.org/wiki/Immature_personality_disorder) who just fucken disappear and appear 🤡 💩 👻 suddenly.
 
 ***
 

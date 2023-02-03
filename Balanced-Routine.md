@@ -20,7 +20,7 @@
     - 1 [banana](https://en.wikipedia.org/wiki/Banana) 🍌
     - 1 spoon of [honey](https://en.wikipedia.org/wiki/Honey) 🍯
 * `After exercise:` [recovery to build healthy [cells](https://en.wikipedia.org/wiki/Cell_(biology)))
-  - min 30 mins: shower 🚿 using warm [water](https://en.wikipedia.org/wiki/Water)
+  - min 30 mins: [shower 🚿](https://en.wikipedia.org/wiki/Shower) using warm [water](https://en.wikipedia.org/wiki/Water)
   - after that a nice meal 🍽 which contains [protein](https://en.wikipedia.org/wiki/Protein) like meats ([Cow](https://en.wikipedia.org/wiki/Cattle) 🐄, [Sheep](https://en.wikipedia.org/wiki/Sheep) 🐑, [Chicken](https://en.wikipedia.org/wiki/Chicken) 🐓, [Duck](https://en.wikipedia.org/wiki/Duck) 🦆)
 
 ***

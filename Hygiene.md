@@ -15,5 +15,4 @@
 * [Healthy Breathing Habits](https://en.wikipedia.org/wiki/Breathing)
   - [Improve your breathing](https://www.wikihow.com/Improve-Your-Breathing)
 
-* [Taking care of mental health 🧠 💪 🔋 💯](https://www.who.int/westernpacific/about/how-we-work/pacific-support/news/detail/07-10-2021-6-ways-to-take-care-of-your-mental-health-and-well-being-this-world-mental-health-day)
-  - What is [mental health](https://en.wikipedia.org/wiki/Mental_health)?
+* [How to set healthy boundaries to protect yourself without crossing the limits? 🧠 💪 🔋 💯](https://github.com/muhamed-hassan/self-care/wiki/How-to-set-healthy-boundaries-to-protect-yourself-without-crossing-the-limits%3F)

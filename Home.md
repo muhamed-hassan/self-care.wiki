@@ -1,6 +1,6 @@
-Kindly note that having a shower 🚿 is based on need. We are not ROBOTS 👾 🤖 mate 😇.
+Kindly note that having a [shower 🚿](https://en.wikipedia.org/wiki/Shower) is based on need. We are not ROBOTS 👾 🤖 mate 😇.
 
-Having a shower via warm (acceptable temperature via body) water is preferred and using COLD ❄ water is for special purposes so it's not a daily routine. 
+Having a [shower](https://en.wikipedia.org/wiki/Shower) via warm (acceptable temperature via body) water is preferred and using COLD ❄ water is for special purposes so it's not a daily routine. 
 
 If you're [sick 🤢 🤒 🤮 💊 🤕 🤧](https://en.wikipedia.org/wiki/Disease). Just inform your workplace via [**messaging**](https://github.com/muhamed-hassan/self-care/wiki/Human-Communication-Via-Messaging) like SMS 💬 📱 or a message over an email 📧 or something like that to avoid over injure yourself or [infect](https://en.wikipedia.org/wiki/Infection) others, so you can heal in a good way and re-start working effectively. 
 

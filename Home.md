@@ -4,6 +4,8 @@ Having a shower via warm (acceptable temperature via body) water is preferred an
 
 If you're [sick 🤢 🤒 🤮 💊 🤕 🤧](https://en.wikipedia.org/wiki/Disease). Just inform your workplace via [**messaging**](https://github.com/muhamed-hassan/self-care/wiki/Human-Communication-Via-Messaging) like SMS 💬 📱 or a message over an email 📧 or something like that to avoid over injure yourself or [infect](https://en.wikipedia.org/wiki/Infection) others, so you can heal in a good way and re-start working effectively. 
 
+Always start building yourself from a young age as much as you can. Start read a bit about [self study](https://www.wikihow.com/Be-Self-Learning) and [independence](https://www.wikihow.com/Be-Independent) 🖊 💪. Make your clean own money after LEGAL education which is subject to a government as university education or vocational education because it'll will give you a good opportunity to work via acquired skills whether in the governmental entities or it's economical (corporations) entities. 
+
 ***
 
 ![1](https://user-images.githubusercontent.com/17825804/215682908-5c221a5b-23d6-494e-8fca-8cf29c82b81a.jpg)

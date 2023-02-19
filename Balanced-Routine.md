@@ -30,7 +30,8 @@
 * [Vegetables](https://en.wikipedia.org/wiki/Vegetable) and [Fruits](https://en.wikipedia.org/wiki/Fruit).
 * [Water](https://en.wikipedia.org/wiki/Water) to hydrate your [body](https://en.wikipedia.org/wiki/Human_body) well.
 * [Vitamins](https://en.wikipedia.org/wiki/Vitamin).
-* Be clean always mate and stay safe 💪 🧠.
+
+Be clean always mate and stay safe 💪 🧠.
 
 
 

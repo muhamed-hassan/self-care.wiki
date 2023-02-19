@@ -14,6 +14,8 @@ Always start building yourself from a young age 🧠 💪 as much as you can. St
 
 ![download](https://user-images.githubusercontent.com/17825804/215682992-f1863ae7-d697-45a3-aa04-834a92452aa2.png)
 
+![toothbrush_309145_1280](https://user-images.githubusercontent.com/17825804/219938895-1a3575cc-b122-4729-9109-cdcc77c844b6.png)
+
 ![71kFQUysZqL](https://user-images.githubusercontent.com/17825804/219938789-65d7ea5f-dc55-47ce-80c8-964d0edfca81.jpg)
 
 ![depositphotos_358414126-stock-illustration-personal-hygiene-disease-prevention-healthcare](https://user-images.githubusercontent.com/17825804/215683084-f03e54b8-9cbd-4500-a3a2-d020cdc1f72c.jpg)

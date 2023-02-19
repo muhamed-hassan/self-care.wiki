@@ -12,7 +12,7 @@ Always start building yourself from a young age 🧠 💪 as much as you can. St
 
 ![Cleaning-And-Personal-Hygiene-In-The-Workplace-image](https://user-images.githubusercontent.com/17825804/215682955-17626c56-6e7c-4b1b-ab1c-e0f43e52c0e1.jpg)
 
-![download](https://user-images.githubusercontent.com/17825804/215682992-f1863ae7-d697-45a3-aa04-834a92452aa2.png)
+![getty_805061284_354164](https://user-images.githubusercontent.com/17825804/219938987-0ed84a15-fa90-452d-b13f-494752174268.jpg)
 
 ![toothbrush_309145_1280](https://user-images.githubusercontent.com/17825804/219938895-1a3575cc-b122-4729-9109-cdcc77c844b6.png)
 

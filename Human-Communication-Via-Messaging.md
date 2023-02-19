@@ -1,6 +1,6 @@
 Civilized people ✅ 💯 uses this method because people are not available (24 hours - 7 days per week). So it's a **polite** way 😊 😉 to leave a message 📝 to give a reasonable amount of time ⏱ to the other person to think about your message (request) 📝 to reply to you later in an effective way.
 
-Do not expect an instantaneous response from the other person. People take their time to process a request however civilized people ✅ 💯 reply within **1 week time window** no more. [Ex-criminals with countryside savage attitude](https://en.wikipedia.org/wiki/Immature_personality_disorder) are ignorants because they do not know how to read or write. As a consequence they don't reply back 🤡 💩.
+Do not expect an instantaneous response from the other person. People take their time to process 🤔 🧠 a request however civilized people ✅ 💯 reply within **1 week time window** no more. [Ex-criminals with countryside savage attitude](https://en.wikipedia.org/wiki/Immature_personality_disorder) are ignorants because they do not know how to read or write. As a consequence they don't reply back 🤡 💩.
 
 ***
 

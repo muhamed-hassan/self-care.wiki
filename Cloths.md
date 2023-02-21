@@ -1,4 +1,4 @@
-Buy your own cloths.
+Buy your own cloths via [cash 💶](https://en.wikipedia.org/wiki/Cash) or [bank card 💳](https://en.wikipedia.org/wiki/Bank_card):
 * men 👦 ♂️
 * women 👧 ♀️
 

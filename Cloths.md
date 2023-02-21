@@ -1,7 +1,7 @@
-Buy your own clothes via [cash 💶](https://en.wikipedia.org/wiki/Cash) or [bank card 💳](https://en.wikipedia.org/wiki/Bank_card) from the [clothes store 👕 🧦 👖 👙 👚 👟 🧥 🧤 🧣](https://github.com/muhamed-hassan/self-care/wiki/Clothes-store):
+Buy your own clothes via [cash 💶](https://en.wikipedia.org/wiki/Cash) or [bank card 💳](https://en.wikipedia.org/wiki/Bank_card) from the [clothes store 👕 🧦 👖 👙 🩲 👚 👟 🧥 🧤 🧣](https://github.com/muhamed-hassan/self-care/wiki/Clothes-store):
 * men 👦 ♂️
 * women 👧 ♀️
 
 **Not ❌ ⛔ 🚫 🛡 ⚠ 🔥 🚨** the [cloths of whores or gays as tight and torn ones 🤢 🤡 💩 🐷 ☠](https://en.wikipedia.org/wiki/Uncontacted_peoples).
 
-**Fitting room** for outer ones and you have to know the size of your [underwear 👙](https://en.wikipedia.org/wiki/Underwear) in advance because you are not allowed to try it before buying it.
+**Fitting room** for outer ones and you have to know the size of your [underwear 🩲 👙](https://en.wikipedia.org/wiki/Underwear) in advance because you are not allowed to try it before buying it.

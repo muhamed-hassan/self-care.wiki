@@ -4,4 +4,4 @@ Buy your own clothes via [cash 💶](https://en.wikipedia.org/wiki/Cash) or [ban
 
 **Not ❌ ⛔ 🚫 🛡 ⚠ 🔥 🚨** the [cloths of whores or gays as tight and torn ones 🤢 🤡 💩 🐷 ☠](https://en.wikipedia.org/wiki/Uncontacted_peoples).
 
-**Fitting room** for outer ones and you have to know the [`size 📏 📐`](https://en.wikipedia.org/wiki/Clothing_sizes) of your [underwear 🩲 👙](https://en.wikipedia.org/wiki/Underwear) in advance because you are not allowed to try it before buying it.
+**Fitting room 🚪** for outer ones and you have to know the [`size 📏 📐`](https://en.wikipedia.org/wiki/Clothing_sizes) of your [underwear 🩲 👙](https://en.wikipedia.org/wiki/Underwear) in advance because you are not allowed to try it before buying it.

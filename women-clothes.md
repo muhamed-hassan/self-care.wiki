@@ -1,3 +1,8 @@
+> Source as a Reference [We don't memorize it mate 😇] from Quran: `( 59 ) O Prophet, tell your wives and your daughters and the women of the believers to bring down over themselves [part] of their outer garments. That is more suitable that they will be known and not be abused. And ever is Allah Forgiving and Merciful.` [Sura Al-Ahzaab - Aya 59]
+
+***
+***
+
 ![025384_jbl_isla_ii_womens_extreme_down_jacket_wms_aw21_02](https://user-images.githubusercontent.com/17825804/220279932-bfe15eab-26bb-4633-8665-ed910e75c092.jpg)
 
 ***

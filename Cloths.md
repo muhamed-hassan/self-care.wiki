@@ -1,4 +1,6 @@
 Buy your own cloths.
+* men 👦 ♂️
+* women 👧 ♀️
 
 Not the cloths of whores or gays as tight and torn ones.
 

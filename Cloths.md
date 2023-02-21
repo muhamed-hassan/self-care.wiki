@@ -1,4 +1,4 @@
-Buy your own clothes via [cash 💶](https://en.wikipedia.org/wiki/Cash) or [bank card 💳](https://en.wikipedia.org/wiki/Bank_card) from the [clothes store](https://github.com/muhamed-hassan/self-care/wiki/Clothes-store):
+Buy your own clothes via [cash 💶](https://en.wikipedia.org/wiki/Cash) or [bank card 💳](https://en.wikipedia.org/wiki/Bank_card) from the [clothes store 👕 🧦 👖 👙 👚 👟 🧥 🧤 🧣](https://github.com/muhamed-hassan/self-care/wiki/Clothes-store):
 * men 👦 ♂️
 * women 👧 ♀️
 

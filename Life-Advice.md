@@ -28,7 +28,7 @@ Always use the [pure logic](https://en.wikipedia.org/wiki/Logical_reasoning) �
 
 5. Be careful from worry, anxious, stinginess and deficiency
 
-6. Ancient wisdom from [ARAB-LAND](https://en.wikipedia.org/wiki/Middle_East) says: "الفراغ مفسدة" which means we do work at workplace and do not chase each others with bubble guns 🤣 🎠 🔫.
+6. Ancient wisdom from [ARAB-LAND](https://en.wikipedia.org/wiki/Middle_East) says: ["الفراغ مفسدة 🤡"](https://en.wikipedia.org/wiki/Prostitution) which means we do work at workplace and do not chase each others with bubble guns 🤣 🎠 🔫.
 
 ***
 

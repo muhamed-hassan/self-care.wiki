@@ -56,3 +56,5 @@ Do not force your daughters on [prostitution](https://en.wikipedia.org/wiki/Pros
 Upon identifying those [crazy mothers](http://immature%20personality%20disorder%20-%20wikipedia/) 🎭 🤡 😵 🤥 🤓, they shall be reported immediately to the [psychiatric hospitals AKA a psychiatry ](https://en.wikipedia.org/wiki/Psychiatry)🏥 till she is treated well and become a mature independent self-organized person 😉 as a sign of good intention ✅ for re-integration in her workplace.
 
 The aforementioned text is directed to hypocrite 🎭 savage dogs 💩 🙈 🙉 🙊 🦄 🐷 who take a religious cover 🎭 to hide their nasty doings 🤪 🤡 😵 🤥 🤓 underneath it without reusing the [science ](https://en.wikipedia.org/wiki/Education)📚 wisely 🧠.
+
+Advice for both [Males](https://en.wikipedia.org/wiki/Male) 👦 ♂️ vs. [Females](https://en.wikipedia.org/wiki/Female) 👧 ♀️, always stay clean and keep your secrets in private 🛡 besides enjoy your own life by re-using the science 📚 which is left to us via the [prophets](https://en.wikipedia.org/wiki/Prophets_and_messengers_in_Islam) to avoid seeing the hell 🔥 before the end of your life time 😇. 

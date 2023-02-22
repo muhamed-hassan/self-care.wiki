@@ -1,1 +1,58 @@
-TODO
+> Source as a Reference [We don't memorize it mate 😇] from Quran: `( 64 ) And the `[`Jews`](https://en.wikipedia.org/wiki/Jewish_religious_clothing)` say, "The hand of Allah is chained." Chained are their hands, and cursed are they for what they say. Rather, both His hands are extended; He spends however He wills. And that which has been revealed to you from your Lord will surely increase many of them in transgression and disbelief. And We have cast among them animosity and hatred until the Day of Resurrection. Every time they kindled the fire of war [against you], Allah extinguished it. And they strive throughout the land [causing] corruption, and Allah does not like corrupters.` [Sura Al-Maaida - Aya 64]
+
+So, don't worry from [ILLEGAL FAMILIES](https://en.wikipedia.org/wiki/Uncontacted_peoples) in [private-sector](https://en.wikipedia.org/wiki/Joker_%28character%29) 😈 🙀 that is a pure evil till the judgment day due to their doings globally because they're the root cause of the [terrorism](https://en.wikipedia.org/wiki/Terrorism) we're witnessing daily worldwide.
+
+It's concluded from the previous text that [Judaism](https://en.wikipedia.org/wiki/Judaism) 😈 is connected to [stinginess](https://en.wikipedia.org/wiki/Uncontacted_peoples) 💩 and nasty habits as being [psychopaths](https://en.wikipedia.org/wiki/Psychopathy) 😼 🤪 🤡 which we can see in countryside savage dogs peoples who are not civilized AKA not raised in legal families who have the ability to enroll them into legal education. Just mark ❌ them as the OPPOSITE 👎 of this [git-repository](https://github.com/muhamed-hassan/self-care).
+
+Jewish people might take a religious cover by having a hijab 🧕 and others. Also they are not connected to a certain land on the plant which means they're are the most nasty people 😈 💩 🤮 on the planet who have bad habits as [countryside savage people](https://en.wikipedia.org/wiki/Joker_%28character%29) who can not integrate well into the society per country.
+
+Due to the wars history after the [last prophet](https://en.wikipedia.org/wiki/Prophets_and_messengers_in_Islam). You can do self-research to find the right name of religion which is diverged through the wars history but it doesn't matter the name that much 🤔. But don't bother yourself with that, just focus on the doings of the people to see if it breaks the [law](https://en.wikipedia.org/wiki/Law) or not [Justice = Causality + Damage Effect]. Just focus on the science 📚 mate 😇 and its good affect on the society by re-using not fucken down as those mother fuckers.
+
+Always use the [pure logic](https://en.wikipedia.org/wiki/Logical_reasoning) 🧠 to interpret properly what you read to check is it harmful or not.
+
+> Source as a Reference [We don't memorize it mate 😇] from Quran: `( 60 ) And prepare against them whatever you are able of power and of steeds of war by which you may terrify the enemy of Allah and your enemy and others besides them whom you do not know [but] whom Allah knows. And whatever you spend in the cause of Allah will be fully repaid to you, and you will not be wronged.` [Sura Al-Anfaal - Aya 60]
+
+> Source as a Reference [We don't memorize it mate 😇] from Quran: `( 103 ) And hold firmly to the rope of Allah all together and do not become divided. And remember the favor of Allah upon you - when you were enemies and He brought your hearts together and you became, by His favor, brothers. And you were on the edge of a pit of the Fire, and He saved you from it. Thus does Allah make clear to you His verses that you may be guided.` [Sura Aal-Imran - Aya 103]
+
+***
+
+### Ancient wisdom from our ancestors since the creation:
+
+1. Do not be discourteous with your father, mother, brother and sister
+
+2. Do not be harsh on an orphan, poor and sick
+
+3. Do not be arrogant, envious, spiteful and cocky
+
+4. Acquire along the time patience, science and generosity 
+
+5. Be careful from worry, anxious, stinginess and deficiency
+
+6. Ancient wisdom from ARAB-LAND says: "الفراغ مفسدة" which means we do work at workplace and do not chase each others with bubble guns 🤣 🎠 🔫.
+
+***
+
+Nice to have a look at [HUMAN-RIGHTS](https://en.wikipedia.org/wiki/Human_rights) which is pattern for a good life from our ancestors which we are battling for with time to spread it along generations and across the globe.
+
+> Source as a Reference [We don't memorize it mate 😇] from Quran: `( 34 )  And do not approach the property of an orphan, except in the way that is best, until he reaches maturity. And fulfill [every] commitment. Indeed, the commitment is ever [that about which one will be] questioned.` [Sura Al-Israa - Aya 34]
+
+> Source as a Reference [We don't memorize it mate 😇] from Quran: `( 18 ) And do not turn your cheek [in contempt] toward people and do not walk through the earth exultantly. Indeed, Allah does not like everyone self-deluded and boastful. ( 19 ) And be moderate in your pace and lower your voice; indeed, the most disagreeable of sounds is the voice of donkeys.` [Sura Luqman - Aya 18 to Aya 19]
+
+> Source as a Reference [We don't memorize it mate 😇] from Quran: `( 6 ) O you who have believed, if there comes to you a disobedient one with information, investigate, lest you harm a people out of ignorance and become, over what you have done, regretful.
+( 11 ) O you who have believed, let not a people ridicule [another] people; perhaps they may be better than them; nor let women ridicule [other] women; perhaps they may be better than them. And do not insult one another and do not call each other by [offensive] nicknames. Wretched is the name of disobedience after [one's] faith. And whoever does not repent - then it is those who are the wrongdoers. ( 12 ) O you who have believed, avoid much [negative] assumption. Indeed, some assumption is sin. And do not spy or backbite each other. Would one of you like to eat the flesh of his brother when dead? You would detest it. And fear Allah; indeed, Allah is Accepting of repentance and Merciful.` [Sura Al-Hujuraat - Aya 6; Aya 11 to Aya 12]
+
+> Source as a Reference [We don't memorize it mate 😇] from Quran: `( 10 ) Indeed, those who devour the property of orphans unjustly are only consuming into their bellies fire. And they will be burned in a Blaze.` [Sura An-Nisaa - Aya 10]
+
+> Source as a Reference [We don't memorize it mate 😇] from Quran: `( 199 ) Take what is given freely, enjoin what is good, and turn away from the ignorant.` [Sura Al-A'raaf - Aya 199]
+
+> Source as a Reference [We don't memorize it mate 😇] from Quran: `( 44 ) Do you order righteousness of the people and forget yourselves while you recite the Scripture? Then will you not reason?` [Sura Al-Baqara - Aya 44]
+
+***
+
+Do not force your daughters on [prostitution](https://en.wikipedia.org/wiki/Prostitution) ❌ under the cover of selling them as slaves AKA [illegal marriage](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Illegal-Marriage#illegal-marriage--) as those women with those signs ([NEQAB](https://en.wikipedia.org/wiki/Niq%C4%81b) ⚠️👽 and [KHEMAR](https://www.google.com/imgres?imgurl=https%3A%2F%2Frmze.cc%2Fwp-content%2Fuploads%2F2018%2F08%2F5638.jpg&imgrefurl=https%3A%2F%2Frmze.cc%2F%25D8%25B5%25D9%2588%25D8%25B1_%25D8%25AE%25D9%2585%25D8%25A7%25D8%25B1_%25D8%25A7%25D8%25AD%25D8%25AF%25D8%25AB_%25D9%2585%25D9%2588%25D8%25B6%25D9%2587_%25D9%2584%25D9%2584%25D8%25AE%25D9%2585%25D8%25A7%25D8%25B1%25D8%25A7%25D8%25AA_2019%2F&tbnid=veKWhRKAT9J3NM&vet=12ahUKEwjvvM23sof7AhXYg84BHYhECXkQMygKegUIARCFAg..i&docid=UO9JNCAcUp9qWM&w=600&h=800&q=%D8%AE%D9%85%D8%A7%D8%B1&ved=2ahUKEwjvvM23sof7AhXYg84BHYhECXkQMygKegUIARCFAg) ⚠️👽 and similar [CRAZY mothers with a mental disorder](https://en.wikipedia.org/wiki/Psychopathy) ⚠️👽) do worldwide. Just read the below text to make sure they violate their [human rights](https://en.wikipedia.org/wiki/Human_rights) worldwide. Unfortunately women with those terror signs ☠ they do that because they're not educated at all AKA get their [poisoned thoughts](https://en.wikipedia.org/wiki/Terrorism) in [illegal education](https://en.wikipedia.org/wiki/Uncontacted_peoples) 💩 within the [private-sector](https://en.wikipedia.org/wiki/Uncontacted_peoples) 💩.
+
+> Source as a Reference [We don't memorize it mate 😇] from Quran: `( 33 )  But let them who find not [the means for] marriage abstain [from sexual relations] until Allah enriches them from His bounty. And those who seek a contract [for eventual emancipation] from among whom your right hands possess - then make a contract with them if you know there is within them goodness and give them from the wealth of Allah which He has given you. And do not compel your slave girls to prostitution, if they desire chastity, to seek [thereby] the temporary interests of worldly life. And if someone should compel them, then indeed, Allah is [to them], after their compulsion, Forgiving and Merciful.` [Sura An-Noor - Aya 33]
+
+Upon identifying those [crazy mothers](http://immature%20personality%20disorder%20-%20wikipedia/) 🎭 🤡 😵 🤥 🤓, they shall be reported immediately to the [psychiatric hospitals AKA a psychiatry ](https://en.wikipedia.org/wiki/Psychiatry)🏥 till she is treated well and become a mature independent self-organized person 😉 as a sign of good intention ✅ for re-integration in her workplace.
+
+The aforementioned text is directed to hypocrite 🎭 savage dogs 💩 🙈 🙉 🙊 🦄 🐷 who take a religious cover 🎭 to hide their nasty doings 🤪 🤡 😵 🤥 🤓 underneath it without reusing the [science ](https://en.wikipedia.org/wiki/Education)📚 wisely 🧠.

@@ -1,4 +1,4 @@
-[Life Advice](https://github.com/muhamed-hassan/self-care/wiki/Life-Advice)
+### [Life Advice 🧠 🖊 💪 🌍 🌎 🌏](https://github.com/muhamed-hassan/self-care/wiki/Life-Advice)
 
 ***
 

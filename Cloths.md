@@ -9,3 +9,12 @@ Buy your own clothes via [cash 💶](https://en.wikipedia.org/wiki/Cash) or [ban
 [Sneakers 👟](https://en.wikipedia.org/wiki/Sneakers) can be tried inside the store.
 
 You have to know the [`size 📏 📐`](https://en.wikipedia.org/wiki/Clothing_sizes) of your [underwear 🩲 👙](https://en.wikipedia.org/wiki/Underwear) in advance because you are not allowed to try it before buying it besides the [socks 🧦](https://en.wikipedia.org/wiki/Sock).
+
+***
+
+**Used text 📝 to search in [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) which you can find in [google search engine 🔍](https://en.wikipedia.org/wiki/Google_Search):** `clothing store in riyadh`
+
+You can use [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) via your cell-phone 📱 or your laptop 💻 to get the below results to choose from:
+
+![image](https://user-images.githubusercontent.com/17825804/220836643-145be84c-90de-44bf-a2ea-2fa16b9043ad.png)
+

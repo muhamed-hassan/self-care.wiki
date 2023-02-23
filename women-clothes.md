@@ -29,7 +29,7 @@ It means not ❌ wearing as uneducated 🤡 💩 person AKA [a whore](https://en
 
 ***
 
-**Sample of a clean head cover**: be aware of your hair cleanness upon wearing it, because it's like the [ice-cap 🧣 🧤 ❄ ☃](https://github.com/muhamed-hassan/self-care/wiki/ice-cap) that you can wear during winter AKA cold weather.
+**Sample of a clean head cover**: Be aware of your hair cleanness upon wearing it as washing it daily via warm water like males, because it's like the [ice-cap 🧣 🧤 ❄ ☃](https://github.com/muhamed-hassan/self-care/wiki/ice-cap) that you can wear during winter AKA cold weather. 
 
 ![image_51ca5f65-c394-4026-898a-ac7fdfa5483d_800x](https://user-images.githubusercontent.com/17825804/220280246-0207c209-5684-461c-aa9f-f2cb7c65c716.png)
 

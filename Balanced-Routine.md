@@ -1,3 +1,5 @@
+![vector-illustration-children-sport_29937-2821](https://user-images.githubusercontent.com/17825804/221239050-e9be6dc2-089e-4247-a586-250a2ab7fb62.png)
+
 **Exercise day:**
 
 * Slow jogging or Slow jumping rope in the fresh air

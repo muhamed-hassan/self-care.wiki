@@ -1,3 +1,5 @@
+![worker-healthcare-system-vector-concept-metaphors-workplace-guarantees-perks-financing-employees-diseases-treatment-sick-leave-181580301](https://user-images.githubusercontent.com/17825804/221240284-3baed2c3-a4da-4c3c-8ffd-8a52ad2ed191.jpg)
+
 This **message** shall be sent to the manager when your health permits to do so before doing a sick leave.
 
 This represents a mutual respect to your co-workers which translates as a sign of [professionalism](https://www.wikihow.com/Be-Professional-at-Work).

@@ -4,7 +4,7 @@
 
 ***
 
-### `Protective healthy towels during period:`
+### Protective healthy towels during `period`:
 
 Always keep yourself clean **especially** during this time and use those protective healthy towels.
 

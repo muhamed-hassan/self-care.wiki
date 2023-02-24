@@ -1,3 +1,5 @@
+![or-set-fashion-female-shirt-jacket-suit-skirt-illustration_102902-3415](https://user-images.githubusercontent.com/17825804/221240711-091722c7-60fb-417e-bffb-26d7eb990124.png)
+
 Buy your own clothes via [cash 💶](https://en.wikipedia.org/wiki/Cash) or [bank card 💳](https://en.wikipedia.org/wiki/Bank_card) from the [clothes store 👕 🧦 👖 👙 🩲 👚 👟 🧥 🧤 🧣](https://github.com/muhamed-hassan/self-care/wiki/Clothes-store):
 * [men 👦 ♂️](https://github.com/muhamed-hassan/self-care/wiki/men-clothes)
 * [women 👧 ♀️](https://github.com/muhamed-hassan/self-care/wiki/women-clothes)

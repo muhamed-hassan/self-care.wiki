@@ -1,3 +1,5 @@
+![free-hygiene-icons-vector](https://user-images.githubusercontent.com/17825804/221238052-e0e7d29c-f003-47db-a246-e436e8b64c35.jpg)
+
 # Suggested Readings:
 
 * [Collections of useful "How to" articles regarding personal hygiene](https://www.wikihow.com/Category:Personal-Hygiene)

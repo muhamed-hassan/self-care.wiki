@@ -2,7 +2,7 @@
 
 ***
 
-# [**Health Science Channel**](https://www.youtube.com/playlist?list=PL8WDfn06DASluwtql30aO8_mh6GcPOxMZ)
+# [**Insider Science => Health Science Playlist**](https://www.youtube.com/playlist?list=PL8WDfn06DASluwtql30aO8_mh6GcPOxMZ)
 
 ### Suggested Readings:
 

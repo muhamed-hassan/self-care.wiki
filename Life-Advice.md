@@ -16,6 +16,8 @@ Always use the [pure logic](https://en.wikipedia.org/wiki/Logical_reasoning) �
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 103 ) And hold firmly to the rope of Allah all together and do not become divided. And remember the favor of Allah upon you - when you were enemies and He brought your hearts together and you became, by His favor, brothers. And you were on the edge of a pit of the Fire, and He saved you from it. Thus does Allah make clear to you His verses that you may be guided.` [Sura Aal-Imran - Aya 103]
 
+> Source as a Reference [We don't memorize it mate 😇] from Quran: `( 2 ) It is He who expelled the ones who disbelieved among the People of the Scripture from their homes at the first gathering. You did not think they would leave, and they thought that their fortresses would protect them from Allah; but [the decree of] Allah came upon them from where they had not expected, and He cast terror into their hearts [so] they destroyed their houses by their [own] hands and the hands of the believers. So take warning, O people of vision.` [Sura Al-Hashr - Aya 2]
+
 ***
 
 ### Ancient wisdom from our ancestors since the creation:

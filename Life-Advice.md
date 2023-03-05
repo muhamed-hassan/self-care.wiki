@@ -22,7 +22,7 @@ Always use the [pure logic](https://en.wikipedia.org/wiki/Logical_reasoning) �
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 171 ) The example of those who disbelieve is like that of one who shouts at what hears nothing but calls and cries cattle or sheep - deaf, dumb and blind, so they do not understand.` [Sura Al-Baqara - Aya 171]
 
-The aforementioned text can be translated in action as mother fuckers savage dogs countryside people who pick up their actions from movies because they were born within [illegal families](https://en.wikipedia.org/wiki/Prostitution) which get evaporated upon identification universally.
+The aforementioned text 😈 🙈 🙉 🙊 🤡 can be translated in action as mother fuckers savage dogs countryside people who pick up their actions from movies because they were born within [illegal families](https://en.wikipedia.org/wiki/Prostitution) which get evaporated upon identification universally.
 
 **Movie** is defined as `fake virtual reality` that is made via fagots 🤡 😼 🎠 which is a bad example that shall not be followed.
 

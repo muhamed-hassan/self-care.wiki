@@ -20,6 +20,12 @@ Always use the [pure logic](https://en.wikipedia.org/wiki/Logical_reasoning) ðŸ§
 
 ***
 
+> Source as a Reference [We don't memorize it mate ðŸ˜‡] from Quran: `( 171 ) The example of those who disbelieve is like that of one who shouts at what hears nothing but calls and cries cattle or sheep - deaf, dumb and blind, so they do not understand.` [Sura Al-Baqara - Aya 171]
+
+The aforementioned text can be translated in action as mother fuckers savage dogs countryside people who pick up their actions from movies because they were born within [illegal families](https://en.wikipedia.org/wiki/Prostitution) which get evaporated upon identification universally.
+
+***
+
 ### Ancient wisdom from our ancestors since the creation:
 
 1. Do not be discourteous with your father, mother, brother and sister

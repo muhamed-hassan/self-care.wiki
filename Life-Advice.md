@@ -18,6 +18,8 @@ Always use the [pure logic](https://en.wikipedia.org/wiki/Logical_reasoning) �
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 2 ) It is He who expelled the ones who disbelieved among the People of the Scripture from their homes at the first gathering. You did not think they would leave, and they thought that their fortresses would protect them from Allah; but [the decree of] Allah came upon them from where they had not expected, and He cast terror into their hearts [so] they destroyed their houses by their [own] hands and the hands of the believers. So take warning, O people of vision.` [Sura Al-Hashr - Aya 2]
 
+> Source as a Reference [We don't memorize it mate 😇] from Quran: `( 143 ) Wavering between them, [belonging] neither to the believers nor to the disbelievers. And whoever Allah leaves astray - never will you find for him a way.` [Sura An-Nisaa - Aya 143]
+
 ***
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 171 ) The example of those who disbelieve is like that of one who shouts at what hears nothing but calls and cries cattle or sheep - deaf, dumb and blind, so they do not understand.` [Sura Al-Baqara - Aya 171]

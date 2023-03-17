@@ -4,7 +4,7 @@ Civilized people ✅ 💯 uses this method because people are not available (24 
 
 Do not expect an instantaneous response from the other person. People take their time to process 🤔 🧠 a request however civilized people ✅ 💯 reply within **1 week time window** no more. 
 
-[Ex-criminals with countryside savage attitude](https://en.wikipedia.org/wiki/Immature_personality_disorder) are ignorants because they [do not know how to read or write](https://en.wikipedia.org/wiki/Uncontacted_peoples). As a consequence they don't reply back [🤡 💩](https://en.wikipedia.org/wiki/Joker_(character)).
+[Ex-criminals with countryside savage attitude](https://en.wikipedia.org/wiki/Immature_personality_disorder) are ignorants because they [do not know how to read or write](https://en.wikipedia.org/wiki/Uncontacted_peoples). As a consequence they don't reply back [🤡 💩](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents).
 
 ***
 

@@ -5,4 +5,4 @@ This application is activated via 2 options:
 
 * Turning on mobile-data
 
-* Turning on gps-location
+* [Turning on gps-location](https://www.wikihow.tech/Turn-on-GPS-on-Android)

@@ -20,3 +20,10 @@ You can use [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) via yo
 
 ![image](https://user-images.githubusercontent.com/17825804/220836643-145be84c-90de-44bf-a2ea-2fa16b9043ad.png)
 
+***
+
+**Used text 📝 to search in [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) which you can find in [google search engine 🔍](https://en.wikipedia.org/wiki/Google_Search):** `shoe store in sydney`
+
+You can use [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) via your cell-phone 📱 or your laptop 💻 to get the below results to choose from:
+
+![image](https://user-images.githubusercontent.com/17825804/226155954-e4d07e02-ca96-4620-a356-b18308161bf1.png)

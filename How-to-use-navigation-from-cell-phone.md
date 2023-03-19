@@ -11,6 +11,10 @@ Then you can walk according to your [live-location](https://en.wikipedia.org/wik
 
 ***
 
+[Google-Maps Tutorials](https://www.wikihow.com/Category:Google-Maps)
+
+***
+
 ![6aq2rzl0u4t91](https://user-images.githubusercontent.com/17825804/226162654-f63ebc80-adcf-4f05-b791-6b128bf6ca7b.jpg)
 
 ![NextPit_GPS_Google_Maps](https://user-images.githubusercontent.com/17825804/226162863-4a1fae89-f6a1-4620-9332-f829c915a9a2.jpg)

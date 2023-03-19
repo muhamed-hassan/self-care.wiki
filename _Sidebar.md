@@ -8,3 +8,4 @@
 4. [Civilized Human Communication](https://github.com/muhamed-hassan/self-care/wiki/Human-Communication-Via-Messaging)
 5. [Sick Leave Request Template](https://github.com/muhamed-hassan/self-care/wiki/Sick-Leave-Request-Template)
 6. [Cloths](https://github.com/muhamed-hassan/self-care/wiki/Cloths)
+7. [How to use navigation from cell phone](https://github.com/muhamed-hassan/self-care/wiki/How-to-use-navigation-from-cell-phone)

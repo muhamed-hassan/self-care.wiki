@@ -4,7 +4,7 @@ Buy your own clothes via [cash 💶](https://en.wikipedia.org/wiki/Cash) or [ban
 * [men 👦 ♂️](https://github.com/muhamed-hassan/self-care/wiki/men-clothes)
 * [women 👧 ♀️](https://github.com/muhamed-hassan/self-care/wiki/women-clothes)
 
-**Not ❌ ⛔ 🚫 🛡 ⚠ 🔥 🚨** the _clothes of whores or gays as tight and torn ones_ 🤢 🤡 💩 🐷 ☠ because it belongs to [uneducated peoples](https://en.wikipedia.org/wiki/Uncontacted_peoples).
+**Not ❌ ⛔ 🚫 🛡 ⚠ 🔥 🚨** the _clothes of whores or gays as tight and torn ones_ 🤢 🤡 💩 🐷 ☠ because it belongs to [uneducated peoples](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents).
 
 **Fitting room 🚪** for outer ones AKA clothes. 
 

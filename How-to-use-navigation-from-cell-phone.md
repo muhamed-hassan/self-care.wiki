@@ -7,4 +7,4 @@ This application is activated via 2 options:
 
 * [Turning on gps-location](https://www.wikihow.tech/Turn-on-GPS-on-Android)
 
-Then you can walk according to your live-location on the [map 🗺](https://en.wikipedia.org/wiki/Map) till you reach your destination ✅.
+Then you can walk according to your [live-location](https://en.wikipedia.org/wiki/Real-time_locating_system) on the [map 🗺](https://en.wikipedia.org/wiki/Map) till you reach your destination ✅.

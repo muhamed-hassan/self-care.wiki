@@ -3,6 +3,6 @@ You can find a place using [google maps 🗺](https://en.wikipedia.org/wiki/Goog
 
 This application is activated via 2 options:
 
-* Turning on mobile-data
+* [Turning on mobile-data](https://www.wikihow.tech/Turn-on-Mobile-Data-on-Android)
 
 * [Turning on gps-location](https://www.wikihow.tech/Turn-on-GPS-on-Android)

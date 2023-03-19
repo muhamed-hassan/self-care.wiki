@@ -27,3 +27,11 @@ You can use [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) via yo
 You can use [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) via your cell-phone 📱 or your laptop 💻 to get the below results to choose from:
 
 ![image](https://user-images.githubusercontent.com/17825804/226155954-e4d07e02-ca96-4620-a356-b18308161bf1.png)
+
+***
+
+**Used text 📝 to search in [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) which you can find in [google search engine 🔍](https://en.wikipedia.org/wiki/Google_Search):** `sporting goods store in ottawa`
+
+You can use [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) via your cell-phone 📱 or your laptop 💻 to get the below results to choose from:
+
+![image](https://user-images.githubusercontent.com/17825804/226156044-2dd87887-e56e-4800-a6cc-d076cb850094.png)

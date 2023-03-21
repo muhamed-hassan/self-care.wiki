@@ -11,7 +11,10 @@ Then you can walk according to your [live-location](https://en.wikipedia.org/wik
 
 ***
 
-[Google-Maps Tutorials](https://www.wikihow.com/Category:Google-Maps)
+### [Google-Maps Tutorials](https://www.wikihow.com/Category:Google-Maps)
+
+### [Public Transport](https://en.wikipedia.org/wiki/Public_transport)
+* [Public Transport Tutorials](https://www.wikihow.com/Category:Public-Transport)
 
 ***
 

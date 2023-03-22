@@ -1,8 +1,4 @@
-# [Overview](https://en.wikipedia.org/wiki/Deodorant)
-
-***
-
-# Anti sweat spray.
+# [Anti sweat spray:](https://en.wikipedia.org/wiki/Deodorant)
 
 ### `For males`:
  

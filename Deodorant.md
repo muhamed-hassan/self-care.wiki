@@ -13,5 +13,5 @@
 # Usage: 
 
 1. After shower 🚿
-2. Dry yourself well using a cotton towel 
+2. Dry yourself well using a cotton [towel](https://en.wikipedia.org/wiki/Towel)
 3. Then use it, under your arms

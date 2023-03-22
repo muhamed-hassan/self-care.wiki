@@ -1,4 +1,4 @@
-![pngtree-polygon-help-tip-box-png-image_5429349](https://user-images.githubusercontent.com/17825804/221241659-6b14ef11-66f0-4a18-a3fe-2166812c776c.jpg)
+![quick-tips-lighting-effect-with-bulb-background-concept-design-vector](https://user-images.githubusercontent.com/17825804/226823998-ca13cbc3-d2be-49b8-a780-bd888d932738.jpg)
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 64 ) And the Jews say, "The hand of Allah is chained." Chained are their hands, and cursed are they for what they say. Rather, both His hands are extended; He spends however He wills. And that which has been revealed to you from your Lord will surely increase many of them in transgression and disbelief. And We have cast among them animosity and hatred until the Day of Resurrection. Every time they kindled the fire of war [against you], Allah extinguished it. And they strive throughout the land [causing] corruption, and Allah does not like corrupters.` [Sura Al-Maaida - Aya 64]
 

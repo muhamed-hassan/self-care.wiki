@@ -1,3 +1,7 @@
 What is [headache](https://en.wikipedia.org/wiki/Headache)?
 
+`Cure:` 1 tablet then sleep well.
+
 ***
+
+![new-BRUFEN-400-Pack](https://user-images.githubusercontent.com/17825804/227789983-d173f601-5b6f-4d1d-ba34-1d7b80da0052.png)

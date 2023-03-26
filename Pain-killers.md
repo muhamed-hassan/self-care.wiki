@@ -3,6 +3,7 @@ What is [headache](https://en.wikipedia.org/wiki/Headache)?
 `Cure:` 
 * 1 tablet then sleep well till you feel better.
 * Sleep in a calm dark clean room with nice fresh air.
+* When you feel better, start eating well.
 
 ***
 

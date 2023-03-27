@@ -1,4 +1,4 @@
-# There various ways to pick up from as below:
+# There are various ways to pick up from as below:
 
 ### Manual one:
 ![81YsT07qSyL](https://user-images.githubusercontent.com/17825804/227922698-d256dcc5-320f-4d7b-8179-75d3ecae65f3.jpg)

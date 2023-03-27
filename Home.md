@@ -30,5 +30,5 @@ Always start building yourself from a young age 🧠 💪 as much as you can. St
 
 ![PERSONAL-HYGIENE-RULES](https://user-images.githubusercontent.com/17825804/215683201-c05353be-3e56-4d92-94dd-1cb01c572bbc.jpg)
 
-![Personal-Hygiene-Tips-For-Teens-scaled](https://user-images.githubusercontent.com/17825804/215683216-983023b6-079d-4a25-83a9-825076c9f191.jpg)
+
 

@@ -21,10 +21,6 @@ It means not ❌ wearing as uneducated 🤡 💩 people AKA [whores](https://en.
 
 ***
 
-![5T3563UW1415_C284_004](https://user-images.githubusercontent.com/17825804/220280152-43658dd3-8d44-4cd3-9c92-9edadace486d.jpg)
-
-***
-
 ![s-l1600](https://user-images.githubusercontent.com/17825804/220280179-c74f48d5-a699-4f08-9531-ab9698293663.jpg)
 
 ***

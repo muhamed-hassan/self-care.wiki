@@ -35,7 +35,7 @@ It means not ❌ wearing as uneducated 🤡 💩 people AKA [whores](https://en.
 
 ***
 
-![41UFpblc9hL _AC_UF1000,1000_QL80_](https://user-images.githubusercontent.com/17825804/220280835-0cf47805-057c-4678-8ea3-25da1fb28737.jpg)
+![supporting-bras-vl-2x1-1](https://user-images.githubusercontent.com/17825804/230852305-d9a1c558-c961-4e90-bae2-562da2aeb659.jpg)
 
 ***
 

@@ -1,6 +1,6 @@
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 59 ) O `[`Prophet`](https://en.wikipedia.org/wiki/Prophets_and_messengers_in_Islam)`, tell your wives and your daughters and the women of the believers to bring down over themselves [part] of their outer garments. That is more suitable that they will be known and not be abused. And ever is Allah Forgiving and Merciful.` [Sura Al-Ahzaab - Aya 59]
 
-It means not ❌ wearing as uneducated 🤡 💩 person AKA [a whore](https://en.wikipedia.org/wiki/Uncontacted_peoples). It's a protective 🛡 wear for the body.
+It means not ❌ wearing as uneducated 🤡 💩 people AKA [whores](https://en.wikipedia.org/wiki/Uncontacted_peoples). It's a protective 🛡 wear for the body.
 
 ***
 ***

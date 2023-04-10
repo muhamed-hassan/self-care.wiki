@@ -2,7 +2,7 @@
 
 This **message** shall be sent to the manager when your health permits to do so before doing a sick leave.
 
-This represents a mutual respect to your co-workers which translates as a sign of [professionalism](https://www.linkedin.com/pulse/how-professional-your-career-whether-youre-working-hassan-eg-/).
+This represents a mutual ✅ respect to your co-workers which translates as a sign of [professionalism](https://www.linkedin.com/pulse/how-professional-your-career-whether-youre-working-hassan-eg-/).
 
 ***
 

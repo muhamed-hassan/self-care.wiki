@@ -55,6 +55,28 @@ Be clean always mate and stay safe 💪 🧠.
 ***
 ***
 
+### Samples of free outdoor-gyms globally:
 
+![Tir-na-Nog-1-min](https://user-images.githubusercontent.com/17825804/234859543-0785e7dd-66a1-4080-8b26-dce87b8f091d.png)
+
+![0_JS262843459](https://user-images.githubusercontent.com/17825804/234859592-cef4fced-c314-4e01-81f5-9f0a0dc4a0a1.jpg)
+
+![20200226-102837-resized-1](https://user-images.githubusercontent.com/17825804/234859597-c1fe6958-bf59-428b-b3dc-062b9a8f16bb.jpg)
+
+![Daugavpils outdoor gym](https://user-images.githubusercontent.com/17825804/234859603-96ae4750-c061-4e45-a25b-a3ada8c6e9c8.jpg)
+
+![IMG_0768](https://user-images.githubusercontent.com/17825804/234859607-d853d930-a001-41c6-949e-61c80c2635e1.jpg)
+
+![laehiliikuntapaikka-tarjoaa-monipuoliset](https://user-images.githubusercontent.com/17825804/234859688-d24a07a6-ae48-41c8-9d85-6a096c547282.jpg)
+
+![Mount-Bernard-2](https://user-images.githubusercontent.com/17825804/234859735-aad5fe0b-0b51-436d-95ed-0f48cb512b8f.jpg)
+
+![Outdoor-Exercise-Equipment__ScaleWidthWzEyMDBd](https://user-images.githubusercontent.com/17825804/234859749-536c033f-aca6-4e43-84f4-5c4c78fc4cda.png)
+
+![outdoor-gym](https://user-images.githubusercontent.com/17825804/234859796-f800bb89-a509-458f-a76d-666d376ef1d1.jpg)
+
+![outdoorgyms1](https://user-images.githubusercontent.com/17825804/234859803-535009ac-9e49-43b3-a69e-6b9d9cc457b4.jpg)
+
+![The new outdoor gym at St John's Field in Weston-super-Mare](https://user-images.githubusercontent.com/17825804/234859807-2cac457b-9aab-44c8-a9fa-f839307b456f.jpg)
 
 

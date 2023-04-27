@@ -4,7 +4,7 @@ It helps in keeping away 🛡 from [depression](https://en.wikipedia.org/wiki/Ma
 
 ***
 
-![vector-illustration-children-sport_29937-2821](https://user-images.githubusercontent.com/17825804/221239050-e9be6dc2-089e-4247-a586-250a2ab7fb62.png)
+![cartoon-little-happy-children-with-numbers-free-vector](https://user-images.githubusercontent.com/17825804/234858854-5216f7ec-952b-40ea-bcb8-4b05a27ae3fd.png)
 
 **Exercise day:**
 
@@ -51,4 +51,10 @@ Be clean always mate and stay safe 💪 🧠.
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 90 ) O you who have believed, indeed, intoxicants, gambling, [sacrificing on] stone alters [to other than Allah], and divining arrows are but defilement from the work of Satan, so avoid it that you may be successful. ( 91 ) Satan only wants to cause between you animosity and hatred through intoxicants and gambling and to avert you from the remembrance of Allah and from prayer. So will you not desist?` [Sura Al-Maaida - Aya 90 to Aya 91]
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 66 ) And indeed, for you in grazing livestock is a lesson. We give you drink from what is in their bellies - between excretion and blood - pure milk, palatable to drinkers. ( 67 ) And from the fruits of the palm trees and grapevines you take intoxicant and good provision. Indeed in that is a sign for a people who reason. ( 68 ) And your Lord inspired to the bee, "Take for yourself among the mountains, houses, and among the trees and [in] that which they construct. ( 69 ) Then eat from all the fruits and follow the ways of your Lord laid down [for you]." There emerges from their bellies a drink, varying in colors, in which there is healing for people. Indeed in that is a sign for a people who give thought.` [Sura An-Nahl - Aya 66 to Aya 69]
+
+***
+***
+
+
+
 

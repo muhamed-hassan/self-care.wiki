@@ -79,6 +79,12 @@ Be clean always mate and stay safe 💪 🧠.
 
 ![The new outdoor gym at St John's Field in Weston-super-Mare](https://user-images.githubusercontent.com/17825804/234859807-2cac457b-9aab-44c8-a9fa-f839307b456f.jpg)
 
+![lohiapark3](https://user-images.githubusercontent.com/17825804/235339162-30ff53ee-ef32-452b-b109-abb0cb98f16b.jpg)
+
+![Al-barsha-park](https://user-images.githubusercontent.com/17825804/235339164-d2ff5cd1-a4ca-42da-b4e7-8feac0ce7a2c.jpg)
+
+![image](https://user-images.githubusercontent.com/17825804/235339167-ff4fc443-a83c-471b-a3d6-64fb5d8e7b45.jpg)
+
 ***
 
 ![HERO_Blenheim-Palace-Gardens_Credit_Alamy_2GHXTDM](https://user-images.githubusercontent.com/17825804/234860456-e2d8a0fc-568c-4254-940e-82cf55a5a9d7.png)

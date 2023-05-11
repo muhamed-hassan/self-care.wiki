@@ -1,6 +1,6 @@
 **Used text:** `<cityName> weather`
 
-Which means, you just need to replace **`<cityName>`** with your city to get the weather forecasting.
+Which means, you just need to replace **`<cityName>`** with your [city](https://en.wikipedia.org/wiki/City) to get the weather forecasting.
 
 ***
 

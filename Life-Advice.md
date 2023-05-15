@@ -26,7 +26,7 @@ Always use the [pure logic](https://en.wikipedia.org/wiki/Logical_reasoning) �
 
 The aforementioned text 😈 🙈 🙉 🙊 🤡 can be translated in action as mother fuckers savage dogs countryside people who pick up their actions from movies because they were born within [illegal families](https://en.wikipedia.org/wiki/Prostitution) which get evaporated upon identification universally.
 
-**Movie** is defined as `fake virtual reality` that is made via fagots 🤡 😼 🎠 which is a bad example that shall not be followed.
+**Movie** is defined as `fake virtual reality` that is made via fagots 🤡 😼 🎠 which is a bad example that shall not be followed as their [PORN-CONTENT](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/make-up-is-a-dirt-to-the-face).
 
 ***
 

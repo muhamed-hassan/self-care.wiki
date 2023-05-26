@@ -42,8 +42,6 @@ Nice to have a look at [`Human digestive system`](https://en.wikipedia.org/wiki/
 
 Be clean always mate and stay safe 💪 🧠.
 
-
-
 ***
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 173 ) He has only forbidden to you dead animals, blood, the flesh of swine, and that which has been dedicated to other than Allah. But whoever is forced [by necessity], neither desiring [it] nor transgressing [its limit], there is no sin upon him. Indeed, Allah is Forgiving and Merciful.` [Sura Al-Baqara - Aya 173]
@@ -94,4 +92,5 @@ Be clean always mate and stay safe 💪 🧠.
 
 # After applying this kind of free gyms and roads in the public effectively, then there is no need to the `ministry-of-sports` which will be an effective cost reduction in a country's money to be distributed over something else useful.
 
+[Funny list](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Fagots-inside-Information-Technology-and-Software-Industry-Across-the-Globe#martials-arts-section) of bullshit to check it out.
 

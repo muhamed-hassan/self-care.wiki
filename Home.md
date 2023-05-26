@@ -1,4 +1,4 @@
-Kindly note that having a [shower 🚿](https://en.wikipedia.org/wiki/Shower) is based on need. We are not [ROBOTS 👾 🤖](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/funny-comics) mate 😇.
+Kindly note that having a [shower 🚿](https://en.wikipedia.org/wiki/Shower) is based on need. We are not [ROBOTS 👾 🤖](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/funny-comics) mate 😇. Besides doing periodical [tooth brushing](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/tooth-brushing).
 
 Having a [shower](https://en.wikipedia.org/wiki/Shower) via warm (acceptable temperature via body) water is preferred and using COLD ❄ water is for special purposes so it's not a daily routine. 
 

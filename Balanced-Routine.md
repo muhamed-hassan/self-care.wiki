@@ -88,3 +88,10 @@ Be clean always mate and stay safe 💪 🧠.
 ***
 
 ![HERO_Blenheim-Palace-Gardens_Credit_Alamy_2GHXTDM](https://user-images.githubusercontent.com/17825804/234860456-e2d8a0fc-568c-4254-940e-82cf55a5a9d7.png)
+
+***
+***
+
+# After applying this kind of free gyms and roads in the public effectively, then there is no need to the `ministry-of-sports` which will be an effective cost reduction in a country's money to be distributed over something else useful.
+
+

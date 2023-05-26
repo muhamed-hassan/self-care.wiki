@@ -1,4 +1,4 @@
-# To stay away from going to the nearest hospitals as much as you can which will get you inside a large crowd of people that is too harmful and should be made carefully to avoid infecting yourself with uncurbable diseases from ignornats patients who do not keep their health well and follow [social distancing](https://en.wikipedia.org/wiki/Social_distancing) rules.
+# To stay away from going to the nearest hospitals as much as you can which will get you inside a large crowd of people that is too harmful and should be made carefully to avoid infecting yourself with uncurbable diseases from ignornats patients who do not keep their health well and do not follow [social distancing](https://en.wikipedia.org/wiki/Social_distancing) rules.
 
 ***
 ***

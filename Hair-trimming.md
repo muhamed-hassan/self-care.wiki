@@ -19,4 +19,5 @@ You shall be fronting the mirror holding another small-mirror to see your back w
 
 ![8169JtgyaBL _AC_UF1000,1000_QL80_](https://github.com/muhamed-hassan/self-care/assets/17825804/cf7296f6-f56b-43d4-93be-de64a9c82e1e)
 
+![012_LeafScissors_Creative_September_22_22_Cobalt_Scissor_Hand_5606_LR_1x1_v2_1400x](https://github.com/muhamed-hassan/self-care/assets/17825804/b0ccd8dc-3ddc-4e58-892d-b1954fba9e2e)
 

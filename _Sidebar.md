@@ -11,4 +11,5 @@
 7. [How to use navigation from cell phone](https://github.com/muhamed-hassan/self-care/wiki/How-to-use-navigation-from-cell-phone)
 8. [Pain killers](https://github.com/muhamed-hassan/self-care/wiki/Pain-killers)
 9. [Beard shaving](https://github.com/muhamed-hassan/self-care/wiki/Beard-shaving)
-10. [Adapt your clothes according to the weather](https://github.com/muhamed-hassan/self-care/wiki/Adapt-your-clothes-according-to-the-weather)
+10. [Hair trimming](https://github.com/muhamed-hassan/self-care/wiki/Hair-trimming)
+11. [Adapt your clothes according to the weather](https://github.com/muhamed-hassan/self-care/wiki/Adapt-your-clothes-according-to-the-weather)

@@ -14,7 +14,11 @@
 ***
 ***
 
-You can locate the nearest ATM to your home using Google-Maps as below:
+### You can locate the nearest ATM to your home using Google-Maps as below:
+
+**Used text 📝 to search in [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) which you can find in [google search engine 🔍](https://en.wikipedia.org/wiki/Google_Search):** `atm in munich`
+
+You can use [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) via your cell-phone 📱 or your laptop 💻 to get the below results to choose from:
 
 ![image](https://github.com/muhamed-hassan/self-care/assets/17825804/873c086c-55dc-4425-8129-8b3972a015cd)
 

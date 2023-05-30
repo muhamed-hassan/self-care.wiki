@@ -2,7 +2,12 @@
 
 * [Simple tutorial in text format](https://www.wikihow.com/Withdraw-Cash-from-an-Automated-Teller-Machine)
 
-* [Demonstration in video format](https://youtu.be/rIJUFUk38Z0)
+* Demonstration in video format
+  - [i 0](https://youtu.be/rIJUFUk38Z0)
+  - [i 1](https://www.youtube.com/watch?v=GNqgSNqR-0I)
+
+
+
 
 
 

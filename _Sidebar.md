@@ -13,3 +13,4 @@
 9. [Beard shaving](https://github.com/muhamed-hassan/self-care/wiki/Beard-shaving)
 10. [Hair trimming](https://github.com/muhamed-hassan/self-care/wiki/Hair-trimming)
 11. [Adapt your clothes according to the weather](https://github.com/muhamed-hassan/self-care/wiki/Adapt-your-clothes-according-to-the-weather)
+12. [How to use ATM](https://github.com/muhamed-hassan/self-care/wiki/How-to-use-ATM)

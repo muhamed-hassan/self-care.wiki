@@ -1,6 +1,6 @@
 Why we need a physical conditioning routine?
 
-It helps in keeping away 🛡 from [depression](https://en.wikipedia.org/wiki/Major_depressive_disorder) as a regular habit without [burning out](https://en.wikipedia.org/wiki/Occupational_burnout) yourself. You can consider it as daily eating habit. Also avoid being as [this](https://youtu.be/8GNQYipzDHw).
+It helps in keeping away 🛡 from [depression](https://en.wikipedia.org/wiki/Major_depressive_disorder) as a regular habit without [burning out](https://en.wikipedia.org/wiki/Occupational_burnout) yourself. You can consider it as daily eating habit. Also avoid being as [this](https://youtu.be/8GNQYipzDHw) and [assholes](https://www.youtube.com/watch?v=qJ-qX3yrxC0).
 
 Suggested clothes is **cotton ones** as this [example](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/cotton-cloths).
 

@@ -6,6 +6,12 @@
   - [i 0](https://youtu.be/rIJUFUk38Z0)
   - [i 1](https://www.youtube.com/watch?v=GNqgSNqR-0I)
 
+***
+***
+
+![thailand-atm-money-56a378765f9b58b7d0d21946](https://github.com/muhamed-hassan/self-care/assets/17825804/6b794366-b430-479a-8653-eff376cb3cb4)
+
+
 
 
 

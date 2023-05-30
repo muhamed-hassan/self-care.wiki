@@ -11,6 +11,13 @@
 
 ![thailand-atm-money-56a378765f9b58b7d0d21946](https://github.com/muhamed-hassan/self-care/assets/17825804/6b794366-b430-479a-8653-eff376cb3cb4)
 
+***
+***
+
+You can locate the nearest ATM to your home using Google-Maps as below:
+
+![image](https://github.com/muhamed-hassan/self-care/assets/17825804/873c086c-55dc-4425-8129-8b3972a015cd)
+
 
 
 

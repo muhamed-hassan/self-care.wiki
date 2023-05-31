@@ -4,6 +4,8 @@ No need to fucken memorize anything as those [assholes](https://github.com/muham
 
 Finally you have to await their feedback. No need to rush it's life.
 
+**`FYI:`** report = do complain against someone
+
 ***
 ***
 

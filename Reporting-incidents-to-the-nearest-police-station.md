@@ -6,6 +6,8 @@ No need to fucken memorize anything as those [assholes](https://github.com/muham
 
 Finally you have to await their feedback. No need to rush it's life.
 
+You have to put your mobile in **`silent-mode`** to avoid distraction during the conversation with the police-officer. 
+
 ***
 
 ### [`FYI:`](https://en.wikipedia.org/wiki/FYI) 

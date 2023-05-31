@@ -17,7 +17,7 @@ Finally you have to await their feedback. No need to rush it's life.
 
 # References:
 
-[Law](https://en.wikipedia.org/wiki/Law) 📚
+[Law ( Justice = Causality + Damage Effect )](https://en.wikipedia.org/wiki/Law) 📚
 
 |
 

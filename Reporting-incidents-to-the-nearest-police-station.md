@@ -37,3 +37,14 @@ v |
 
 ![police-station-clip-art-for-floor-plan-design-vector](https://github.com/muhamed-hassan/self-care/assets/17825804/411cd4c1-3854-43ec-8bc7-edd5ece36733)
 
+***
+***
+
+### You can locate the nearest police-station to your home using Google-Maps as below:
+
+**Used text 📝 to search in [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) which you can find in [google search engine 🔍](https://en.wikipedia.org/wiki/Google_Search):** `police station in riyadh`
+
+You can use [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) via your cell-phone 📱 or your laptop 💻 to get the below results to choose from:
+
+![image](https://github.com/muhamed-hassan/self-care/assets/17825804/7b7dcad7-70ca-459f-a20a-1a63fc846c6f)
+

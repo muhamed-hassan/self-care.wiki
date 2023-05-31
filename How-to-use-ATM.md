@@ -9,7 +9,7 @@
 ***
 ***
 
-# [`FYA:`](https://en.wiktionary.org/wiki/FYA) you have to follow [social distancing rules](https://en.wikipedia.org/wiki/Social_distancing) while using it, if there is a queue.
+# [`FYA:`](https://en.wiktionary.org/wiki/FYA) you have to follow [social distancing rules](https://en.wikipedia.org/wiki/Social_distancing) while using it, if there is a [queue](https://en.wikipedia.org/wiki/FIFO).
 
 ![thailand-atm-money-56a378765f9b58b7d0d21946](https://github.com/muhamed-hassan/self-care/assets/17825804/6b794366-b430-479a-8653-eff376cb3cb4)
 

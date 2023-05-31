@@ -12,7 +12,7 @@ Suggested clothes is **cotton ones** as this [example](https://github.com/muhame
 
 * [Slow jogging](https://www.wikihow.com/Start-Jogging) or [Slow jumping rope](https://www.wikihow.com/Jump-Rope) in the fresh air
   - Min 10 mins during the 2 days of the weekend.
-* You can add extra items to the program later according to the stamina of your body. 
+* You can add extra items to the program later according to the [stamina](https://en.wikipedia.org/wiki/Endurance) of your body. 
 * Those basic items works for both biological types [males](https://en.wikipedia.org/wiki/Male) ♂️ and [females](https://en.wikipedia.org/wiki/Female) ♀️ considering the biological design differences. 
 * Physical conditioning references upon need:
   - [Aerobic conditioning](https://en.wikipedia.org/wiki/Aerobic_conditioning)

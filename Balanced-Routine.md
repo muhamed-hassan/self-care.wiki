@@ -8,7 +8,7 @@ Suggested clothes is **cotton ones** as this [example](https://github.com/muhame
 
 ![cartoon-little-happy-children-with-numbers-free-vector](https://user-images.githubusercontent.com/17825804/234858854-5216f7ec-952b-40ea-bcb8-4b05a27ae3fd.png)
 
-**Exercise day:**
+### Exercise day:
 
 * Slow jogging or Slow jumping rope in the fresh air
   - Min 10 mins during the 2 days of the weekend.
@@ -21,7 +21,7 @@ Suggested clothes is **cotton ones** as this [example](https://github.com/muhame
 
 ***
 
-**[Nutritioning](https://en.wikipedia.org/wiki/Nutrition) tips on exercise day:** 
+### [Nutritioning](https://en.wikipedia.org/wiki/Nutrition) tips on exercise day:
 
 Nice to have a look at [`Human digestive system`](https://en.wikipedia.org/wiki/Human_digestive_system)
 

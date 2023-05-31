@@ -9,7 +9,7 @@ Finally you have to await their feedback. No need to rush it's life.
 
 # References:
 
-[Law](https://en.wikipedia.org/wiki/Law)
+[Law](https://en.wikipedia.org/wiki/Law) 📚
 
 |
 
@@ -21,4 +21,4 @@ v
 
 v |
 
-[Judiciary](https://en.wikipedia.org/wiki/Judiciary)
+[Judiciary](https://en.wikipedia.org/wiki/Judiciary) 🏛 ⚖️ 📝 

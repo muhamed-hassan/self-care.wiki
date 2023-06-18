@@ -96,3 +96,13 @@ Be clean always mate and stay safe 💪 🧠.
 
 [Funny list](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Fagots-inside-Information-Technology-and-Software-Industry-Across-the-Globe#martials-arts-section) of bullshit to check it out.
 
+***
+***
+
+There is no need to doing sporting activities inside the education phase AKA school and university which are made via ignorants terrorists that have negative effects on the human body.
+
+Those ones shall be done under certain controlled conditions via the practitioner as mentioned at the beginning of the page.
+
+Faculty of physical-education and alikes who do the same function shall be evaporated due to their terror effects on the society as ignorance.
+
+The taught theories inside those sex-shops belongs to the faculties that graduates staff to the #security_authorities AKA military and police ones.

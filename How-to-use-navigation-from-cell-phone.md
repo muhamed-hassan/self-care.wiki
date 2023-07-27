@@ -19,7 +19,9 @@ It's recommended to put your mobile in **`silent-mode`** to avoid distraction du
 
 ***
 
-![6aq2rzl0u4t91](https://user-images.githubusercontent.com/17825804/226162654-f63ebc80-adcf-4f05-b791-6b128bf6ca7b.jpg)
+![Screenshot_20230720_182253_One UI Home](https://github.com/muhamed-hassan/self-care/assets/17825804/b1b404ce-0c5a-414d-a256-5c2acbd24d7f)
+
+![Screenshot_20230724_173403_One UI Home](https://github.com/muhamed-hassan/self-care/assets/17825804/d2fc2c17-89d9-4067-8b03-3d94a94f4e2c)
 
 ![NextPit_GPS_Google_Maps](https://user-images.githubusercontent.com/17825804/226162863-4a1fae89-f6a1-4620-9332-f829c915a9a2.jpg)
 

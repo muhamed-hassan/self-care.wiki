@@ -72,3 +72,7 @@ Upon identifying those [crazy mothers](http://immature%20personality%20disorder%
 The aforementioned text is directed to hypocrite 🎭 savage dogs 💩 🙈 🙉 🙊 🦄 🐷 who take a religious cover 🎭 to hide their nasty doings 🤪 🤡 😵 🤥 🤓 underneath it without reusing the [science ](https://en.wikipedia.org/wiki/Education)📚 wisely 🧠.
 
 Advice for both [Males](https://en.wikipedia.org/wiki/Male) 👦 ♂️ vs. [Females](https://en.wikipedia.org/wiki/Female) 👧 ♀️, always stay clean and keep your secrets in private 🛡 besides enjoy your own life by re-using the science 📚 which is left to us via the [prophets](https://en.wikipedia.org/wiki/Prophets_and_messengers_in_Islam) to avoid seeing the hell 🔥 before the end of your life time 😇. 
+
+***
+
+> Source as a Reference [We don't memorize it mate 😇] from Quran: `( 45 ) And We ordained for them therein a life for a life, an eye for an eye, a nose for a nose, an ear for an ear, a tooth for a tooth, and for wounds is legal retribution. But whoever gives [up his right as] charity, it is an expiation for him. And whoever does not judge by what Allah has revealed - then it is those who are the wrongdoers.` [Sura Al-Maaida - Aya 45]

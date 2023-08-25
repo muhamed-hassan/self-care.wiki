@@ -42,6 +42,8 @@ Nice to have a look at [`Human digestive system`](https://en.wikipedia.org/wiki/
 * [Water](https://en.wikipedia.org/wiki/Water) to hydrate your [body](https://en.wikipedia.org/wiki/Human_body) well.
 * [Vitamins](https://en.wikipedia.org/wiki/Vitamin).
 
+[Why humans ONLY should eat/drink?](https://en.wikipedia.org/wiki/Metabolism)
+
 Be clean always mate and stay safe 💪 🧠.
 
 ***

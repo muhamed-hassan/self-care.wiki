@@ -17,3 +17,9 @@ Also you can use the cell-phone model to have a full review about it before buyi
 [**`Google Pixel 7a review`**](https://www.youtube.com/watch?v=76NIgPzzQpY)
 
 **Used text in searching youtube:** `<Cell-Phone Model> review`
+
+***
+
+Finally you need to have an official [SIM-card](https://en.wikipedia.org/wiki/SIM_card) to go online, so your [safe choice](https://en.wikipedia.org/wiki/List_of_telephone_operating_companies) is to pick up the one that is under the **`government supervision`**, because the other ones will be vanished soon due to the stolen underlying infrastructure.
+
+If you have time, then you can visit its official website to check their mobile-app to be able to manage the SIM-card a bit till it becomes fully mature in the future. At least give it a shot.

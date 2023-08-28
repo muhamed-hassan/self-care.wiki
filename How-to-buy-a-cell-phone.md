@@ -2,6 +2,10 @@ First of all, you can use the instructions mentioned [**`HERE`**](https://github
 
 ***
 
+What is a [Smartphone](https://en.wikipedia.org/wiki/Smartphone)?
+
+***
+
 You can browse this [**`website`**](https://www.gsmarena.com/) to find the proper specifications to your future cell-phone according to your budget in your country according to availability.
 
 ***

@@ -2,7 +2,9 @@ First of all, you can use the instructions mentioned [**`HERE`**](https://github
 
 ***
 
-What is a [Smartphone](https://en.wikipedia.org/wiki/Smartphone)?
+What is a [smartphone](https://en.wikipedia.org/wiki/Smartphone)?
+
+[List of Android smartphones.](https://en.wikipedia.org/wiki/List_of_Android_smartphones)
 
 ***
 

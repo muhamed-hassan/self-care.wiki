@@ -15,3 +15,4 @@
 11. [Adapt your clothes according to the weather](https://github.com/muhamed-hassan/self-care/wiki/Adapt-your-clothes-according-to-the-weather)
 12. [How to use ATM](https://github.com/muhamed-hassan/self-care/wiki/How-to-use-ATM)
 13. [Reporting incidents to the nearest police station](https://github.com/muhamed-hassan/self-care/wiki/Reporting-incidents-to-the-nearest-police-station)
+14. [How to buy a cell phone](https://github.com/muhamed-hassan/self-care/wiki/How-to-buy-a-cell-phone)

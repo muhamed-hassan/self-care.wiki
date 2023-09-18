@@ -6,6 +6,8 @@ If you're [sick 🤢 🤒 🤮 💊 🤕 🤧](https://en.wikipedia.org/wiki/Dis
 
 Always start building yourself from a young age 🧠 💪 as much as you can. Start read a bit about [self study](https://www.wikihow.com/Be-Self-Learning) and [independence](https://www.wikihow.com/Be-Independent) 🖊 💪. Make your clean own money using [**cash 💶**](https://en.wikipedia.org/wiki/Cash) and [**bank card 💳**](https://en.wikipedia.org/wiki/Bank_card) **after** LEGAL [education](https://en.wikipedia.org/wiki/Education) which is subject to a [government](https://en.wikipedia.org/wiki/Government) as [university education](https://en.wikipedia.org/wiki/University) or [vocational education](https://en.wikipedia.org/wiki/Vocational_education) because it'll will give you a good opportunity to work via **acquired skills** whether in the governmental entities or it's economical (corporations) entities as [banks 🏦 🏧](https://en.wikipedia.org/wiki/Bank) regardless its name. Upon getting a [job](https://en.wikipedia.org/wiki/Work_(human_activity)) after graduation, start looking to open a [bank account](https://en.wikipedia.org/wiki/Bank_account) for [salary](https://en.wikipedia.org/wiki/Salary) transfer and money management like having a side account called [deposit](https://en.wikipedia.org/wiki/Deposit_(finance)) to have a fluctuated incremental interest value along the time ⏰ 💰 💯. Just ask about its nature upon asking the [bank 🏦 🏧](https://en.wikipedia.org/wiki/Bank) as a customer.
 
+**`FYI:`** having any kind of bank account requires a recurring fees of keeping and managing those accounts from the bank side.
+
 ***
 
 ![1](https://user-images.githubusercontent.com/17825804/215682908-5c221a5b-23d6-494e-8fca-8cf29c82b81a.jpg)

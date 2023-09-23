@@ -16,3 +16,4 @@
 12. [How to use ATM](https://github.com/muhamed-hassan/self-care/wiki/How-to-use-ATM)
 13. [Reporting incidents to the nearest police station](https://github.com/muhamed-hassan/self-care/wiki/Reporting-incidents-to-the-nearest-police-station)
 14. [How to buy a cell phone](https://github.com/muhamed-hassan/self-care/wiki/How-to-buy-a-cell-phone)
+15. [Free office applications from Google](https://github.com/muhamed-hassan/self-care/wiki/Free-office-applications-from-Google)

@@ -3,3 +3,11 @@ Those applications are similar to ms-office package without the need of local in
 ***
 
 ![image](https://github.com/muhamed-hassan/self-care/assets/17825804/28b0f4cb-6694-4381-91fb-bf4863ed2b1f)
+
+***
+
+[Google_Docs](https://en.wikipedia.org/wiki/Google_Docs) and you can open it from [`here`](https://docs.google.com/document/u/0/) after signing in.
+
+[Google_Sheets](https://en.wikipedia.org/wiki/Google_Sheets) and you can open it from [`here`](https://docs.google.com/spreadsheets/u/0/) after signing in.
+
+[Google_Slides](https://en.wikipedia.org/wiki/Google_Slides) and you can open it from [`here`](https://docs.google.com/presentation/u/0/) after signing in.

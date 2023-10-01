@@ -35,3 +35,8 @@ It's recommended to put your mobile in **`silent-mode`** to avoid distraction du
 ![l-intro-1659476605](https://user-images.githubusercontent.com/17825804/226162869-8eb2f8a0-4706-446a-9733-6af57f07dad6.jpg)
 
 ![IMG_8340](https://user-images.githubusercontent.com/17825804/226162661-18f09c01-603b-450b-b80a-a5ca6a1b3a45.jpg)
+
+***
+***
+
+**`mobile-data package`** should be [fixed](https://github.com/muhamed-hassan/safe_planet/wiki/Global-Internet-Issue) and made as science says since the design phase. Internet download/upload should be unlimited besides its speed when the underlying infrastructure get acquired back from the thieves via a reasonable monthly subscription.

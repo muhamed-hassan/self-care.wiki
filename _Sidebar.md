@@ -19,3 +19,4 @@
 15. [Free office applications from Google](https://github.com/muhamed-hassan/self-care/wiki/Free-office-applications-from-Google)
 16. [How to send OR receive a parcel using postal office](https://github.com/muhamed-hassan/self-care/wiki/How-to-send-OR-receive-a-parcel-using-postal-office)
 17. [How to handle social engineering?](https://github.com/muhamed-hassan/self-care/wiki/How-to-handle-social-engineering%3F)
+18. [Time management for self re‐healing](https://github.com/muhamed-hassan/self-care/wiki/Time-management-for-self-re%E2%80%90healing)

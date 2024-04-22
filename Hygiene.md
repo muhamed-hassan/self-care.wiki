@@ -22,3 +22,5 @@
   - [Improve your breathing](https://www.wikihow.com/Improve-Your-Breathing)
 
 * [How to set healthy boundaries to protect yourself without crossing the limits? 🧠 💪 🔋 💯](https://github.com/muhamed-hassan/self-care/wiki/How-to-set-healthy-boundaries-to-protect-yourself-without-crossing-the-limits%3F)
+
+* [How to remove the bad smell of feet?](https://github.com/muhamed-hassan/self-care/wiki/How-to-remove-the-bad-smell-of-feet%3F)

@@ -1,4 +1,4 @@
-# As deodorant-sticks OR deodorant-balls.
+# As deodorant-stick OR deodorant-ball.
 
 ***
 

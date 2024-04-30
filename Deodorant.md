@@ -18,6 +18,6 @@
 
 ***
 
-### Warning 🛡 ⚠:
+### [Warning 🛡 ⚠](https://github.com/muhamed-hassan/self-care/wiki/bad-types-of-deodorants):
 
 Types that enables you usage for one time from a distance is better to avoid accumulating bad-smell along the time on the deodorant.

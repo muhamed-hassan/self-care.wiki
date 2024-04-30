@@ -15,3 +15,9 @@
 1. After shower 🚿
 2. Dry yourself well using a cotton [towel](https://en.wikipedia.org/wiki/Towel)
 3. Then use it, under your arms
+
+***
+
+### Warning 🛡 ⚠:
+
+Types that enables you usage for one time from a distance is better to avoid accumulating bad-smell along the time on the deodorant.

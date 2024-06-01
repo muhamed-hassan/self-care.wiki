@@ -76,3 +76,14 @@ Advice for both [Males](https://en.wikipedia.org/wiki/Male) 👦 ♂️ vs. [Fem
 ***
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 45 ) And We ordained for them therein a life for a life, an eye for an eye, a nose for a nose, an ear for an ear, a tooth for a tooth, and for wounds is legal retribution. But whoever gives [up his right as] charity, it is an expiation for him. And whoever does not judge by what Allah has revealed - then it is those who are the wrongdoers.` [Sura Al-Maaida - Aya 45]
+
+***
+***
+
+احذر من أصحاب العادات الوثنية نظرا لمدى خطورتهم فى التعامل مع الاخرين لأنهم ملاحدة لا يؤمنون بوجود الرب.
+تتحكم فيهم اهواءهم الشخصية وغرزيتهم الحيوانية بحيث لا يوجد لديهم شرف او كرامة او عهد ومنافقين بطبعهم و يتميزون بالصوت الصاخب مثل الرعاع حين تحدثهم مع الآخرين ، وفرض أرائهم حين مناقشة اى موضوع معهم.
+ذوات رائحة كريهة مثل الكائنات البدائية الريفين المنعزلين عن الحضر حيث انهم لا يهتمون بمظهرهم العام ونظافتهم الشخصية. 
+
+ويتميزون بعدم اتقانهم لعملهم وإفتعال المشاكل مع الاخرين دائما و الطبيعة الهمجية المنفرة الغير مقبولة.
+لذلك يجب توخى الحذر وتحجيم هولاء الأشخاص عقليا او بالقوة المفرطة ان لزم الأمر كالكلب الهائج ، ثم الابلاغ عنهم الجهات المختصة (مشرفين العمل ، الشرطة ، ...) لتحجيم اضرارهم على المحيط وعلى النفس بقدر الإمكان.
+

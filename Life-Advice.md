@@ -80,6 +80,8 @@ Advice for both [Males](https://en.wikipedia.org/wiki/Male) 👦 ♂️ vs. [Fem
 ***
 ***
 
+# Warning 🛡 ⚠:
+
 احذر من أصحاب العادات الوثنية نظرا لمدى خطورتهم فى التعامل مع الاخرين لأنهم ملاحدة لا يؤمنون بوجود الرب.
 تتحكم فيهم اهواءهم الشخصية وغرزيتهم الحيوانية بحيث لا يوجد لديهم شرف او كرامة او عهد ومنافقين بطبعهم و يتميزون بالصوت الصاخب مثل الرعاع حين تحدثهم مع الآخرين ، وفرض أرائهم حين مناقشة اى موضوع معهم.
 ذوات رائحة كريهة مثل الكائنات البدائية الريفين المنعزلين عن الحضر حيث انهم لا يهتمون بمظهرهم العام ونظافتهم الشخصية. 
@@ -87,3 +89,6 @@ Advice for both [Males](https://en.wikipedia.org/wiki/Male) 👦 ♂️ vs. [Fem
 ويتميزون بعدم اتقانهم لعملهم وإفتعال المشاكل مع الاخرين دائما و الطبيعة الهمجية المنفرة الغير مقبولة.
 لذلك يجب توخى الحذر وتحجيم هولاء الأشخاص عقليا او بالقوة المفرطة ان لزم الأمر كالكلب الهائج ، ثم الابلاغ عنهم الجهات المختصة (مشرفين العمل ، الشرطة ، ...) لتحجيم اضرارهم على المحيط وعلى النفس بقدر الإمكان.
 
+Beware of those with pagan customs because of how dangerous they are in dealing with others because they are atheists and do not believe in the existence of God. They are controlled by their personal whims and animal instincts, such that they have no honor, dignity, or covenant, and they are hypocritical by nature. They are characterized by a loud voice like rabble when they talk to others, and impose their opinions when discussing any topic with them. They have a foul smell, like countryside primitive creatures who are isolated from urban areas, as they do not care about their general appearance and personal hygiene.
+
+They are characterized by their lack of proficiency in their work, always causing problems with others, and their unacceptable, repulsive, barbaric nature. Therefore, caution must be exercised and these people must be restrained mentally or with excessive force, if necessary, like a savage dog, and then report them to the competent authorities (work supervisors, police, ...) in order to limit their harm to the surroundings and to oneself as much as possible.

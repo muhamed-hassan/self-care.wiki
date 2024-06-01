@@ -4,8 +4,17 @@
 
 ***
 
-### Protective healthy towels during `period`:
+# Protective healthy towels during `period`:
 
-Always keep yourself clean via water **especially** during this time and use those protective healthy towels.
+### Follow this daily routine during your `period`:
+
+* At the end of day
+  - wash your [vagina](https://en.wikipedia.org/wiki/Vagina) well using running water
+  - wash your hands well via running water and soap
+  - wear clean underwear to avoid bacterial diseases with time
+* At the beginning of day
+  - wash your [vagina](https://en.wikipedia.org/wiki/Vagina) well using running water
+  - wash your hands well via running water and soap
+  - wear the `protective healthy towels` whether its a custom product as below or a normal towel made for this purpose
 
 ![71zt4nNILJL](https://user-images.githubusercontent.com/17825804/216530291-7d97dfa0-3845-4963-97cb-e73777fbcdf9.jpg)

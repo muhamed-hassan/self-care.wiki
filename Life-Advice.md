@@ -92,3 +92,8 @@ Advice for both [Males](https://en.wikipedia.org/wiki/Male) 👦 ♂️ vs. [Fem
 Beware of those with pagan customs because of how dangerous they are in dealing with others because they are atheists and do not believe in the existence of God. They are controlled by their personal whims and animal instincts, such that they have no honor, dignity, or covenant, and they are hypocritical by nature. They are characterized by a loud voice like rabble when they talk to others, and impose their opinions when discussing any topic with them. They have a foul smell, like countryside primitive creatures of unknown parentage who are isolated from urban areas, as they do not care about their general appearance and personal hygiene.
 
 They are characterized by their lack of proficiency in their work, always causing problems with others, and their unacceptable, repulsive, barbaric nature. Therefore, caution must be exercised and these people must be restrained mentally or with excessive force, if necessary, like a savage dog, and then report them to the competent authorities (work supervisors, police, ...) in order to limit their harm to the surroundings and to oneself as much as possible.
+
+الفلاحين البدو المنعزلين القدماء هم أول من وضع أسس علم التعريصيات و فقرة الشرمطة-تايم للترفيه والمجون والفجور لإدارة شئون حياتهم الكلاب الهمجية المشردة التى تعيث فسادا فى الأرض بلا هدف أو مأوى.
+
+علم التعريصيات = [pimp-ology](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents)
+فقرة الشرمطة-تايم = [non-sense activities of terror corporations](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Countryside-savage-dogs)

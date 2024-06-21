@@ -95,6 +95,6 @@ They are characterized by their lack of proficiency in their work, always causin
 
 الفلاحين البدو المنعزلين القدماء هم أول من وضع أسس علم التعريصيات و فقرة الشرمطة-تايم للترفيه والمجون والفجور لإدارة شئون حياتهم كالكلاب الهمجية المشردة التى تعيث فسادا فى الأرض بلا هدف أو مأوى.
 
-علم التعريصيات = [pimp-ology](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents)
+علم التعريصيات = [pimp-ology](https://en.wikipedia.org/wiki/Nepotism)
 
 فقرة الشرمطة-تايم = [non-sense activities of terror corporations](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Countryside-savage-dogs)

@@ -93,7 +93,7 @@ Beware of those with pagan customs because of how dangerous they are in dealing 
 
 They are characterized by their lack of proficiency in their work, always causing problems with others, and their unacceptable, repulsive, barbaric nature. Therefore, caution must be exercised and these people must be restrained mentally or with excessive force, if necessary, like a savage dog, and then report them to the competent authorities (work supervisors, police, ...) in order to limit their harm to the surroundings and to oneself as much as possible.
 
-الفلاحين البدو المنعزلين القدماء هم أول من وضع أسس علم التعريصيات و الشرمطة-بارتى للترفيه والمجون والفجور لإدارة شئون حياتهم كالكلاب الهمجية المشردة التى تعيث فسادا فى الأرض بلا هدف أو مأوى.
+الفلاحين البدو المنعزلين القدماء هم أول من وضع أسس علم التعريصيات و الشرمطة-بارتى للترفيه والمجون والفجور ونشر الفاحشة - لإدارة شئون حياتهم كالكلاب الهمجية المشردة التى تعيث فسادا فى الأرض بلا هدف أو مأوى.
 
 علم التعريصيات = [pimp-ology](https://en.wikipedia.org/wiki/Nepotism)
 

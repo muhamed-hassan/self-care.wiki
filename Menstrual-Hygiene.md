@@ -4,7 +4,7 @@
 
 ***
 
-# Protective healthy towels during `period`:
+# Protective healthy towels during [`period`](https://en.wikipedia.org/wiki/Menstruation):
 
 ### Follow this daily routine during your `period`:
 

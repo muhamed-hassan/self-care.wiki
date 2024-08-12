@@ -1,8 +1,8 @@
 ![or-set-fashion-female-shirt-jacket-suit-skirt-illustration_102902-3415](https://user-images.githubusercontent.com/17825804/221240711-091722c7-60fb-417e-bffb-26d7eb990124.png)
 
 Buy your own clothes via [cash 💶](https://en.wikipedia.org/wiki/Cash) or [bank card 💳](https://en.wikipedia.org/wiki/Bank_card) from the [clothes store 👕 🧦 👖 👙 🩲 👚 👟 🧥 🧤 🧣](https://github.com/muhamed-hassan/self-care/wiki/Clothes-store):
-* [men 👦 ♂️](https://github.com/muhamed-hassan/self-care/wiki/men-clothes)
-* [women 👧 ♀️](https://github.com/muhamed-hassan/self-care/wiki/women-clothes)
+* [men 👦 ♂️](https://github.com/muhamed-hassan/self-care/wiki/men-clothes) **=> Samples to be followed if you liked them**
+* [women 👧 ♀️](https://github.com/muhamed-hassan/self-care/wiki/women-clothes) **=> Samples to be followed if you liked them**
 
 **Not ❌ ⛔ 🚫 🛡 ⚠ 🔥 🚨** the _clothes of whores or gays as tight and torn ones_ 🤢 🤡 💩 🐷 ☠ because it belongs to [uneducated peoples](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents).
 

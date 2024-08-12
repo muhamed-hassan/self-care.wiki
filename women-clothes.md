@@ -9,9 +9,9 @@ It means not ❌ wearing as uneducated 🤡 💩 people AKA [whores](https://en.
 
 ![025440_pur_alaskan_womens_3_in_1_long_waterproof_jacket_wms_aw21_01](https://user-images.githubusercontent.com/17825804/220279964-f39efef7-c265-4e0e-a362-6db313e32f04.jpg)
 
-![Benetton_22A_1033D2456_3A8_P_Full_Card_h](https://user-images.githubusercontent.com/17825804/220280031-99e76308-34ba-4943-a6af-ca2c7294da48.png)
+![71eIiu-2uxL _AC_SX569_](https://github.com/user-attachments/assets/2e0fea7e-79f2-42aa-b2e0-9368bb2c1cf1)
 
-![Benetton_22A_4DHHDF01H_902_F_Full_Card_v](https://user-images.githubusercontent.com/17825804/220280106-36412608-5a04-40cc-ac47-fe1f3e407a8f.png)
+![610ZCU7THFL _AC_SX679_](https://github.com/user-attachments/assets/c1f7488a-cce6-4e72-8402-eceb78d58aac)
 
 ***
 

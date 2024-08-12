@@ -7,15 +7,9 @@ It means not ❌ wearing as uneducated 🤡 💩 people AKA [whores](https://en.
 
 ![025384_jbl_isla_ii_womens_extreme_down_jacket_wms_aw21_02](https://user-images.githubusercontent.com/17825804/220279932-bfe15eab-26bb-4633-8665-ed910e75c092.jpg)
 
-***
-
 ![025440_pur_alaskan_womens_3_in_1_long_waterproof_jacket_wms_aw21_01](https://user-images.githubusercontent.com/17825804/220279964-f39efef7-c265-4e0e-a362-6db313e32f04.jpg)
 
-***
-
 ![Benetton_22A_1033D2456_3A8_P_Full_Card_h](https://user-images.githubusercontent.com/17825804/220280031-99e76308-34ba-4943-a6af-ca2c7294da48.png)
-
-***
 
 ![Benetton_22A_4DHHDF01H_902_F_Full_Card_v](https://user-images.githubusercontent.com/17825804/220280106-36412608-5a04-40cc-ac47-fe1f3e407a8f.png)
 
@@ -47,11 +41,7 @@ Be aware of your hair cleanness ✅ 💯 upon wearing it as washing it daily whe
 
 ![71Z-ZwqzyQL _AC_UF1000,1000_QL80_](https://user-images.githubusercontent.com/17825804/220280898-4009f265-e395-4121-af17-84c0a01a48ee.jpg)
 
-***
-
 ![whitesneakers-2048px-4187](https://user-images.githubusercontent.com/17825804/220280927-f11cceaf-bbc3-4ebe-83e1-571c54f73a91.jpg)
-
-***
 
 ![l_20222-w2g431z8-k00_a](https://user-images.githubusercontent.com/17825804/220281460-1497a7ae-cd29-4fe6-b7ee-61245287c3b9.png)
 

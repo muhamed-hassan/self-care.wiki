@@ -19,7 +19,7 @@ It means not ❌ wearing as uneducated 🤡 💩 people AKA [whores](https://en.
 
 ![819i0F27jXL _AC_SX679_](https://github.com/user-attachments/assets/ef1d9249-e525-4e90-9027-1a0bc4888216)
 
-![712h3fgzzJL _AC_SY741_](https://github.com/user-attachments/assets/bbd084b3-2556-4bae-aad6-2e70083812cc)
+![71IzE9JvEWL _AC_SX569_](https://github.com/user-attachments/assets/79830601-94f9-4654-90ff-83f42788411f)
 
 ***
 

@@ -18,15 +18,11 @@
 
 ***
 
-![309](https://user-images.githubusercontent.com/17825804/220279416-a33e2930-71d5-4d01-8489-10f40c7b360b.jpg)
+![71eB8mpAJzL _AC_SX466_](https://github.com/user-attachments/assets/81102b42-eee6-4d1c-9b32-c03a01ba40d9)
 
-***
+![81LQKqWP-SL _AC_SX466_](https://github.com/user-attachments/assets/99c6bc08-9e5e-40c9-bd04-21b9308a4d99)
 
-![1596_1](https://user-images.githubusercontent.com/17825804/220279461-b7f6ad89-095c-4935-b604-72771f51da90.jpg)
-
-***
-
-![BluePrint_2-2-min](https://user-images.githubusercontent.com/17825804/220279496-71b36c9d-5091-4c25-b417-3b6a86d1151c.jpg)
+![8173Udo-b-L _AC_SX466_](https://github.com/user-attachments/assets/c3181c8a-083c-4961-bc0a-93c83090e748)
 
 ***
 
@@ -52,11 +48,7 @@
 
 ![FAH0ONLHF243DZ5](https://user-images.githubusercontent.com/17825804/220279628-7c64a3e2-999f-45db-9921-b5caec380905.png)
 
-***
-
 ![whitesneakers-2048px-4187 (1)](https://user-images.githubusercontent.com/17825804/220279709-f21a820a-00ad-4c08-8b95-d209a32db43b.jpg)
-
-***
 
 ![71fEyN7iQaL _AC_SX575_](https://github.com/user-attachments/assets/e9b06972-fb2d-4734-9939-9f97291b6ccf)
 

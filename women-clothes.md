@@ -17,6 +17,10 @@ It means not ❌ wearing as uneducated 🤡 💩 people AKA [whores](https://en.
 
 ![s-l1600](https://user-images.githubusercontent.com/17825804/220280179-c74f48d5-a699-4f08-9531-ab9698293663.jpg)
 
+![819i0F27jXL _AC_SX679_](https://github.com/user-attachments/assets/ef1d9249-e525-4e90-9027-1a0bc4888216)
+
+![712h3fgzzJL _AC_SY741_](https://github.com/user-attachments/assets/bbd084b3-2556-4bae-aad6-2e70083812cc)
+
 ***
 
 ### Sample of a clean head-cover (Veil): 

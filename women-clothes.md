@@ -25,6 +25,10 @@ It means not ❌ wearing as uneducated 🤡 💩 people AKA [whores](https://en.
 
 ***
 
+![71s4ej71miL _SL1500_](https://github.com/user-attachments/assets/30ca99e2-dec0-476c-9f65-ecca7f4caec3)
+
+***
+
 ### Sample of a clean head-cover (Veil): 
 
 Be aware of your hair cleanness ✅ 💯 upon wearing it as washing it daily when you wake up during the morning via warm water 💧 🌡 like [males 👦 ♂️](https://en.wikipedia.org/wiki/Male) and the same during having a shower, because it's like the [ice-cap 🧣 🧤 ❄ ☃](https://github.com/muhamed-hassan/self-care/wiki/ice-cap) that you can wear during winter AKA cold weather. 

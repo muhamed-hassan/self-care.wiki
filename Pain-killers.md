@@ -26,9 +26,20 @@ Ask to buy **PARACETMOL** from the [pharmacy](https://en.wikipedia.org/wiki/Phar
 
 Just read the usage instructions inside the tablets package.
 
-
-
 ***
 
 ![Paracetamol-Adco-2](https://github.com/muhamed-hassan/self-care/assets/17825804/41f84d77-5ee9-488d-a466-5d40e2c56771)
 
+***
+***
+***
+***
+
+Handling [bruise](https://en.wikipedia.org/wiki/Bruise) or [myositis](https://en.wikipedia.org/wiki/Myositis) using **[VOLTAREN](https://en.wikipedia.org/wiki/Diclofenac)**
+
+`Cure:` 
+* Put the ointment on your skin before going to sleep at night everyday till you feel better.
+
+***
+
+![92044](https://github.com/user-attachments/assets/d5f4be07-8058-40fc-afa9-2fc0ea7acc7c)

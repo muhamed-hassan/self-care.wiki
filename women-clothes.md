@@ -4,6 +4,8 @@ It means not ❌ wearing as uneducated 🤡 💩 people AKA [whores](https://en.
 
 Be a good person by having **`Saint Mary (Mariam in Arabic)`** a good example because it has a similar degree as prophets. Also it was the mother of the **`Prophet Issa`** who had the bible from GOD to the world.
 
+> Source as a Reference [We don't memorize it mate 😇] from Quran: `( 43 ) O Mary, be devoutly obedient to your Lord and prostrate and bow with those who bow [in prayer]." ( 44 ) That is from the news of the unseen which We reveal to you, [O Muhammad]. And you were not with them when they cast their pens as to which of them should be responsible for Mary. Nor were you with them when they disputed. ( 45 ) [And mention] when the angels said, "O Mary, indeed Allah gives you good tidings of a word from Him, whose name will be the Messiah, Jesus, the son of Mary - distinguished in this world and the Hereafter and among those brought near [to Allah]. ( 46 ) He will speak to the people in the cradle and in maturity and will be of the righteous." ( 47 ) She said, "My Lord, how will I have a child when no man has touched me?" [The angel] said, "Such is Allah; He creates what He wills. When He decrees a matter, He only says to it, 'Be,' and it is. ( 48 ) And He will teach him writing and wisdom and the Torah and the Gospel` [Sura Aal-Imran - Aya 43 to Aya 48]
+
 ***
 ***
 

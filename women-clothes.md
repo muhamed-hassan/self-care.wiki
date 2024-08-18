@@ -2,6 +2,8 @@
 
 It means not ❌ wearing as uneducated 🤡 💩 people AKA [whores](https://en.wikipedia.org/wiki/Uncontacted_peoples). It's a protective 🛡 wear for the body.
 
+Be a good person by having **`Saint Mary (Mariam in Arabic)`** a good example because it has a similar degree as prophets. Also it was the mother of the **`Prophet Issa`** who had the bible from GOD to the world.
+
 ***
 ***
 

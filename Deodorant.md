@@ -14,7 +14,7 @@
 
 1. After shower 🚿
 2. Dry yourself well using a cotton [towel](https://en.wikipedia.org/wiki/Towel)
-3. Then use it over your armpit
+3. Then use it on your armpit
 
 ***
 

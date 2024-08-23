@@ -1,6 +1,6 @@
 [Overview over Human Body](https://en.wikipedia.org/wiki/Human_body) 👀 👂 👃 👣 👅 👄 🧠
 
-[Male](https://en.wikipedia.org/wiki/Male) 👦 ♂️ vs. [Female](https://en.wikipedia.org/wiki/Female) 👧 ♀️ AKA know your gender so you can handle it later properly during your lifetime without embarrass or hurt yourself.
+[Male](https://en.wikipedia.org/wiki/Male) 👦 ♂️ vs. [Female](https://en.wikipedia.org/wiki/Female) 👧 ♀️ AKA know your gender so you can handle it later properly during your lifetime without embarrass or hurt yourself. Besides its good to read about the symptoms of [puberty](https://en.wikipedia.org/wiki/Puberty), so you can be aware your physiological changes over the time.
 
 ### [**Insider Science => The Human Body Playlist**](https://www.youtube.com/playlist?list=PL8WDfn06DASkowj9buUg7c6L2fxLZNatZ)
 

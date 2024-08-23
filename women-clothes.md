@@ -70,3 +70,10 @@ Be aware of your hair cleanness ✅ 💯 upon wearing it as washing it daily whe
 ![7105vWjbTJL _AC_SX569_](https://github.com/muhamed-hassan/self-care/assets/17825804/f474f008-7f69-4044-a31d-e60fba240bc5)
 
 ![713Og-pjL-L _AC_SY550_](https://github.com/muhamed-hassan/self-care/assets/17825804/5738a684-0c64-4117-ab55-2affbaed10db)
+
+***
+
+![71WqhwH5U4L _AC_SL1500_](https://github.com/user-attachments/assets/341d1070-c6e2-4f0a-a30d-44f405e278eb)
+
+![816-O2xXwEL _AC_SL1500_](https://github.com/user-attachments/assets/13cd37b5-c56f-41d5-9847-73d5b20a1309)
+

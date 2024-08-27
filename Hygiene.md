@@ -31,3 +31,5 @@
 * [How to remove the bad smell of feet?](https://github.com/muhamed-hassan/self-care/wiki/How-to-remove-the-bad-smell-of-feet%3F)
 
 * [Shaving armpits and pubic hair [**`optional-habit`**]](https://github.com/muhamed-hassan/self-care/wiki/Shaving-armpits-and-pubic-hair)
+
+* [balanced physical conditioning routine](https://github.com/muhamed-hassan/self-care/wiki/Balanced-Routine)

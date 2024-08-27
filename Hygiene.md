@@ -24,3 +24,5 @@
 * [How to set healthy boundaries to protect yourself without crossing the limits? 🧠 💪 🔋 💯](https://github.com/muhamed-hassan/self-care/wiki/How-to-set-healthy-boundaries-to-protect-yourself-without-crossing-the-limits%3F)
 
 * [How to remove the bad smell of feet?](https://github.com/muhamed-hassan/self-care/wiki/How-to-remove-the-bad-smell-of-feet%3F)
+
+* [Shaving armpits and pubic hair [**`optional-habit`**]](https://github.com/muhamed-hassan/self-care/wiki/Shaving-armpits-and-pubic-hair)

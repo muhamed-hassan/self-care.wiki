@@ -16,7 +16,12 @@
 
 * [Deodorant](https://github.com/muhamed-hassan/self-care/wiki/Deodorant)
 
-* [Menstrual hygiene => Females ♀️ ONLY](https://github.com/muhamed-hassan/self-care/wiki/Menstrual-Hygiene)
+* Females ♀️ **ONLY**
+  - [Menstrual hygiene](https://github.com/muhamed-hassan/self-care/wiki/Menstrual-Hygiene)
+
+* Males ♂ **ONLY**
+  - [Beard shaving](https://github.com/muhamed-hassan/self-care/wiki/Beard-shaving)
+  - [Hair trimming](https://github.com/muhamed-hassan/self-care/wiki/Hair-trimming)
 
 * [Healthy Breathing Habits](https://en.wikipedia.org/wiki/Breathing)
   - [Improve your breathing](https://www.wikihow.com/Improve-Your-Breathing)

@@ -10,6 +10,23 @@ Always start building yourself from a young age 🧠 💪 as much as you can. St
 
 ***
 
+# If you do not want to live with your family and you do not plan to marry someone, then you have to do the following:
+
+[Buy a flat from the government](https://github.com/muhamed-hassan/safe_planet/wiki/Annual-announcements-regarding-housing) via it's public channels for long term stay.
+  * **Flat model:** [1 room, 1 living, 1 kitchen, 1 bathroom, 1 balcony].   
+  * Plan for flat utilities as:
+    - [Gas](https://en.wikipedia.org/wiki/Gas) subscription 
+    - [Water 💧](https://en.wikipedia.org/wiki/Water) subscription 
+      - Do not follow the [rumors 🛡 ⚠ ⛔ 🚫 ❌](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/rumors-about-clean-water) of countryside savage dogs about clean water, because the water of any legal-flat is already clean because the usage of a governmental service called [water-purification](https://en.wikipedia.org/wiki/Water_purification)-stations
+    - [Electricity 🔌 💡 ⚡](https://en.wikipedia.org/wiki/Electricity) subscription 
+    - [Landline ☎ 📞](https://en.wikipedia.org/wiki/Landline) subscription 
+    - [Internet](https://en.wikipedia.org/wiki/Internet) subscription via [ISP](https://en.wikipedia.org/wiki/Internet_service_provider)
+  - Note that, this flat that you're going to buy have a payment method called installments over a long run.
+  - Know how to write postal [address](https://en.wikipedia.org/wiki/Address) to receive mails ✉ 📦 📮 📪 later
+  - Also plan for [home appliances](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/home-appliances)
+
+***
+
 ![1](https://user-images.githubusercontent.com/17825804/215682908-5c221a5b-23d6-494e-8fca-8cf29c82b81a.jpg)
 
 # [`Bidet`](https://en.wikipedia.org/wiki/Bidet)

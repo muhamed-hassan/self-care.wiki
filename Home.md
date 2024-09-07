@@ -21,6 +21,7 @@ Always start building yourself from a young age 🧠 💪 as much as you can. St
     - [Electricity 🔌 💡 ⚡](https://en.wikipedia.org/wiki/Electricity) subscription 
     - [Landline ☎ 📞](https://en.wikipedia.org/wiki/Landline) subscription 
     - [Internet](https://en.wikipedia.org/wiki/Internet) subscription via [ISP](https://en.wikipedia.org/wiki/Internet_service_provider)
+    - [Heating system](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/heating-system) **based on the coldness of the weather in your country**
   - Note that, this flat that you're going to buy have a payment method called installments over a long run.
   - Know how to write postal [address](https://en.wikipedia.org/wiki/Address) to receive mails ✉ 📦 📮 📪 later
   - Also plan for [home appliances](https://github.com/muhamed-hassan/self-care/wiki/home-appliances-for-single)

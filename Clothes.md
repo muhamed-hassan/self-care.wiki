@@ -41,3 +41,11 @@ You can use [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) via yo
 
 [How to adapt your clothes according to the weather?](https://github.com/muhamed-hassan/self-care/wiki/Adapt-your-clothes-according-to-the-weather)
 
+***
+***
+
+### Suggested home clothes:
+
+* [men 👦 ♂️](https://github.com/muhamed-hassan/self-care/wiki/home-clothes-for-men) **=> Samples to be followed if you liked them**
+* [women 👧 ♀️](https://github.com/muhamed-hassan/self-care/wiki/home-clothes-for-women) **=> Samples to be followed if you liked them**
+

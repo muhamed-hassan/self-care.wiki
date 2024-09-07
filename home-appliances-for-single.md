@@ -1,10 +1,10 @@
 It can be bought via [any furniture store](https://en.wikipedia.org/wiki/Furniture_retailer) in your [city](https://en.wikipedia.org/wiki/City) and be moved to your home address 🏘 per agreement 📝 with the store AKA delivery 🚚.
 
-**Used text 📝 to search in [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) which you can find in [google search engine 🔍](https://en.wikipedia.org/wiki/Google_Search):** `Furniture stores in moscow`
+**Used text 📝 to search in [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) which you can find in [google search engine 🔍](https://en.wikipedia.org/wiki/Google_Search):** `Furniture stores in colorado`
 
 You can use [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) via your cell-phone 📱 or your laptop 💻 to get the below results to choose from:
 
-![image](https://user-images.githubusercontent.com/17825804/220834102-8856f6c8-7a67-4c3c-9d43-f128194bf5a4.png)
+![Screenshot 2024-09-07 165144](https://github.com/user-attachments/assets/0bc416a3-3cd5-468d-8458-76f4e7da0811)
 
 ***
 

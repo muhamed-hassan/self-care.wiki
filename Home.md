@@ -10,7 +10,7 @@ Always start building yourself from a young age 🧠 💪 as much as you can. St
 
 ***
 
-# If you do not want to live with your family and you do not plan to marry someone, then you have to do the following:
+# If you do not want to live with your family anymore and you do not plan to marry someone, then you have to do the following:
 
 [Buy a flat from the government](https://github.com/muhamed-hassan/safe_planet/wiki/Annual-announcements-regarding-housing) via it's public channels for long term stay.
   * **Flat model:** [1 room, 1 living, 1 kitchen, 1 bathroom, 1 balcony].   

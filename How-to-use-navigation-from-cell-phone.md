@@ -20,6 +20,18 @@ It's recommended to put your mobile in **`silent-mode`** to avoid distraction du
 
 ***
 
+# How to open google-maps using:
+
+### Web view 💻:
+
+![web-view](https://github.com/user-attachments/assets/299fe25a-3ec4-4cfd-b2bf-0e535347c80f)
+
+### Mobile view 📱:
+
+![mobile-view](https://github.com/user-attachments/assets/6232b575-e2d4-4877-b81a-8f1b2d0eb963)
+
+***
+
 ### Examples:
 
 ![Screenshot 2024-09-08 150946](https://github.com/user-attachments/assets/98a6d555-9b38-4c6b-b37b-453be05586cf)

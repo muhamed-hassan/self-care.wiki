@@ -16,6 +16,12 @@ It's recommended to put your mobile in **`silent-mode`** to avoid distraction du
 
 ***
 
+### Example:
+
+![Screenshot 2024-09-08 150946](https://github.com/user-attachments/assets/98a6d555-9b38-4c6b-b37b-453be05586cf)
+
+***
+
 ### [Google-Maps Tutorials](https://www.wikihow.com/Category:Google-Maps)
 
 ### [Public Transport](https://en.wikipedia.org/wiki/Public_transport)

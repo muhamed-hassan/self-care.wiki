@@ -49,3 +49,9 @@ You can use [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) via yo
 * [men 👦 ♂️](https://github.com/muhamed-hassan/self-care/wiki/home-clothes-for-men) **=> Samples to be followed if you liked them**
 * [women 👧 ♀️](https://github.com/muhamed-hassan/self-care/wiki/home-clothes-for-women) **=> Samples to be followed if you liked them**
 
+***
+***
+
+# Warning ⚠:
+
+[Be aware of nomadic clothes ☠ 💩 🏳️‍🌈 🛡 🚫 ❌](https://github.com/muhamed-hassan/self-care/wiki/nomadic-clothes)

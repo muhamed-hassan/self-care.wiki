@@ -51,9 +51,19 @@ It's recommended to put your mobile in **`silent-mode`** to avoid distraction du
 
 ![Feature-Image-oldest-metros-in-Europe](https://github.com/muhamed-hassan/self-care/assets/17825804/052781b2-c5f6-406f-9926-06a29fba8316)
 
-## [Ticket vending machine](https://en.wikipedia.org/wiki/Ticket_machine)s for public transport:
+## [Ticket vending machine](https://en.wikipedia.org/wiki/Ticket_machine)s for public transport NOT a `fucken non-sense person` who is responsible for collecting cash in exchange of tickets as in nomadic territories:
 
-TODO
+![paragem](https://github.com/user-attachments/assets/e855b92b-7089-4106-baf6-f53d2363e663)
+
+![prague-tickets_metro](https://github.com/user-attachments/assets/b276782b-1964-400c-95d8-7dce69bc927e)
+
+![shutterstock_648091900 0](https://github.com/user-attachments/assets/f241a27a-505c-4ddf-b15d-999699e2244e)
+
+![ber-ticket-machine](https://github.com/user-attachments/assets/70c83f23-afa8-4f95-81fa-a4536c597385)
+
+![bkk_automata-888](https://github.com/user-attachments/assets/344ffda2-33d5-431e-ad93-0abd57144284)
+
+![Noc](https://github.com/user-attachments/assets/c02935a1-f8e2-4ad3-89d5-1fe7c209c670)
 
 ***
 ***

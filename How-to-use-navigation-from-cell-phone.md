@@ -51,6 +51,10 @@ It's recommended to put your mobile in **`silent-mode`** to avoid distraction du
 
 ![Feature-Image-oldest-metros-in-Europe](https://github.com/muhamed-hassan/self-care/assets/17825804/052781b2-c5f6-406f-9926-06a29fba8316)
 
+## [Ticket vending machine](https://en.wikipedia.org/wiki/Ticket_machine)s for public transport:
+
+TODO
+
 ***
 ***
 

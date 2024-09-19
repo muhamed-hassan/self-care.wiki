@@ -17,7 +17,11 @@
 3. Then use it on your armpit
 
 ***
+***
 
-### [Warning 🛡 ⚠](https://github.com/muhamed-hassan/self-care/wiki/bad-types-of-deodorants):
+# [Warning 🛡 ⚠](https://github.com/muhamed-hassan/self-care/wiki/bad-types-of-deodorants):
 
 Types that enables you usage for one time from a distance is better to avoid accumulating bad-smell along the time on the deodorant itself.
+
+![Extra-Strength-Clinical-Antiperspirant-Solid-Deodorant-3-Pack-Hyperhidrosis-Treatment-for-Men-Women-Powder-Fresh-1-7oz](https://github.com/user-attachments/assets/204db75e-f43d-4fcf-8a38-780a31f29327)
+

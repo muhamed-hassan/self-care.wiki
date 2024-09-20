@@ -88,6 +88,6 @@ It's recommended to put your mobile in **`silent-mode`** to avoid distraction du
 
 # FYA / FYI:
 
-`Private vehicles` ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌ are driven by terrorists and families of gangs and thugs. They should not be able to issue a driving-license because it is a corruption case made via **private-sector** per country.
+`Private vehicles` ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌ are driven by terrorists and families of gangs and thugs. They should not be able to issue a driving-license because it is a **`corruption-case`** made via **private-sector** per country.
 
-A vehicle could be a car, motor-cycle, ...
+A [vehicle](https://en.wikipedia.org/wiki/Vehicle) could be a car, motor-cycle, ...

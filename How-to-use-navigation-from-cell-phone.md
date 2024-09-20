@@ -82,3 +82,12 @@ It's recommended to put your mobile in **`silent-mode`** to avoid distraction du
 ***
 
 **`mobile-data package`** should be [fixed](https://github.com/muhamed-hassan/safe_planet/wiki/Global-Internet-Issue) and made as science says since the design phase. Internet download/upload should be unlimited besides its speed when the underlying infrastructure get acquired back from the thieves via a reasonable monthly subscription.
+
+***
+***
+
+# FYA / FYI:
+
+`Private vehicles` ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌ are driven by terrorists and families of gangs and thugs. They should not be able to issue a driving-license because it is a corruption case made via **private-sector** per country.
+
+A vehicle could be a car, motor-cycle, ...

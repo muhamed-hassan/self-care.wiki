@@ -91,3 +91,5 @@ It's recommended to put your mobile in **`silent-mode`** to avoid distraction du
 `Private vehicles` ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌ are driven by terrorists and families of gangs and thugs. They should not be able to issue a driving-license because it is a **`corruption-case`** made via **private-sector** per country.
 
 A [vehicle](https://en.wikipedia.org/wiki/Vehicle) could be a car, motor-cycle, ...
+
+[Petroleum products](https://en.wikipedia.org/wiki/Petroleum_product) SHOULD NOT ❌ be sold to citizens directly, however they benefit from them as a service as public transportation ✅ 💯 and work transportation ✅ 💯 (part of legal employee package). It is a **`corruption-case`** made via **private-sector** per country. Hence the interface of selling those products as [petrol station](https://en.wikipedia.org/wiki/Filling_station)s SHOULD NOT ❌ exist.

@@ -12,6 +12,10 @@ Buy your own clothes via [cash 💶](https://en.wikipedia.org/wiki/Cash) or [ban
 
 You have to know the [`size 📏 📐`](https://en.wikipedia.org/wiki/Clothing_sizes) of your [underwear 🩲 👙](https://en.wikipedia.org/wiki/Underwear) in advance because you are not allowed to try it before buying it besides the [socks 🧦](https://en.wikipedia.org/wiki/Sock).
 
+### Note:
+
+You have to had a shower in the day of going to the clothes store to avoid spreading any kind of bad smell to the clothes that you're going to check in the **fitting room**.
+
 ***
 
 **Used text 📝 to search in [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) which you can find in [google search engine 🔍](https://en.wikipedia.org/wiki/Google_Search):** `clothing store in riyadh`

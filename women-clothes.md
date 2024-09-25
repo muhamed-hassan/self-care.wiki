@@ -29,8 +29,6 @@ Be a good person by having **`Saint Mary (Mariam in Arabic)`** a good example be
 
 ![77002543_TM_B](https://github.com/user-attachments/assets/d7c3fe03-111e-49e5-98ea-8f0afc1306a5)
 
-
-
 ***
 
 ![71s4ej71miL _SL1500_](https://github.com/user-attachments/assets/30ca99e2-dec0-476c-9f65-ecca7f4caec3)
@@ -44,6 +42,8 @@ Be aware of your hair cleanness ✅ 💯 upon wearing it as washing it daily whe
 ![image_51ca5f65-c394-4026-898a-ac7fdfa5483d_800x](https://user-images.githubusercontent.com/17825804/220280246-0207c209-5684-461c-aa9f-f2cb7c65c716.png)
 
 ***
+
+### Cotton ones are the best:
 
 ![71UWCyXrMlL _AC_SX569_](https://github.com/user-attachments/assets/d7ef8154-36db-4322-a29e-804e46e30964)
 

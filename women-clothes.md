@@ -25,11 +25,11 @@ Be a good person by having **`Saint Mary (Mariam in Arabic)`** a good example be
 
 ![bf8223537b8aae83e7e98d95c22cb52c561dbc1e](https://github.com/user-attachments/assets/f5803e96-6bd1-44f4-a7c3-69f29873606c)
 
-![819i0F27jXL _AC_SX679_](https://github.com/user-attachments/assets/ef1d9249-e525-4e90-9027-1a0bc4888216)
+![2127215](https://github.com/user-attachments/assets/1ed65472-9e85-4f80-8c0a-c36b81026994)
+
+![77002543_TM_B](https://github.com/user-attachments/assets/d7c3fe03-111e-49e5-98ea-8f0afc1306a5)
 
 ![71IzE9JvEWL _AC_SX569_](https://github.com/user-attachments/assets/79830601-94f9-4654-90ff-83f42788411f)
-
-![51Q1aODC6LL _AC_SX679_](https://github.com/user-attachments/assets/70f775b4-6849-4386-975a-237dd5955857)
 
 ***
 

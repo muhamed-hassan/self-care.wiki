@@ -29,7 +29,7 @@ Be a good person by having **`Saint Mary (Mariam in Arabic)`** a good example be
 
 ![77002543_TM_B](https://github.com/user-attachments/assets/d7c3fe03-111e-49e5-98ea-8f0afc1306a5)
 
-![71IzE9JvEWL _AC_SX569_](https://github.com/user-attachments/assets/79830601-94f9-4654-90ff-83f42788411f)
+
 
 ***
 

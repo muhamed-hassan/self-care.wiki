@@ -45,7 +45,7 @@ Be aware of your hair cleanness ✅ 💯 upon wearing it as washing it daily whe
 
 ***
 
-![511nJTFwhsL _AC_SY741_](https://github.com/user-attachments/assets/5daf0b65-ed29-4d82-8338-ee780a073e1c)
+![71UWCyXrMlL _AC_SX569_](https://github.com/user-attachments/assets/d7ef8154-36db-4322-a29e-804e46e30964)
 
 ![6000203372662](https://user-images.githubusercontent.com/17825804/220280865-915dd9f6-1f9f-4cbf-8f1f-550d7ce51691.jpg)
 

@@ -38,6 +38,8 @@
 
 ***
 
+### Cotton ones are the best:
+
 ![6ebd8e01-6839-457f-8290-d87a789a55e7](https://user-images.githubusercontent.com/17825804/220279743-d1246569-5cad-4bf9-9fee-2fc32e77c073.png)
 
 ![61K01Ezw5+L _AC_SY606_](https://github.com/user-attachments/assets/55208365-d142-49f5-88dd-eee4bb406aa2)

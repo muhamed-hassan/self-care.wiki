@@ -1,3 +1,5 @@
+![15336209576425](https://github.com/user-attachments/assets/e7db29ad-cab8-42e7-b1e5-a510733457d0)
+
 First of all, you can use the instructions mentioned [**`HERE`**](https://github.com/muhamed-hassan/safe_planet/wiki/Notes-for-Self-Study-During-the-University-Phase#find-the-proper-specs-for-your-needs-in-the-local-market-via-information-technology-malls) to reach the shop easily.
 
 ***

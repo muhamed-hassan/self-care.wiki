@@ -1,3 +1,5 @@
+![antihero_12_by_metshacollective_di6s4pl-fullview](https://github.com/user-attachments/assets/796e96e0-b3e4-456f-9c55-922d8666fb42)
+
 # To stay away from going to the nearest hospitals as much as you can which will get you inside a large crowd of people that is too harmful and should be made carefully to avoid infecting yourself with uncurbable diseases from ignornats patients who do not keep their health well and do not follow [social distancing](https://en.wikipedia.org/wiki/Social_distancing) rules.
 
 ***

@@ -2,8 +2,6 @@
 
 ***
 
-# [**Insider Science => Health Science Playlist**](https://www.youtube.com/playlist?list=PL8WDfn06DASluwtql30aO8_mh6GcPOxMZ)
-
 ### Suggested Readings:
 
 * [Collections of useful "How to" articles regarding personal hygiene](https://www.wikihow.com/Category:Personal-Hygiene)

@@ -1,3 +1,5 @@
+![speedpainting_cyber_ninja_by_benedickbana_df2d5jj](https://github.com/user-attachments/assets/e7a7dfe1-851f-471c-8256-a126805b7360)
+
 # [Automated teller machine AKA ATM 🏧 💳](https://en.wikipedia.org/wiki/Automated_teller_machine):
 
 * [Simple tutorial in text format](https://www.wikihow.com/Withdraw-Cash-from-an-Automated-Teller-Machine)

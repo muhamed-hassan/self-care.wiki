@@ -4,7 +4,7 @@ Buy your own clothes via [cash 💶](https://en.wikipedia.org/wiki/Cash) or [ban
 * [men 👦 ♂️](https://github.com/muhamed-hassan/self-care/wiki/men-clothes) **=> Samples to be followed if you liked them**
 * [women 👧 ♀️](https://github.com/muhamed-hassan/self-care/wiki/women-clothes) **=> Samples to be followed if you liked them**
 
-**Not ❌ ⛔ 🚫 🛡 ⚠ 🔥 🚨** the _clothes of whores or gays as tight and torn ones_ 🤢 🤡 💩 🐷 ☠ because it belongs to [uneducated peoples](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents).
+**Not ❌ ⛔ 🚫 🛡 ⚠ 🔥 🚨** the _clothes of whores or gays as tight and torn ones and too wide clothes that makes you feel [humiliated](https://en.wikipedia.org/wiki/Humiliation) and uncomfortable_ 🤢 🤡 💩 🐷 ☠ because it belongs to [uneducated peoples](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents).
 
 **Fitting room 🚪** for outer ones AKA clothes. 
 

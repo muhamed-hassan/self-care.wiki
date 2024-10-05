@@ -35,3 +35,8 @@
 ![image](https://github.com/user-attachments/assets/19d8c695-a44c-4206-b3b9-1f1548adf4db)
 
 ![image-asset](https://github.com/user-attachments/assets/8ad3b81c-0fcb-41cb-8664-8b63da22e2a5)
+
+***
+***
+
+# Menstrual is a periodical thing that happens to women since certain age. Do we really fucken need such below fake medicines for something like that. Women's menstrual is not a fucken disease that shall be cured starting from a certain age. Hygiene habits during this period is not a rocket science.

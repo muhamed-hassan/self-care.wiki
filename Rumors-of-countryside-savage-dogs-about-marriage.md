@@ -29,8 +29,6 @@
 
 ![Kenzie-Madison-car-sex](https://github.com/user-attachments/assets/b06d1ec7-0720-4a23-acaf-c14e6d0f6e12)
 
-![preview (1)](https://github.com/user-attachments/assets/5b75e5ed-c1f2-4883-b7d2-01cb0304676d)
-
 ![preview](https://github.com/user-attachments/assets/ef459830-74c6-4eb4-8194-42b0009812be)
 
 ![sophia-leone-3](https://github.com/user-attachments/assets/182caa63-e660-4b36-afb1-7c91c36af3db)

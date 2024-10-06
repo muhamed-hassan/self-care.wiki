@@ -1,4 +1,4 @@
-# Menstrual activities that bring happiness by increasing [dopamine](https://en.wikipedia.org/wiki/Dopamine) and [serotonin](https://en.wikipedia.org/wiki/Serotonin) which are done by disbeliever pagan:
+# Menstrual activities that bring happiness by increasing [dopamine](https://en.wikipedia.org/wiki/Dopamine) and [serotonin](https://en.wikipedia.org/wiki/Serotonin) which are done by disbeliever pagans:
 
 ![aggressive-womand](https://github.com/user-attachments/assets/a9645f65-0a8f-450f-9a80-b71e38ac8cfe)
 

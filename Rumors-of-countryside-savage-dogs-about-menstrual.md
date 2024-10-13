@@ -92,3 +92,10 @@
 ![Ponstan-250mg-Capsules-20-Pack-0-scaled](https://github.com/user-attachments/assets/5c64377b-8dc9-4c0e-8403-0d95142cf245)
 
 ![s-l1600_ba37fa9d-1c11-4c89-b375-f1b6668278b3](https://github.com/user-attachments/assets/92d7f3e6-3dbc-439e-b253-b845b1df7077)
+
+***
+
+# Stealing other citizens will bring you to jail or might kill you:
+
+![373556035-989c5dcc-1ed1-42fd-93c8-0f38e4041e97](https://github.com/user-attachments/assets/0631b1cc-3dbf-4cbb-8173-2386730a1fb1)
+

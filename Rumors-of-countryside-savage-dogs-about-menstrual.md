@@ -102,4 +102,13 @@
 ***
 ***
 
-# Social activities: ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌
+# Social activities ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌ [spending time in an illegal manner that should be spent legally in the work instead of those filler activities because of the interface of recycling the fake money into the local economy while it should be a value added ✅ of the work per person]: 
+
+![ftop ru_109853](https://github.com/user-attachments/assets/03e4db1b-7849-44e6-9f79-d6e925f6dcde)
+![nude-lesbian-lovers-1440x900](https://github.com/user-attachments/assets/bc510a69-6259-43c8-9d75-adbb8f9787d5)
+![preview](https://github.com/user-attachments/assets/31e9e9f6-8bbc-4b51-83e1-cc59fe3f3de3)
+![webyoung-model-1](https://github.com/user-attachments/assets/bcb07dfd-ec51-4a37-9762-11d62b6845ed)
+![28994631_016_a2bb](https://github.com/user-attachments/assets/9d76f7e6-e5b5-422d-a730-fb3710265260)
+![adela-susana-sunbath-oiled-lesbian-mc-nudes-09](https://github.com/user-attachments/assets/e171ddc3-ae42-46a9-9034-acac48295eda)
+![Adriana-Chechik-Carter-Cruise-Tara-Morgan-Jelena-Jensen-the-turning-nude-lesbian-horror-video-girlsway-59](https://github.com/user-attachments/assets/16a54bb2-2a7e-4708-81d7-0ef39333c368)
+![ftop ru_65144](https://github.com/user-attachments/assets/2c4f90aa-038f-4933-8ef5-f7874eaf837f)

@@ -102,7 +102,7 @@
 ***
 ***
 
-# Social activities ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌ [spending time in an illegal manner that should be spent legally in the work instead of those filler activities because of the interface of recycling the fake money into the local economy while it should be a [value added ✅ of the work per person](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-working-conditions-globally-as-a-HUMAN)]: 
+# [Social activities](https://en.wikipedia.org/wiki/Attention_deficit_hyperactivity_disorder) ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌ [spending time in an illegal manner that should be spent legally in the work instead of those filler activities because of the interface of recycling the fake money into the local economy while it should be a [value added ✅ of the work per person](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-working-conditions-globally-as-a-HUMAN)]: 
 
 ![ftop ru_109853](https://github.com/user-attachments/assets/03e4db1b-7849-44e6-9f79-d6e925f6dcde)
 

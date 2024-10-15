@@ -99,3 +99,7 @@
 
 ![373556035-989c5dcc-1ed1-42fd-93c8-0f38e4041e97](https://github.com/user-attachments/assets/0631b1cc-3dbf-4cbb-8173-2386730a1fb1)
 
+***
+***
+
+# Social activities: ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌

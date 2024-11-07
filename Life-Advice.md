@@ -101,6 +101,8 @@ They are characterized by their lack of proficiency in their work, always causin
 
 الشرمطة-بارتى = [non-sense whores activities of terror corporations](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Countryside-savage-dogs)
 
+القطاع الخاص يعتبر من ضمن بؤر التعريص الإرهابية بكل دولة والتى يجب القضاء عليها نظراَ لخطورتها البالغة
+
 ![overview-of-pagan-deities](https://github.com/user-attachments/assets/42839189-8e69-455e-a5ee-537b1c540905)
 
 ![pagan-xxx](https://github.com/user-attachments/assets/45a49467-25ff-41b2-bd85-3278fca326f0)

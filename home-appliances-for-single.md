@@ -35,7 +35,7 @@ Just follow the instructions of the store. No need to memorize anything.
 * [Kitchen](https://en.wikipedia.org/wiki/Kitchen)
   - is equipped with:
     - [Fridge](https://en.wikipedia.org/wiki/Refrigerator)
-    - [Gas Oven](https://en.wikipedia.org/wiki/Gas_stove)
+    - [Gas Oven](https://en.wikipedia.org/wiki/Gas_stove) [3 burners capacity]
     - [Clothes washing machine](https://en.wikipedia.org/wiki/Washing_machine)
     - [Kitchenware](https://en.wikipedia.org/wiki/Kitchenware) as [food processor](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/food-processors)
     - [Cupboard](https://en.wikipedia.org/wiki/Cupboard)

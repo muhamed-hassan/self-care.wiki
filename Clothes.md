@@ -6,6 +6,8 @@ Buy your own clothes via [cash 💶](https://en.wikipedia.org/wiki/Cash) or [ban
 
 **Not ❌ ⛔ 🚫 🛡 ⚠ 🔥 🚨** the _clothes of whores or gays as tight and torn ones and too wide clothes that makes you feel [humiliated](https://en.wikipedia.org/wiki/Humiliation) and uncomfortable_ 🤢 🤡 💩 🐷 ☠ because it belongs to [uneducated peoples](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents).
 
+Also select **suitable colors** not the `flashy colors ❌` of countryside savage dogs to avoid embarrassing yourself. As choosing `red clothes ❌` for examples for your entire body or a `flashy mixed colors of clowns ❌`.
+
 **Fitting room 🚪** for outer ones AKA clothes. 
 
 [Sneakers 👟](https://en.wikipedia.org/wiki/Sneakers) can be tried inside the store.

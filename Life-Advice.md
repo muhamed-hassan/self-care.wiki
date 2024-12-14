@@ -103,7 +103,7 @@ They are characterized by their lack of proficiency in their work, always causin
 
 القطاع الخاص يعتبر من ضمن بؤر التعريص الإرهابية بكل دولة والتى يجب القضاء عليها نظراَ لخطورتها البالغة
 
-![overview-of-pagan-deities](https://github.com/user-attachments/assets/42839189-8e69-455e-a5ee-537b1c540905)
+![lgbtq-scaled](https://github.com/user-attachments/assets/93781afb-7d5b-4880-849f-0525a65e30cc)
 
 ![pagan-xxx](https://github.com/user-attachments/assets/45a49467-25ff-41b2-bd85-3278fca326f0)
 

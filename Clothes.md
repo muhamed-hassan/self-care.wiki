@@ -18,6 +18,12 @@ You have to know the [`size 📏 📐`](https://en.wikipedia.org/wiki/Clothing_s
 
 You have to had a shower in the day of going to the clothes store to avoid spreading any kind of bad smell to the clothes that you're going to check in the **fitting room**.
 
+![20240625_093035-min-scaled](https://github.com/user-attachments/assets/21e1fca2-82fd-4d76-8886-3db432207944)
+
+![IMG_6288](https://github.com/user-attachments/assets/e142614d-7cbb-4b30-bdc5-33e6e91d295a)
+
+![24_OCT_2024_2-57](https://github.com/user-attachments/assets/9a081aa2-1b9b-4c31-9310-51196c076c1a)
+
 ***
 
 **Used text 📝 to search in [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) which you can find in [google search engine 🔍](https://en.wikipedia.org/wiki/Google_Search):** `clothing store in riyadh`

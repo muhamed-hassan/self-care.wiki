@@ -10,7 +10,7 @@ Also select **suitable colors** not the `repulsive colors ❌` of countryside sa
 
 **Fitting room 🚪** for outer ones AKA clothes. 
 
-[Sneakers 👟](https://en.wikipedia.org/wiki/Sneakers) can be tried inside the store.
+Shoes 👞 or sneakers 👟 can be tried inside the store.
 
 You have to know the [`size 📏 📐`](https://en.wikipedia.org/wiki/Clothing_sizes) of your [underwear 🩲 👙](https://en.wikipedia.org/wiki/Underwear) in advance because you are not allowed to try it before buying it besides the [socks 🧦](https://en.wikipedia.org/wiki/Sock).
 

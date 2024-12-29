@@ -77,3 +77,14 @@ Be aware of your hair cleanness ✅ 💯 upon wearing it as washing it daily whe
 
 ![816-O2xXwEL _AC_SL1500_](https://github.com/user-attachments/assets/13cd37b5-c56f-41d5-9847-73d5b20a1309)
 
+***
+***
+
+# Extra clothes during too cold weather:
+
+![81lDj4IShFL _AC_SX569_women](https://github.com/user-attachments/assets/b5ccde0d-c8d2-43ad-85a6-1d8d1824fe8f)
+
+![81otZKVjlUL _AC_SX522_](https://github.com/user-attachments/assets/8ad23a61-dc52-4ad9-b95d-6f5c2bdbbd1a)
+
+![71KFMwSkI2L _AC_SX522_](https://github.com/user-attachments/assets/f2ca1012-347f-46dc-bda1-3e00c5ea7f81)
+

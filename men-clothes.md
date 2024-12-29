@@ -70,3 +70,14 @@
 
 ![810js0CyQFL _AC_SL1500_](https://github.com/user-attachments/assets/54eb124b-ddc5-42ae-9990-98a76008e52c)
 
+***
+***
+
+# Extra clothes during too cold weather:
+
+![71IceAORxzL _AC_SX569_men](https://github.com/user-attachments/assets/87087f8e-4fbd-4246-8a35-3ea6f30a290d)
+
+![71KFMwSkI2L _AC_SX522_](https://github.com/user-attachments/assets/0a7dc017-8b97-4c43-a9f8-384f89b08248)
+
+![81otZKVjlUL _AC_SX522_](https://github.com/user-attachments/assets/6930ee35-8e1f-4738-be24-710e1faa01b7)
+

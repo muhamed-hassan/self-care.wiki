@@ -26,12 +26,6 @@
 ***
 ***
 
-# HTC:
-
-
-***
-***
-
 # Google pixel:
 
 ![unnamed](https://github.com/user-attachments/assets/b43b8488-3afc-48a5-9688-d3fd517460f9)

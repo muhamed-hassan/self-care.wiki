@@ -12,6 +12,8 @@ What is a [smartphone](https://en.wikipedia.org/wiki/Smartphone)?
 
 You can browse this [**`website`**](https://www.gsmarena.com/) to find the proper specifications to your future cell-phone according to your budget in your country according to availability.
 
+[**`Recommended mobile brands.`**](https://github.com/muhamed-hassan/self-care/wiki/Recommended-mobile-brands)
+
 ***
 
 Also you can use the cell-phone model to have a full review about it before buying as the below example:

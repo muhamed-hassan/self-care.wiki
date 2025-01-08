@@ -21,13 +21,14 @@
 
 # Sony:
 
+![sony-xperia-pro-5g-0](https://github.com/user-attachments/assets/8bc5c086-3266-4064-aa93-3107d68c8cb2)
 
 ***
 ***
 
 # LG:
 
-![sony-xperia-pro-5g-0](https://github.com/user-attachments/assets/8bc5c086-3266-4064-aa93-3107d68c8cb2)
+
 
 ***
 ***

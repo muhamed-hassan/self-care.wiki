@@ -41,6 +41,8 @@ Be a good person ✅ by having **`Saint Mary ✝ (Mariam in Arabic)`** a good ex
 
 Be aware of your hair cleanness ✅ 💯 upon wearing it as washing it daily when you wake up during the morning via warm water 💧 🌡 like [males 👦 ♂️](https://en.wikipedia.org/wiki/Male) and the same during having a shower, because it's like the [ice-cap 🧣 🧤 ❄ ☃](https://github.com/muhamed-hassan/self-care/wiki/ice-cap) that you can wear during winter AKA cold weather. 
 
+![41BqGhrZ6fL _AC_SY606_](https://github.com/user-attachments/assets/920b39ba-b866-4ebe-bfcf-ceaae6431d76)
+
 ![image_51ca5f65-c394-4026-898a-ac7fdfa5483d_800x](https://user-images.githubusercontent.com/17825804/220280246-0207c209-5684-461c-aa9f-f2cb7c65c716.png)
 
 ***

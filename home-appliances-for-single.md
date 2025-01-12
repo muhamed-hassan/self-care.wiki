@@ -1,3 +1,5 @@
+![dhwi34r-43e378f0-3b57-48b1-a43f-35b41f0b5d2a](https://github.com/user-attachments/assets/abf5d301-0e2d-4996-9eb8-320e06969b55)
+
 It can be bought via [any furniture store](https://en.wikipedia.org/wiki/Furniture_retailer) in your [city](https://en.wikipedia.org/wiki/City) and be moved to your home address 🏘 per agreement 📝 with the store AKA delivery 🚚.
 
 **Used text 📝 to search in [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) which you can find in [google search engine 🔍](https://en.wikipedia.org/wiki/Google_Search):** `Furniture stores in colorado`

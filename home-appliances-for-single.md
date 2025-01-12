@@ -28,7 +28,7 @@ Just follow the instructions of the store. No need to memorize anything.
 * Room 1
   - [Bed 🛏](https://en.wikipedia.org/wiki/Bed) and [Cupboard](https://en.wikipedia.org/wiki/Cupboard)
     - [Bed preparation](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bed-preparation)
-  - [Alarm clock](https://en.wikipedia.org/wiki/Alarm_clock)
+  - [Alarm clock ⏰](https://en.wikipedia.org/wiki/Alarm_clock)
 * [Living](https://en.wikipedia.org/wiki/Living_room) 
   - is equipped with:
     - [sofa](https://en.wikipedia.org/wiki/Couch) beside [TV 📺](https://en.wikipedia.org/wiki/Television) and [Computer and small printer](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Computer-desk-sample)

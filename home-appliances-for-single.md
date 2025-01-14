@@ -43,7 +43,7 @@ Just follow the instructions of the store. No need to memorize anything.
     - [Clothes washing machine](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Clothes-washing-machine)
     - [Kitchenware](https://en.wikipedia.org/wiki/Kitchenware) as [food processor](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/food-processors)
     - [Cupboard](https://en.wikipedia.org/wiki/Cupboard)
-    - [Eating table](https://en.wikipedia.org/wiki/Table_(furniture))
+    - [Eating table](https://en.wikipedia.org/wiki/Table_(furniture)) => **1 person capacity**
 * [Bathroom](https://en.wikipedia.org/wiki/Bathroom)
   - is equipped with:
     - [Gas water heater](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Gas-water-heater)

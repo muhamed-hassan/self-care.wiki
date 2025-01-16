@@ -38,7 +38,7 @@ Just follow the instructions of the store. No need to memorize anything.
     - [shoe cabinet](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/shoe-cabinet)
 * [Kitchen](https://en.wikipedia.org/wiki/Kitchen)
   - is equipped with:
-    - [Fridge](https://en.wikipedia.org/wiki/Refrigerator)
+    - [Fridge](https://en.wikipedia.org/wiki/Refrigerator) => **You can clean it via dried cleaning rag not as countryside savage dogs do using running water, then it'll need an immediate maintenance if it's not shutdown completely**
     - [Gas Oven](https://en.wikipedia.org/wiki/Gas_stove) [3 burners capacity]
     - [Clothes washing machine](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Clothes-washing-machine)
     - [Kitchenware](https://en.wikipedia.org/wiki/Kitchenware) as [food processor](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/food-processors)

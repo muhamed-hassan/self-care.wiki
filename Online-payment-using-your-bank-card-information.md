@@ -3,6 +3,8 @@
 ***
 ***
 
+![parts-of-a-debit-or-credit-card-front-and-back](https://github.com/user-attachments/assets/52c27529-aa9f-448d-8852-47c00d9ea334)
+
 # Overview:
 
 * What is a [bank card 💳](https://en.wikipedia.org/wiki/Bank_card)?

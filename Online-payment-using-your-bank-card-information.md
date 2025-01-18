@@ -9,7 +9,7 @@
 
 * What is [internet banking](https://en.wikipedia.org/wiki/Online_banking)?
 
-Useful to pay for things online as paying for governmental services (internet subscription), online shopping, ..., etc
+Useful to pay for things online as paying for governmental services (internet subscription), [online shopping](https://en.wikipedia.org/wiki/Online_shopping), ..., etc
 
 ***
 ***

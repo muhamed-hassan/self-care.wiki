@@ -3,8 +3,6 @@
 ***
 ***
 
-![parts-of-a-debit-or-credit-card-front-and-back](https://github.com/user-attachments/assets/52c27529-aa9f-448d-8852-47c00d9ea334)
-
 # Overview:
 
 * What is a [bank card 💳](https://en.wikipedia.org/wiki/Bank_card)?
@@ -23,4 +21,16 @@ Useful to pay for things online as paying for governmental services (internet su
 ![online-payments-img](https://github.com/user-attachments/assets/bcadee33-d9a5-416e-9b69-922864be8cd4)
 
 ![Vault-Valor](https://github.com/user-attachments/assets/3c04b36d-4e4e-43af-9838-fd59a229c056)
+
+***
+***
+
+# Example on an online payment form in action using the information on the bank card:
+
+![parts-of-a-debit-or-credit-card-front-and-back](https://github.com/user-attachments/assets/52c27529-aa9f-448d-8852-47c00d9ea334)
+
+![2560x610_Bankcard-Carrier_AB_Echtheitszertifikat_en](https://github.com/user-attachments/assets/e30e22b1-1a81-48b9-84e0-fc96289182cd)
+
+![Monosnap_Customer_invoice_view_-_Google_Docs__2022-10-03_16-25-01](https://github.com/user-attachments/assets/86c8602a-dbba-4af8-95b4-33058267c00e)
+
 

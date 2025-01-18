@@ -27,7 +27,7 @@ Useful to pay for things online as paying for governmental services (internet su
 
 # Example on an online payment form in action using the information on the bank card:
 
-### Mostly used information:
+### Mostly used information: [Just follow the procedures that will appear to you]
 
 * Name of card holder (first name, last name)
 
@@ -38,6 +38,8 @@ Useful to pay for things online as paying for governmental services (internet su
 * Expiry date of bank card
 
 * Amount to be paid that will be deducted later from your bank account
+
+* OTP (`One Time Password` that will be send to your mobile as SMS to be used within the banking transaction later)
 
 ![parts-of-a-debit-or-credit-card-front-and-back](https://github.com/user-attachments/assets/52c27529-aa9f-448d-8852-47c00d9ea334)
 

@@ -27,6 +27,18 @@ Useful to pay for things online as paying for governmental services (internet su
 
 # Example on an online payment form in action using the information on the bank card:
 
+### Mostly used information:
+
+* Name of card holder (first name, last name)
+
+* Bank card number
+
+* CVV (Card security code)
+
+* Expiry date of bank card
+
+* Amount to be paid that will be deducted later from your bank account
+
 ![parts-of-a-debit-or-credit-card-front-and-back](https://github.com/user-attachments/assets/52c27529-aa9f-448d-8852-47c00d9ea334)
 
 ![2560x610_Bankcard-Carrier_AB_Echtheitszertifikat_en](https://github.com/user-attachments/assets/e30e22b1-1a81-48b9-84e0-fc96289182cd)

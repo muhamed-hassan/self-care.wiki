@@ -21,5 +21,3 @@ Those applications are similar to ms-office package without the need of local in
 * [spreadsheets]()
 
 * [e-presentations](https://github.com/user-attachments/files/18478264/Microsoft.PowerPoint.Step.by.Step.pdf)
-
-[Microsoft PowerPoint (Step by Step).pdf](https://github.com/user-attachments/files/18478264/Microsoft.PowerPoint.Step.by.Step.pdf)

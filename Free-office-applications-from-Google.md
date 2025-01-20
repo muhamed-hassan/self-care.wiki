@@ -18,6 +18,6 @@ Those applications are similar to ms-office package without the need of local in
 
 * [word processing]()
 
-* [spreadsheets]()
+* [spreadsheets](https://drive.google.com/file/d/1meNJnf1CloInl3eGfdzeCZrMHjT02x1R/view?usp=sharing)
 
 * [e-presentations](https://github.com/user-attachments/files/18478264/Microsoft.PowerPoint.Step.by.Step.pdf)

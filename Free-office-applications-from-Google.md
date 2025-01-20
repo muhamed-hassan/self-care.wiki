@@ -11,3 +11,15 @@ Those applications are similar to ms-office package without the need of local in
 [Google_Sheets](https://en.wikipedia.org/wiki/Google_Sheets) and you can open it from [`here`](https://docs.google.com/spreadsheets/u/0/) after signing in.
 
 [Google_Slides](https://en.wikipedia.org/wiki/Google_Slides) and you can open it from [`here`](https://docs.google.com/presentation/u/0/) after signing in.
+
+***
+
+# Suggested references in some apps of [ms-office package](https://en.wikipedia.org/wiki/Microsoft_Office):
+
+* [word processing]()
+
+* [spreadsheets]()
+
+* [e-presentations](https://github.com/user-attachments/files/18478264/Microsoft.PowerPoint.Step.by.Step.pdf)
+
+[Microsoft PowerPoint (Step by Step).pdf](https://github.com/user-attachments/files/18478264/Microsoft.PowerPoint.Step.by.Step.pdf)

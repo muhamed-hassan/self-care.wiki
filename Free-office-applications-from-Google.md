@@ -16,7 +16,7 @@ Those applications are similar to ms-office package without the need of local in
 
 # Suggested references in some apps of [ms-office package](https://en.wikipedia.org/wiki/Microsoft_Office):
 
-* [word processing]()
+* [word processing](https://drive.google.com/file/d/1VB5GG5c6NxztFaM-LxhwScjSkFp_3aeB/view?usp=sharing)
 
 * [spreadsheets](https://drive.google.com/file/d/1meNJnf1CloInl3eGfdzeCZrMHjT02x1R/view?usp=sharing)
 

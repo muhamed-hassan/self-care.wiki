@@ -23,11 +23,5 @@
 
 ![sony-xperia-pro-5g-0](https://github.com/user-attachments/assets/8bc5c086-3266-4064-aa93-3107d68c8cb2)
 
-***
-***
-
-# Google pixel:
-
-![unnamed](https://github.com/user-attachments/assets/b43b8488-3afc-48a5-9688-d3fd517460f9)
 
 

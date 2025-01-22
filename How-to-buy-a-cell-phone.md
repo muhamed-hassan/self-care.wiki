@@ -14,11 +14,15 @@ You can browse this [**`website`**](https://www.gsmarena.com/) to find the prope
 
 [**`Recommended mobile brands.`**](https://github.com/muhamed-hassan/self-care/wiki/Recommended-mobile-brands)
 
+### Technical specifications from GSM-arena:
+
+[Samsung Galaxy A55](https://www.gsmarena.com/samsung_galaxy_a55-12824.php)
+
 ***
 
 Also you can use the cell-phone model to have a full review about it before buying as the below example:
 
-[**`Google Pixel 7a review`**](https://www.youtube.com/watch?v=76NIgPzzQpY)
+[Galaxy A55 5G: Official Unboxing | Samsung](https://www.youtube.com/watch?v=DgSUEmGKXVU)
 
 **Used text in searching youtube:** `<Cell-Phone Model> review`
 

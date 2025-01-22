@@ -37,3 +37,9 @@ Finally you need to have an official [SIM-card](https://en.wikipedia.org/wiki/SI
 If you have time, then you can visit its official website to check their mobile-app to be able to manage the SIM-card a bit till it becomes fully mature in the future. At least give it a shot.
 
 You might need to buy a cover for your mobile later, if it's not already included.
+
+### Re-charge the balance in your SIM-card:
+
+You need to have an account via their website or mobile-app (you need to install this one on your mobile first).
+
+You can re-charge the balance in your SIM-card using your [bank-card](https://github.com/muhamed-hassan/self-care/wiki/Online-payment-using-your-bank-card-information) online.

@@ -38,6 +38,8 @@ If you have time, then you can visit its official website to check their mobile-
 
 You might need to buy a cover for your mobile later, if it's not already included.
 
+[How to Install a SIM Card in an Android phone 📱?](https://www.wikihow.com/Install-a-SIM-Card-in-an-Android)
+
 ### Re-charge the balance in your SIM-card:
 
 You need to have an account via their website or mobile-app (you need to install this one on your mobile first).

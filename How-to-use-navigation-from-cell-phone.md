@@ -68,6 +68,8 @@ It's recommended to put your mobile in **`silent-mode`** to avoid distraction du
 ***
 ***
 
+# Activating [mobile-data](https://github.com/muhamed-hassan/green-telecom-interface/wiki/How-the-fucken-service-shall-work#cellular-line-issue) with your live location:
+
 ![Screenshot_20230720_182253_One UI Home](https://github.com/muhamed-hassan/self-care/assets/17825804/b1b404ce-0c5a-414d-a256-5c2acbd24d7f)
 
 ![Screenshot_20230724_173403_One UI Home](https://github.com/muhamed-hassan/self-care/assets/17825804/d2fc2c17-89d9-4067-8b03-3d94a94f4e2c)
@@ -77,11 +79,6 @@ It's recommended to put your mobile in **`silent-mode`** to avoid distraction du
 ![l-intro-1659476605](https://user-images.githubusercontent.com/17825804/226162869-8eb2f8a0-4706-446a-9733-6af57f07dad6.jpg)
 
 ![IMG_8340](https://user-images.githubusercontent.com/17825804/226162661-18f09c01-603b-450b-b80a-a5ca6a1b3a45.jpg)
-
-***
-***
-
-**`mobile-data package`** should be [fixed](https://github.com/muhamed-hassan/safe_planet/wiki/Global-Internet-Issue) and made as science says since the design phase. Internet download/upload should be unlimited besides its speed when the underlying infrastructure get acquired back from the thieves via a reasonable monthly subscription.
 
 ***
 ***

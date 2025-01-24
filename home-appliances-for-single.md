@@ -33,7 +33,7 @@ Just follow the instructions of the store. No need to memorize anything.
   - [Alarm clock ⏰](https://en.wikipedia.org/wiki/Alarm_clock)
 * [Living](https://en.wikipedia.org/wiki/Living_room) 
   - is equipped with:
-    - [sofa](https://en.wikipedia.org/wiki/Couch) beside desktop computer and small printer](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Computer-desk-sample)
+    - [sofa](https://en.wikipedia.org/wiki/Couch) beside [desktop computer and small printer](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Computer-desk-sample)
     - [iron table and iron](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/iron-table-and-iron)
     - [shoe cabinet](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/shoe-cabinet)
 * [Kitchen](https://en.wikipedia.org/wiki/Kitchen)

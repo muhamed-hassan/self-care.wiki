@@ -1,4 +1,4 @@
-![soundblock-Wood-scales-books-stack-background-leather](https://github.com/muhamed-hassan/self-care/assets/17825804/69b1690c-4e8b-43ac-b3b3-0731dbd63d39)
+![death_of_the_knight_hrv_by_warhollium_dit8mn9-fullview](https://github.com/user-attachments/assets/c1195e0a-f46b-4db1-a966-d4b0045003c4)
 
 When you have a legal claim over someone with legal proofs, then you have to report that in a polite way utilizing less words with a proper voice tone to describe your issue as much as you can. 
 
@@ -36,6 +36,8 @@ v
 v |
 
 [Judiciary](https://en.wikipedia.org/wiki/Judiciary) 🏛 ⚖️ 📝 
+
+![soundblock-Wood-scales-books-stack-background-leather](https://github.com/muhamed-hassan/self-care/assets/17825804/69b1690c-4e8b-43ac-b3b3-0731dbd63d39)
 
 ![signing-a-law](https://github.com/muhamed-hassan/self-care/assets/17825804/40786cac-d08d-4147-a9c9-4e8cc9918e38)
 

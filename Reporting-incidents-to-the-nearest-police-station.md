@@ -14,7 +14,7 @@ You have to put your mobile in **`silent-mode`** to avoid distraction during the
 * report = do complain against someone
 * The report is made in your native language. 
 
-### [Common doing via ignorant countryside savage dogs:](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-fake-women)
+### [Common doing via ignorant countryside savage dogs: ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-fake-women)
 
 As you know from the previous explanation regarding countryside savage dogs. We can see that they do not speak for themselves when they want to do a false-claim against something in the police-station, however they authorize a fake attorney to wordplay around their nasty doings in the police-station. Please note that there is nothing called a freelance (private) attorney, however due to current economical conditions, we can find that the graduates of faculty of law working LEGALLY as specialized officers in military and police. Unfortunately they should have a [place](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Supporting-cubes-of-organization#legal-affairs-unit-department) in such [corporation](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki#organization-chart)s when they do exist.
 

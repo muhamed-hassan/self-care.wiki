@@ -1,4 +1,4 @@
-# Some of the banking services that you might need: [Ask the reception clerks when you arrive there about what you want]
+# Some of the banking services that you might need: `[Ask the reception clerks when you arrive there about what you want]`
 
 * Open a bank account
   - Open your master current account for the first time only

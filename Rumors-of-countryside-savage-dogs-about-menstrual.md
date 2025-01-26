@@ -63,7 +63,7 @@
 
 # Menstrual is a periodical thing that happens to women since certain age. Do we really fucken need such below fake medicines for something like that. Women's menstrual is not a fucken disease that shall be cured starting from a certain age. Hygiene habits during this period is not a rocket science.
 
-## [Bad mood mental game 🏳️‍🌈](https://en.wikipedia.org/wiki/Social_anxiety_disorder) (drama queen ☠) is a bad attitude ❌ during the menstrual:
+## [Bad-mood is a mental game 🏳️‍🌈](https://en.wikipedia.org/wiki/Social_anxiety_disorder) played by drama queen ☠ which is considered a bad attitude ❌ during the menstrual:
 
 ![(m=eaSaaTbaAaaaa)(mh=0EWQBKI3RCEQWJay)3](https://github.com/user-attachments/assets/2984972e-5964-4415-9215-c6a6974c6817)
 

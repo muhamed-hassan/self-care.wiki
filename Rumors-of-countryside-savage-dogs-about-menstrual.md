@@ -1,6 +1,6 @@
 # Menstrual activities that bring happiness by increasing [dopamine](https://en.wikipedia.org/wiki/Dopamine) and [serotonin](https://en.wikipedia.org/wiki/Serotonin) which are done by disbeliever pagans:
 
-![surprise-party-hero](https://github.com/user-attachments/assets/b0705ee7-97d8-43c1-a834-ce22ec00f04f)
+![376013618-b0705ee7-97d8-43c1-a834-ce22ec00f04f](https://github.com/user-attachments/assets/d3f6215c-77dd-4254-97c6-006e8e508fbc)
 
 ![aggressive-womand](https://github.com/user-attachments/assets/a9645f65-0a8f-450f-9a80-b71e38ac8cfe)
 

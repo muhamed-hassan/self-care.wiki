@@ -9,7 +9,7 @@
 5. [Clothes](https://github.com/muhamed-hassan/self-care/wiki/Clothes)
 6. [How to use navigation from cell phone](https://github.com/muhamed-hassan/self-care/wiki/How-to-use-navigation-from-cell-phone)
 7. [Pain killers](https://github.com/muhamed-hassan/self-care/wiki/Pain-killers)
-8. [How to use ATM](https://github.com/muhamed-hassan/self-care/wiki/How-to-use-ATM)
+8. [Banking services](https://github.com/muhamed-hassan/self-care/wiki/Banking-services)
 9. [Reporting incidents to the nearest police station](https://github.com/muhamed-hassan/self-care/wiki/Reporting-incidents-to-the-nearest-police-station)
 10. [How to buy a cell phone](https://github.com/muhamed-hassan/self-care/wiki/How-to-buy-a-cell-phone)
 11. [Free office applications from Google](https://github.com/muhamed-hassan/self-care/wiki/Free-office-applications-from-Google)
@@ -17,4 +17,3 @@
 13. [How to handle social engineering?](https://github.com/muhamed-hassan/self-care/wiki/How-to-handle-social-engineering%3F)
 14. [Time management for self re‐healing](https://github.com/muhamed-hassan/self-care/wiki/Time-management-for-self-re%E2%80%90healing)
 15. [Listen to radio by your country](https://github.com/muhamed-hassan/self-care/wiki/Listen-to-radio-by-your-country)
-16. [Online payment using your bank card information](https://github.com/muhamed-hassan/self-care/wiki/Online-payment-using-your-bank-card-information)

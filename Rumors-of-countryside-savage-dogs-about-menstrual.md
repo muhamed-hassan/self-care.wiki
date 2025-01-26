@@ -104,7 +104,7 @@
 
 # [Social activities](https://en.wikipedia.org/wiki/Attention_deficit_hyperactivity_disorder) ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌ [spending time in an illegal manner that should be spent legally in the work instead of those filler activities because of the interface of recycling the fake money into the local economy while it should be a [value added ✅ of the work per person](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-working-conditions-globally-as-a-HUMAN)]: 
 
-![ftop ru_109853](https://github.com/user-attachments/assets/03e4db1b-7849-44e6-9f79-d6e925f6dcde)
+![376508561-03e4db1b-7849-44e6-9f79-d6e925f6dcde](https://github.com/user-attachments/assets/a7086d2b-5f48-4b1d-9ea0-74fe75da48b7)
 
 ![nude-lesbian-lovers-1440x900](https://github.com/user-attachments/assets/bc510a69-6259-43c8-9d75-adbb8f9787d5)
 

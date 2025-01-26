@@ -8,7 +8,7 @@
 
 * Deposit to your bank account
 
-* Ask about the usage of internet banking whether the website or the mobile-app
+* Ask about the usage of internet banking whether from the website or the mobile-app
 
 ***
 

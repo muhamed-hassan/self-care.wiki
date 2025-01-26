@@ -106,7 +106,7 @@
 
 ![376508561-03e4db1b-7849-44e6-9f79-d6e925f6dcde](https://github.com/user-attachments/assets/a7086d2b-5f48-4b1d-9ea0-74fe75da48b7)
 
-![nude-lesbian-lovers-1440x900](https://github.com/user-attachments/assets/bc510a69-6259-43c8-9d75-adbb8f9787d5)
+![376508610-bc510a69-6259-43c8-9d75-adbb8f9787d5](https://github.com/user-attachments/assets/7d602a25-2a01-4615-ae81-399ee4359464)
 
 ![preview](https://github.com/user-attachments/assets/31e9e9f6-8bbc-4b51-83e1-cc59fe3f3de3)
 

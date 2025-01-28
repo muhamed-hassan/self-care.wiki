@@ -17,6 +17,10 @@ Be a good person ✅ by having **`Saint Mary ✝ (Mariam in Arabic)`** a good ex
 
 ![610ZCU7THFL _AC_SX679_](https://github.com/user-attachments/assets/c1f7488a-cce6-4e72-8402-eceb78d58aac)
 
+![20907_CNH](https://github.com/user-attachments/assets/60e26fa3-0799-4030-8f44-ab80a510f6d8)
+
+![ed11f0f454dd2337bf941dbf05223d5eb317ebee](https://github.com/user-attachments/assets/410e899a-2c2a-4fa4-803f-c4ea20cc95d2)
+
 ***
 
 # It's `better` to put the shirt outside your jeans:

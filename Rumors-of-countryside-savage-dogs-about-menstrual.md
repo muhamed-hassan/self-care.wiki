@@ -123,3 +123,23 @@
 ![376508684-2c4f90aa-038f-4933-8ef5-f7874eaf837f](https://github.com/user-attachments/assets/cf50e1dd-0780-4448-8c7c-8fac6aaf3b94)
 
 ![matlgrg90](https://github.com/user-attachments/assets/0a622151-816d-4c7c-902e-7c779b6b99d5)
+
+***
+***
+
+# [Polycystic ovary syndrome 🤪 😱 🤣 🤡 🤪 😾 🏳️‍🌈:](https://en.wikipedia.org/wiki/Polycystic_ovary_syndrome)
+
+![1-1-2](https://github.com/user-attachments/assets/6fdf5352-df1b-4c39-a525-1b92f69d939b)
+
+![PCOS](https://github.com/user-attachments/assets/85eec00b-6ab5-4b4c-b8f0-79818a49a879)
+
+![pcos-workout](https://github.com/user-attachments/assets/76f25548-92d4-4d48-9184-a40b1d944912)
+
+![polycystic-ovary-syndrome](https://github.com/user-attachments/assets/f7753972-2bee-4a14-821a-d2576ebfa36e)
+
+![select-how-pcos-affects-the-body](https://github.com/user-attachments/assets/35e657c6-393c-4698-afc3-6cb90514fc1b)
+
+![Tips-to-prevent-acne-and-pimples-1024x1024](https://github.com/user-attachments/assets/39b2315a-9743-4251-8cf3-b99f404ae7d1)
+
+![12967_2023_4116_Fig11_HTML](https://github.com/user-attachments/assets/b05ca586-4223-464d-8f55-cfb69e2bc33a)
+

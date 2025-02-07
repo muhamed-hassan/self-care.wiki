@@ -4,7 +4,7 @@ Buy your own clothes via [cash 💶](https://en.wikipedia.org/wiki/Cash) or [ban
 * [men 👦 ♂️](https://github.com/muhamed-hassan/self-care/wiki/men-clothes) **=> Samples to be followed if you liked them**
 * [women 👧 ♀️](https://github.com/muhamed-hassan/self-care/wiki/women-clothes) **=> Samples to be followed if you liked them**
 
-**Not ❌ ⛔ 🚫 🛡 ⚠ 🔥 🚨** the _clothes of whores or gays as tight and torn ones and too wide clothes that makes you feel [humiliated](https://en.wikipedia.org/wiki/Humiliation) and uncomfortable_ 🤢 🤡 💩 🐷 ☠ because it belongs to [uneducated peoples](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents).
+**Not ❌ ⛔ 🚫 🛡 ⚠ 🔥 🚨** the _clothes of [whores](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-fagots) or [gays](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-fake-women) as tight and torn ones and too wide clothes that makes you feel [humiliated](https://en.wikipedia.org/wiki/Humiliation) and uncomfortable_ 🤢 🤡 💩 🐷 ☠ because it belongs to [uneducated peoples](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents).
 
 Also select **suitable colors** not the `repulsive colors ❌` of countryside savage dogs to avoid embarrassing yourself. As choosing `red clothes ❌` for examples for your entire body or `inconsistent colors of clowns ❌`.
 

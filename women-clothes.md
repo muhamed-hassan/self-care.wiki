@@ -53,9 +53,13 @@ Be a good person ✅ by having **`Saint Mary ✝ (Mariam in Arabic)`** a good ex
 
 ***
 
-### Sample of a clean head-cover (Veil): 
+# Sample of a clean head-cover (Veil): 
 
 Be aware of your hair cleanness ✅ 💯 upon wearing it as washing it daily when you wake up during the morning via warm water 💧 🌡 like [males 👦 ♂️](https://en.wikipedia.org/wiki/Male) and the same during having a shower, because it's like the [ice-cap 🧣 🧤 ❄ ☃](https://github.com/muhamed-hassan/self-care/wiki/ice-cap) that you can wear during winter AKA cold weather. 
+
+![71BLBs4zZYL _AC_SX569_](https://github.com/user-attachments/assets/f479f85a-cf13-4fa8-b037-b2a08b2d33f9)
+
+![71PtkzBFonL _AC_SX569_](https://github.com/user-attachments/assets/153ac3e3-f83e-467f-891f-a7f5d7955de4)
 
 ![bun-hairstyles-for-women](https://github.com/user-attachments/assets/b4958036-97dd-4973-8494-739a90d1bf59)
 

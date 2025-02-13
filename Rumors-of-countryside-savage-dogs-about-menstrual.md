@@ -155,3 +155,19 @@
 ![big-ass-in-a-white-dress-v0-m21wgg3fybid1](https://github.com/user-attachments/assets/c55f261f-4cec-4e4e-a524-61a681d490a1)
 
 ![outfit-ideas-for-women-with-big-boobs-14](https://github.com/user-attachments/assets/0c121fef-e519-43bd-88f7-3e370cb4e35f)
+
+***
+***
+
+# [Extremism ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://en.wikipedia.org/wiki/Extremism):
+
+![Feminist-Theory-Sociology-1](https://github.com/user-attachments/assets/0a18b794-4edb-4be7-a76b-52c2db5e800a)
+
+![ikon+feminism(1)-min](https://github.com/user-attachments/assets/381bcac4-6d63-47bd-af56-017da4c84fa7)
+
+![Screen-Shot-2023-01-31-at-12 15 41-PM](https://github.com/user-attachments/assets/3adee397-9f1e-4be6-928a-560bed5bab0a)
+
+![3](https://github.com/user-attachments/assets/b37ce472-d2eb-4af3-bbb1-08a543ffcb3f)
+
+![71v6ZNVIldL](https://github.com/user-attachments/assets/859c46df-1932-4ab2-8111-2a495d730c87)
+

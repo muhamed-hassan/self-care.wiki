@@ -1,6 +1,6 @@
 ![death_of_the_knight_hrv_by_warhollium_dit8mn9-fullview](https://github.com/user-attachments/assets/c1195e0a-f46b-4db1-a966-d4b0045003c4)
 
-When you have a legal claim over someone with legal proofs, then you have to report that in a polite way utilizing less words with a proper voice tone to describe your issue as much as you can. 
+When you have a legal [claim](https://en.wikipedia.org/wiki/Complaint) over someone with legal proofs, then you have to report that in a polite way utilizing less words with a proper voice tone to describe your issue as much as you can. 
 
 No need to fucken memorize anything as those [assholes](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents), just bring your notes with pen to describe your issue properly.
 

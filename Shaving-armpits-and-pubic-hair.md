@@ -20,4 +20,4 @@ What is a [pubic hair](https://en.wikipedia.org/wiki/Pubic_hair)?
 
 ![71qJkhLvnYL _AC_SL1500_](https://github.com/user-attachments/assets/dc180b68-184c-4f4b-b3bb-840e3da84a88)
 
-## Option 2:
+## Option 2 [[hair removal cream](https://en.wikipedia.org/wiki/Chemical_depilatory)]:

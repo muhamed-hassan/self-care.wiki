@@ -8,12 +8,15 @@ Wash your hair daily by rubbing the scalp on washing it when you wake up during 
 
 ***
 
-# Males:
+# Males ♂:
 
 ![61FWc0p+tlL _SL1500_](https://github.com/user-attachments/assets/46439fc4-1807-453d-8d83-7544ad2cb81d)
 
-# Females:
+# Females ♀️:
 
+![61HpbjdUxdL _AC_SL1500_](https://github.com/user-attachments/assets/60d6681f-74ca-418a-a428-a8c82edc5164)
+
+![41hQXQwX13S _AC_SL1348_](https://github.com/user-attachments/assets/da0bf27d-15b1-482a-b073-d4e55e648bfd)
 
 ***
 ***

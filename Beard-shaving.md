@@ -21,4 +21,5 @@
 
 ![812EGRkMbIL](https://user-images.githubusercontent.com/17825804/227922600-d1c4fb4c-a572-4edb-939d-2f62276489c1.jpg)
 
+![Philips-Shaver-Series-1000-Dry-Electric-Shaver-1_800x](https://github.com/user-attachments/assets/6996ce5e-1d6c-4c8c-946b-2cf7134172aa)
 

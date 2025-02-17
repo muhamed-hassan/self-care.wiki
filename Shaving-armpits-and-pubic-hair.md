@@ -1,3 +1,10 @@
+What is an [armpits hair](https://en.wikipedia.org/wiki/Underarm_hair)?
+
+What is a [pubic hair](https://en.wikipedia.org/wiki/Pubic_hair)?
+
+***
+***
+
 # This is an `optional-habit` for both men and women:
 
 ## `For males`:

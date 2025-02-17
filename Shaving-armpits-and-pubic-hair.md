@@ -1,11 +1,12 @@
 # This is an `optional-habit` for both men and women:
 
-### `For males`:
+## `For males`:
 
 ![81vXNTDrj3L _SL1500_](https://github.com/user-attachments/assets/e7868b73-8234-4e6e-a9aa-4de4390abbac)
 
 ***
+***
 
-### `For females`:
+## `For females`:
 
 ![71qJkhLvnYL _AC_SL1500_](https://github.com/user-attachments/assets/dc180b68-184c-4f4b-b3bb-840e3da84a88)

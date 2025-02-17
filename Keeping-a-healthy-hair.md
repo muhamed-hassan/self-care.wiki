@@ -1,4 +1,4 @@
-Wash your hair daily by rubbing the scalp on washing it when you wake up during the morning via warm water 💧 🌡 and the same during having a shower 🚿.
+Wash your hair daily by rubbing the scalp on washing it when you wake up during the morning via **warm water 💧 🌡** and the same during having a shower 🚿.
 
 ***
 

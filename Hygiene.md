@@ -2,7 +2,7 @@
 
 ***
 
-### Suggested Readings:
+# Suggested readings:
 
 * [Collections of useful "How to" articles regarding personal hygiene](https://www.wikihow.com/Category:Personal-Hygiene)
 

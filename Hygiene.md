@@ -14,6 +14,8 @@
 
 * [Deodorant](https://github.com/muhamed-hassan/self-care/wiki/Deodorant)
 
+* [Keeping a healthy hair](https://github.com/muhamed-hassan/self-care/wiki/Keeping-a-healthy-hair)
+
 * Females ♀️ **ONLY**
   - [Menstrual hygiene](https://github.com/muhamed-hassan/self-care/wiki/Menstrual-Hygiene)
 

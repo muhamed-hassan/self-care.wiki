@@ -7,6 +7,8 @@ What is a [pubic hair](https://en.wikipedia.org/wiki/Pubic_hair)?
 
 # This is an `optional-habit` for both men and women:
 
+***
+
 ## `For males`:
 
 ![81vXNTDrj3L _SL1500_](https://github.com/user-attachments/assets/e7868b73-8234-4e6e-a9aa-4de4390abbac)

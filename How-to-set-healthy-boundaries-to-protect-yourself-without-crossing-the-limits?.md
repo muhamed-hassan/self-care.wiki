@@ -7,3 +7,8 @@
 [Set boundaries with people](https://www.wikihow.com/Set-Boundaries-with-People)
 
 [Ways to take care of your mental health](https://www.who.int/westernpacific/about/how-we-work/pacific-support/news/detail/07-10-2021-6-ways-to-take-care-of-your-mental-health-and-well-being-this-world-mental-health-day)
+
+***
+***
+
+![knight_dawn_by_consensusstudios_di39qfb-414w-2x](https://github.com/user-attachments/assets/9e628369-6555-440c-a0bc-757eb95e535d)

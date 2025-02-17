@@ -16,7 +16,7 @@ What is a [pubic hair](https://en.wikipedia.org/wiki/Pubic_hair)?
 
 ## `For females`:
 
-## Option 1:
+## Option 1 [[Manual razor](https://en.wikipedia.org/wiki/Safety_razor)]:
 
 ![71qJkhLvnYL _AC_SL1500_](https://github.com/user-attachments/assets/dc180b68-184c-4f4b-b3bb-840e3da84a88)
 

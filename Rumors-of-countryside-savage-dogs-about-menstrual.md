@@ -161,7 +161,7 @@
 
 # [Extremism ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://en.wikipedia.org/wiki/Extremism):
 
-### [Feminism ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://en.wikipedia.org/wiki/Feminism)
+## [Feminism ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://en.wikipedia.org/wiki/Feminism)
 
 ![Feminist-Theory-Sociology-1](https://github.com/user-attachments/assets/0a18b794-4edb-4be7-a76b-52c2db5e800a)
 
@@ -173,3 +173,4 @@
 
 ![71v6ZNVIldL](https://github.com/user-attachments/assets/859c46df-1932-4ab2-8111-2a495d730c87)
 
+## [Child sexual abuse ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://en.wikipedia.org/wiki/Child_sexual_abuse)

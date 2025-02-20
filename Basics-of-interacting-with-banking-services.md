@@ -16,6 +16,8 @@ Always start building yourself from a young age 🧠 💪 as much as you can. St
 
 **`FYI:`** having any kind of bank account requires a recurring fees of keeping and managing those accounts from the bank side.
 
+> Source as a Reference [We don't memorize it mate 😇] from Quran: `( 25 ) Your Lord is most knowing of what is within yourselves. If you should be righteous [in intention] - then indeed He is ever, to the often returning [to Him], Forgiving. ( 26 ) And give the relative his right, and [also] the poor and the traveler, and do not spend wastefully. ( 27 ) Indeed, the wasteful are brothers of the devils, and ever has Satan been to his Lord ungrateful.` [Sura Al-Israa - Aya 25 to Aya 27]
+
 ***
 ***
 

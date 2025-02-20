@@ -161,6 +161,8 @@
 
 # [Extremism ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://en.wikipedia.org/wiki/Extremism):
 
+### [Feminism ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://en.wikipedia.org/wiki/Feminism)
+
 ![Feminist-Theory-Sociology-1](https://github.com/user-attachments/assets/0a18b794-4edb-4be7-a76b-52c2db5e800a)
 
 ![ikon+feminism(1)-min](https://github.com/user-attachments/assets/381bcac4-6d63-47bd-af56-017da4c84fa7)

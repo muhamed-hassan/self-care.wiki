@@ -14,7 +14,7 @@ What is a [pubic hair](https://en.wikipedia.org/wiki/Pubic_hair)?
 
 ## Option 1 [[manual razor](https://en.wikipedia.org/wiki/Safety_razor)]: `washable tool that can be used multiple times`
 
-![81vXNTDrj3L _SL1500_](https://github.com/user-attachments/assets/e7868b73-8234-4e6e-a9aa-4de4390abbac)
+![81YsT07qSyL](https://user-images.githubusercontent.com/17825804/227922698-d256dcc5-320f-4d7b-8179-75d3ecae65f3.jpg)
 
 ***
 ***

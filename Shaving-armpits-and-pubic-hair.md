@@ -23,7 +23,7 @@ What is a [pubic hair](https://en.wikipedia.org/wiki/Pubic_hair)?
 
 ## Option 1 [[manual razor](https://en.wikipedia.org/wiki/Safety_razor)]: `washable tool that can be used multiple times`
 
-![71sT2my9ssL _AC_SL1500_](https://github.com/user-attachments/assets/bdc61434-09cb-45d9-b0be-5170b444253b)
+![Gillette_blue_ii_plus_disposable_razor_for_women_5_pieces_-_ZaDa_beauty](https://github.com/user-attachments/assets/2bd7939e-75d8-4700-964e-75ca7f6b1b75)
 
 ## Option 2 [[hair removal cream](https://en.wikipedia.org/wiki/Chemical_depilatory)]:
 

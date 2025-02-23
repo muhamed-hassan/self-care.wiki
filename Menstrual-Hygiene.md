@@ -8,7 +8,7 @@
 ***
 ***
 
-# The proper solution ✅ is removing the ignorance that is made by the countryside savage dogs as aforementioned and checking the below contents
+# The proper solution ✅ is removing the ignorance 🏳️‍🌈 that is made by the countryside savage dogs 🏳️‍🌈 as aforementioned and checking the below contents ✅
 
 |
 

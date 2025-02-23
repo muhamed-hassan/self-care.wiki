@@ -1,5 +1,3 @@
-* [Menstrual hygiene management](https://en.wikipedia.org/wiki/Menstrual_hygiene_management)
-
 * [Feminine hygiene](https://en.wikipedia.org/wiki/Feminine_hygiene)
 
 * [Rumors of countryside savage dogs about menstrual](https://github.com/muhamed-hassan/self-care/wiki/Rumors-of-countryside-savage-dogs-about-menstrual)

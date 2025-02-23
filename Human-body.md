@@ -4,8 +4,6 @@
 
 ***
 
-![bones-update](https://user-images.githubusercontent.com/17825804/223402118-257f8ec9-f84c-4006-baa8-3108e470ec38.jpg)
-
 ![e19jsox0](https://user-images.githubusercontent.com/17825804/223404557-567501ae-433f-40ac-987a-85f7a3b419a1.jpg)
 
 ![yebgNAPBke9z9U3mxpSAB9](https://user-images.githubusercontent.com/17825804/215690715-b19d07dc-4ec6-4e96-99c4-d87380e79a28.jpg)

@@ -11,3 +11,16 @@
 ![105756564](https://github.com/user-attachments/assets/9faf9f42-fb46-4362-8497-131b27faa078)
 
 ![1715241436-388](https://github.com/user-attachments/assets/ad22d82f-4781-4b17-b861-ef6e7ec48561)
+
+![Historical-Roots-of-Blue-Diamonds](https://github.com/user-attachments/assets/0215787e-2fbd-4514-8a87-bbcac743d584)
+
+![loose_diamonds](https://github.com/user-attachments/assets/c4b810e7-0018-41c5-98a1-4adf650e3e19)
+
+![mens-sterling-silver-bracelets-5-row-diamond-bracelet-067ct-p-46833](https://github.com/user-attachments/assets/b1428964-d46c-4dcb-a73b-6bc221cb2863)
+
+![Timeline_02_M](https://github.com/user-attachments/assets/8575bb42-0a25-4c06-9983-16b30b4a42a0)
+
+![_pdw154_main_images_pdw154yw](https://github.com/user-attachments/assets/efc31130-e7f0-4695-b681-287dabe57298)
+
+![ALTRCREATEDDIAMOND_LABGROWNDIAMOND-1920-x-1080-px](https://github.com/user-attachments/assets/cbcbe94e-a785-4eea-baa8-0a9bd45484e0)
+

@@ -1,4 +1,20 @@
+![menstrual-hygiene-management](https://github.com/user-attachments/assets/adaefd58-5d3d-4cb9-abde-c290d914a19e)
+
+***
+***
+
 # [Rumors of countryside savage dogs about menstrual ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://github.com/muhamed-hassan/self-care/wiki/Rumors-of-countryside-savage-dogs-about-menstrual)
+
+***
+***
+
+# The proper solution ✅ is removing the ignorance that is made by the countryside savage dogs as aforementioned and checking the below contents
+
+|
+
+|
+
+V
 
 ***
 ***

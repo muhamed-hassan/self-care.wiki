@@ -105,8 +105,6 @@ They are characterized by their lack of proficiency in their work, always causin
 
 ![lgbtq-scaled](https://github.com/user-attachments/assets/93781afb-7d5b-4880-849f-0525a65e30cc)
 
-![pagan-xxx](https://github.com/user-attachments/assets/45a49467-25ff-41b2-bd85-3278fca326f0)
-
 ![1920_yagorigypsydanceandtheatregroup-591539](https://github.com/user-attachments/assets/21696d46-4334-4ef4-9054-7d9c5aeef1e3)
 
 ![2016-10-28_0045](https://github.com/user-attachments/assets/c15f9800-84d3-4897-bc11-ccebb471b9e6)

@@ -31,8 +31,6 @@ Having a [shower](https://en.wikipedia.org/wiki/Shower) via warm (acceptable tem
 
 ![DYFiL3rWAAAsKDu](https://user-images.githubusercontent.com/17825804/215683146-bb9ceaf4-7b92-4e5f-9bc7-d5b1de317116.jpg)
 
-![personal-hygiene](https://user-images.githubusercontent.com/17825804/215683182-c250026b-abb8-4eff-853a-9fbfb46711ff.png)
-
 ![PERSONAL-HYGIENE-RULES](https://user-images.githubusercontent.com/17825804/215683201-c05353be-3e56-4d92-94dd-1cb01c572bbc.jpg)
 
 

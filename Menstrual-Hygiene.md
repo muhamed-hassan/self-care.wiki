@@ -1,10 +1,9 @@
-* [Feminine hygiene](https://en.wikipedia.org/wiki/Feminine_hygiene)
-
-* [Rumors of countryside savage dogs about menstrual](https://github.com/muhamed-hassan/self-care/wiki/Rumors-of-countryside-savage-dogs-about-menstrual)
+# [Rumors of countryside savage dogs about menstrual ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://github.com/muhamed-hassan/self-care/wiki/Rumors-of-countryside-savage-dogs-about-menstrual)
 
 ***
+***
 
-# Protective healthy towels during [`period`](https://en.wikipedia.org/wiki/Menstruation):
+# [Protective healthy towels](https://en.wikipedia.org/wiki/Menstrual_pad) during [`period`](https://en.wikipedia.org/wiki/Menstruation):
 
 ## Follow this daily routine during your `period`:
 

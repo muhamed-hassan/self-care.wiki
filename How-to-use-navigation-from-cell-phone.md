@@ -22,11 +22,11 @@ It's recommended to put your mobile in **`silent-mode`** to avoid distraction du
 
 # How to open google-maps using:
 
-### Web view 💻:
+## Web view 💻:
 
 ![web-view](https://github.com/user-attachments/assets/299fe25a-3ec4-4cfd-b2bf-0e535347c80f)
 
-### Mobile view 📱:
+## Mobile view 📱:
 
 ![mobile-view](https://github.com/user-attachments/assets/6232b575-e2d4-4877-b81a-8f1b2d0eb963)
 
@@ -43,6 +43,7 @@ It's recommended to put your mobile in **`silent-mode`** to avoid distraction du
 ### [Google-Maps Tutorials](https://www.wikihow.com/Category:Google-Maps)
 
 ### [Public Transport](https://en.wikipedia.org/wiki/Public_transport)
+
 * [Public Transport Tutorials](https://www.wikihow.com/Category:Public-Transport)
 
 ![emerging-europe-Prague-Red-Tram-Detail-Czech](https://github.com/muhamed-hassan/self-care/assets/17825804/b10910ec-bc17-465e-8e95-80e48f7c29b5)

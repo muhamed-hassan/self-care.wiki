@@ -6,4 +6,8 @@
 
 ![engagement-wedding-ring-rules](https://github.com/user-attachments/assets/32a05443-0a52-4850-b91e-ca1852cfa73f)
 
-![NE0001015A](https://github.com/user-attachments/assets/11623f1e-4138-4766-bedc-caa03c777e64)
+![Gold-jewellery-1](https://github.com/user-attachments/assets/d6be8ada-62ef-4bbc-9d88-7557b15a46ca)
+
+![105756564](https://github.com/user-attachments/assets/9faf9f42-fb46-4362-8497-131b27faa078)
+
+![1715241436-388](https://github.com/user-attachments/assets/ad22d82f-4781-4b17-b861-ef6e7ec48561)

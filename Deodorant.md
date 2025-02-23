@@ -23,5 +23,10 @@
 
 Types that enables you usage for one time from a distance is better to avoid accumulating bad-smell along the time on the deodorant itself.
 
+***
+***
+
+# Other safe forms of a deodorant:
+
 ![Extra-Strength-Clinical-Antiperspirant-Solid-Deodorant-3-Pack-Hyperhidrosis-Treatment-for-Men-Women-Powder-Fresh-1-7oz](https://github.com/user-attachments/assets/204db75e-f43d-4fcf-8a38-780a31f29327)
 

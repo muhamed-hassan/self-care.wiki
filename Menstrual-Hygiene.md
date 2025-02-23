@@ -3,14 +3,15 @@
 ***
 ***
 
-# [Protective healthy towels](https://en.wikipedia.org/wiki/Menstrual_pad) during [`period`](https://en.wikipedia.org/wiki/Menstruation):
+# [Protective healthy towels ✅](https://en.wikipedia.org/wiki/Menstrual_pad) during [`period`](https://en.wikipedia.org/wiki/Menstruation):
 
-## Follow this daily routine during your `period`:
+## Follow this daily routine ✅ during your `period`:
 
 * At the end of day
   - wash your [vagina](https://en.wikipedia.org/wiki/Vagina) well using running water
   - wash your hands well via running water and soap
   - wear clean underwear to avoid bacterial diseases with time
+
 * At the beginning of day
   - wash your [vagina](https://en.wikipedia.org/wiki/Vagina) well using running water
   - wash your hands well via running water and soap

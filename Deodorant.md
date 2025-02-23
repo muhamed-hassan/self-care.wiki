@@ -1,10 +1,10 @@
 # [Anti sweat spray:](https://en.wikipedia.org/wiki/Deodorant)
 
-### `For males`:
+## `For males`:
  
 ![males](https://user-images.githubusercontent.com/17825804/216425580-3c29653c-93d1-4ba3-be9e-256a37d3b461.jpg)
 
-### `For females`:
+## `For females`:
 
 ![females](https://user-images.githubusercontent.com/17825804/216425663-cb53cf26-ea3a-4b27-bf5d-6321eba25dd2.jpg)
 

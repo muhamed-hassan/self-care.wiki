@@ -8,6 +8,8 @@
 
 [Ways to take care of your mental health](https://www.who.int/westernpacific/about/how-we-work/pacific-support/news/detail/07-10-2021-6-ways-to-take-care-of-your-mental-health-and-well-being-this-world-mental-health-day)
 
+Always teach 📚 yourself keeping your personal boundaries. Each person in the world 🗺 shall see a limit according to its closeness as wife, child, parents, relatives, friends, coworkers, ..., etc. Follow [social distancing rules 🛡](https://en.wikipedia.org/wiki/Social_distancing) during making conversations with others to avoid negative impression which might kill you or put you in prison 😇.
+
 ***
 ***
 

@@ -10,6 +10,8 @@
 
 * [Hygiene - wiki](https://en.wikipedia.org/wiki/Hygiene)
 
+* [Tooth brushing](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/tooth-brushing)
+
 * [Deodorant](https://github.com/muhamed-hassan/self-care/wiki/Deodorant)
 
 * [Keeping a healthy hair](https://github.com/muhamed-hassan/self-care/wiki/Keeping-a-healthy-hair)

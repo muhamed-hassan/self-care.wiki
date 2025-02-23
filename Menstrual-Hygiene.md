@@ -2,8 +2,6 @@
 
 * [Feminine hygiene](https://en.wikipedia.org/wiki/Feminine_hygiene)
 
-* [Have Good Hygiene (Girls)](https://www.wikihow.com/Have-Good-Hygiene-(Girls))
-
 * [Rumors of countryside savage dogs about menstrual](https://github.com/muhamed-hassan/self-care/wiki/Rumors-of-countryside-savage-dogs-about-menstrual)
 
 ***

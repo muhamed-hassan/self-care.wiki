@@ -16,6 +16,7 @@
 * At the beginning of day (When you wake up at the morning)
   - wash your [vagina](https://en.wikipedia.org/wiki/Vagina) well using running water
   - wash your hands well using running water and soap
+  - wear clean underwear 🩲 to avoid bacterial diseases with time
   - wear **NEW** `menstrual pad`
 
 ***

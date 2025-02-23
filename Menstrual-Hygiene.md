@@ -24,9 +24,9 @@ V
 ## Follow this daily routine ✅ during your `period`:
 
 * At the end of day (Before going to sleep)
+  - take off your `menstrual pad` to be washed, or being trashed 🗑️ based on its type
   - wash your [vagina](https://en.wikipedia.org/wiki/Vagina) well using running water
   - wash your hands well using running water and soap
-  - take off your `menstrual pad` to be washed, or being trashed 🗑️ based on its type
   - wear clean underwear 🩲 to avoid bacterial diseases with time without the `menstrual pad`
 
 * At the beginning of day (When you wake up at the morning)

@@ -29,8 +29,6 @@ Having a [shower](https://en.wikipedia.org/wiki/Shower) via warm (acceptable tem
 
 ![getty_805061284_354164](https://user-images.githubusercontent.com/17825804/219938987-0ed84a15-fa90-452d-b13f-494752174268.jpg)
 
-![depositphotos_358414126-stock-illustration-personal-hygiene-disease-prevention-healthcare](https://user-images.githubusercontent.com/17825804/215683084-f03e54b8-9cbd-4500-a3a2-d020cdc1f72c.jpg)
-
 ![DYFiL3rWAAAsKDu](https://user-images.githubusercontent.com/17825804/215683146-bb9ceaf4-7b92-4e5f-9bc7-d5b1de317116.jpg)
 
 ![how-to-brush-your-teeth-1024x668](https://user-images.githubusercontent.com/17825804/215683159-10581233-d66a-4e92-a689-96f3b913c556.jpg)

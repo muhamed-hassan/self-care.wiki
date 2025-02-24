@@ -20,8 +20,6 @@ You have to had a shower in the day of going to the clothes store to avoid sprea
 
 ![20240625_093035-min-scaled](https://github.com/user-attachments/assets/21e1fca2-82fd-4d76-8886-3db432207944)
 
-![IMG_6288](https://github.com/user-attachments/assets/e142614d-7cbb-4b30-bdc5-33e6e91d295a)
-
 ![24_OCT_2024_2-57](https://github.com/user-attachments/assets/9a081aa2-1b9b-4c31-9310-51196c076c1a)
 
 ***

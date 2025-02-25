@@ -205,4 +205,7 @@
 
 ![IOO7LFMYP5FBVO5XBRAWIL7HJU](https://github.com/user-attachments/assets/15988691-ce9a-4f7d-9c92-706590964980)
 
+***
+***
 
+# The human-brain 🧠 is designed to do one task ✅ at one time ✅. You can achieve more than one task in a sequential manner ✅ not in a parallel one ❌. Do not exhaust your brain following the rumors of countryside savage dogs ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌.

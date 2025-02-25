@@ -209,3 +209,16 @@
 ***
 
 # The human-brain 🧠 is designed to do one task ✅ at one time ✅. You can achieve more than one task in a sequential manner ✅ not in a parallel one ❌. Do not exhaust your brain following the rumors of countryside savage dogs ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌.
+
+![multitasking-02-2022-07](https://github.com/user-attachments/assets/15d5cac8-90eb-4e39-9b01-920e387f86c0)
+
+![3C79981700000578-0-image-a-13_1485296101644](https://github.com/user-attachments/assets/7456a3e3-f533-4b70-9213-c99665af7328)
+
+![1730107546076](https://github.com/user-attachments/assets/294b1629-120a-4bde-9919-89287ae57d3f)
+
+![Mom_Multitasking](https://github.com/user-attachments/assets/78e5e29a-8b02-4d1f-83f2-798bdde75169)
+
+![Multitasking+Mum](https://github.com/user-attachments/assets/d103f53c-9a57-48b8-af9c-f0066719859a)
+
+
+

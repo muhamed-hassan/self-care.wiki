@@ -1,0 +1,1 @@
+# [What is burningout at work](https://en.wikipedia.org/wiki/Occupational_burnout)?

@@ -10,10 +10,6 @@
 
 ![813XLNgnCiL _AC_SX425_](https://github.com/user-attachments/assets/97e651b6-6c45-4cc4-832d-dcf57c5520c0)
 
-![71Ucl91rf5L _AC_UF894,1000_QL80_](https://user-images.githubusercontent.com/17825804/220279151-46dbdd94-e73d-42a6-9bca-6b7dc0d83dfa.jpg)
-
-![2_f056be7b-a49a-4525-bf7c-8472c6982780_1024x1024](https://github.com/user-attachments/assets/626cbba5-0b05-4dc9-86f0-78ac79a8897f)
-
 ***
 
 ![71eB8mpAJzL _AC_SX466_](https://github.com/user-attachments/assets/81102b42-eee6-4d1c-9b32-c03a01ba40d9)

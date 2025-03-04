@@ -248,3 +248,15 @@
 
 ## [keto diet](https://en.wikipedia.org/wiki/Ketogenic_diet) that increases the size of feminist's brain, hence her intelligence
 
+![Keto-Diet](https://github.com/user-attachments/assets/9b0809ea-87a8-4d79-9b08-c268ab0c9567)
+
+![Ketogenic_Diet_1](https://github.com/user-attachments/assets/8fb9f921-95fc-4b03-8dbe-8bffebc3ce5d)
+
+![b-scaled](https://github.com/user-attachments/assets/eb70c477-7015-4813-a6e6-43df7886e988)
+
+![BBDogsBones-19](https://github.com/user-attachments/assets/eaae6931-1fe2-4673-8a24-873cc1de29cc)
+
+![wet-dry-cat-food](https://github.com/user-attachments/assets/5c2f574a-8b78-4632-bae1-ba0ec10dcb44)
+
+
+

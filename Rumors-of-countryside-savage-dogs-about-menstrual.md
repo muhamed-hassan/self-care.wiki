@@ -260,3 +260,15 @@
 
 ## Women are transmitting intelligence gene 🤪 🤣 🤡 🤓 😾 💩 🏳️‍🌈 ❌ to children is a fucken lie. You have to study from the proper material within a proper circumstances based on your life specialization:
 
+![emotional-intelligence-for-kids](https://github.com/user-attachments/assets/85608a9f-eb5c-4e55-a400-ce2e1aea9bb7)
+
+![genetics-intelligence](https://github.com/user-attachments/assets/4677fac0-d23f-41d0-a116-15a6469c0c7b)
+
+![motherson-1180x787](https://github.com/user-attachments/assets/8f1b7d3a-25e8-4c91-8c51-7231710a458d)
+
+![signs-your-child-has-high-emotional-intelligence-according-to-psychology](https://github.com/user-attachments/assets/44d5e78e-f6a0-4b59-b269-196865704837)
+
+![untitled-design-4-kopi](https://github.com/user-attachments/assets/a137070f-9056-4e85-bb94-529e3303aaaa)
+
+
+

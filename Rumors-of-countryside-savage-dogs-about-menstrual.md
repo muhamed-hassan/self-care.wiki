@@ -258,5 +258,5 @@
 
 ![wet-dry-cat-food](https://github.com/user-attachments/assets/5c2f574a-8b78-4632-bae1-ba0ec10dcb44)
 
-
+## Women are transmitting intelligence gene 🤪 🤣 🤡 🤓 😾 💩 🏳️‍🌈 ❌ to children is a fucken lie. You have to study from the proper material within a proper circumstances based on your life specialization:
 

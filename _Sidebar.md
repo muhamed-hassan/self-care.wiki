@@ -8,7 +8,7 @@
 4. [Sick Leave Request Template](https://github.com/muhamed-hassan/self-care/wiki/Sick-Leave-Request-Template)
 5. [Clothes](https://github.com/muhamed-hassan/self-care/wiki/Clothes)
 6. [How to use navigation from cell phone](https://github.com/muhamed-hassan/self-care/wiki/How-to-use-navigation-from-cell-phone)
-7. [Pain killers](https://github.com/muhamed-hassan/self-care/wiki/Pain-killers)
+7. [First aid](https://github.com/muhamed-hassan/self-care/wiki/First-aid)
 8. [Banking services](https://github.com/muhamed-hassan/self-care/wiki/Banking-services)
 9. [Reporting incidents to the nearest police station](https://github.com/muhamed-hassan/self-care/wiki/Reporting-incidents-to-the-nearest-police-station)
 10. [How to buy a cell phone](https://github.com/muhamed-hassan/self-care/wiki/How-to-buy-a-cell-phone)

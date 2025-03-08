@@ -270,5 +270,18 @@
 
 ![untitled-design-4-kopi](https://github.com/user-attachments/assets/a137070f-9056-4e85-bb94-529e3303aaaa)
 
+## [Micromanagement](https://en.wikipedia.org/wiki/Micromanagement) 🤪 🤣 🤡 🤓 😾 💩 🏳️‍🌈 ❌ = slavery attitude 🏳️‍🌈
+
+![micromanaging-examples-and-definition](https://github.com/user-attachments/assets/18cd94e8-da53-437f-b945-38cd2cf363ee)
+
+![S8wpgHTAQyh07Fe7UXO3VODdOAV9ds5G_E4_8IncGOJvQabsa8I6s8nGzEdbH8xAPZblLXxXaK-](https://github.com/user-attachments/assets/1d6259d5-915f-4138-b4d5-0d70d07bf229)
+
+![iStock_000055704668_Medium](https://github.com/user-attachments/assets/73927495-e6f5-4678-baab-5d7b9cfbf447)
+
+![iStock-903715608](https://github.com/user-attachments/assets/54c180e4-36c8-4235-a66b-631e13beb18a)
+
+![micromanager](https://github.com/user-attachments/assets/f78e3f9c-b347-4e40-ad6d-3e09793ab1a0)
+
+
 
 

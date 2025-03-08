@@ -22,3 +22,10 @@
 ### gauze bandage:
 
 ![6655e98e7f6a5f02e5690af8-d-h-medical-pack-of-24-gauze-bandage](https://github.com/user-attachments/assets/15603e6c-ebac-4100-9e56-063ff21e3c14)
+
+***
+
+### surgical tape:
+
+![66069c7ea1d1a0513c593209-med-pride-1-x-10-yds-transparent](https://github.com/user-attachments/assets/2df6bb72-5dc7-4dc3-a50f-92ea5589e7df)
+

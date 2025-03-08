@@ -1,0 +1,1 @@
+# What is a [wound](https://en.wikipedia.org/wiki/Wound)?

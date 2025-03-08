@@ -29,3 +29,10 @@
 
 ![66069c7ea1d1a0513c593209-med-pride-1-x-10-yds-transparent](https://github.com/user-attachments/assets/2df6bb72-5dc7-4dc3-a50f-92ea5589e7df)
 
+***
+
+### adhesive bandages:
+
+![1x3-plastic-bandages-100-per-box-915](https://github.com/user-attachments/assets/09170070-1fc1-43a3-a8cc-add440abfc69)
+
+

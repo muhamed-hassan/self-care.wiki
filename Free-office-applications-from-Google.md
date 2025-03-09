@@ -16,8 +16,10 @@ Those applications are similar to ms-office package without the need of local in
 
 # Suggested references in some apps of [ms-office package](https://en.wikipedia.org/wiki/Microsoft_Office):
 
-* [word processing](https://drive.google.com/file/d/1VB5GG5c6NxztFaM-LxhwScjSkFp_3aeB/view?usp=sharing)
+* [Word processing](https://drive.google.com/file/d/1VB5GG5c6NxztFaM-LxhwScjSkFp_3aeB/view?usp=sharing)
 
-* [spreadsheets](https://drive.google.com/file/d/1meNJnf1CloInl3eGfdzeCZrMHjT02x1R/view?usp=sharing)
+* [Spreadsheets](https://drive.google.com/file/d/1meNJnf1CloInl3eGfdzeCZrMHjT02x1R/view?usp=sharing)
+  - [Microsoft Office: Excel - wikibook](https://en.wikibooks.org/wiki/Microsoft_Office#Excel)
 
-* [e-presentations](https://github.com/user-attachments/files/18478264/Microsoft.PowerPoint.Step.by.Step.pdf)
+* [E-presentations](https://github.com/user-attachments/files/18478264/Microsoft.PowerPoint.Step.by.Step.pdf)
+  - [Microsoft Office: Power Point - wikibook](https://en.wikibooks.org/wiki/Microsoft_Office#PowerPoint)

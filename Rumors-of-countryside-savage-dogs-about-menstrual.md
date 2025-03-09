@@ -199,6 +199,18 @@
 
 ![71v6ZNVIldL](https://github.com/user-attachments/assets/859c46df-1932-4ab2-8111-2a495d730c87)
 
+## [Women's rights](https://en.wikipedia.org/wiki/Women%27s_rights)
+
+![War_on_women_protest_ap_img](https://github.com/user-attachments/assets/4eafa9ee-e686-46d9-8114-869a2af83444)
+
+![5TK6QS2HYVOS7NRLA54CXHL4PY](https://github.com/user-attachments/assets/19ba8cba-9e42-412b-a309-cebd3ecea063)
+
+![1920x517](https://github.com/user-attachments/assets/406ded81-7b4e-485c-8276-ba0cf421ae12)
+
+![29614631833_e1dbab7ada_k](https://github.com/user-attachments/assets/b8f29b81-9cc2-4ddc-a8ab-15103db3cf35)
+
+![52383779726_5fd6f1f98e_k](https://github.com/user-attachments/assets/b2cdd475-1bd3-4485-8676-c5c29a5d1b4b)
+
 ## [Child sexual abuse ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://en.wikipedia.org/wiki/Child_sexual_abuse)
 
 ![3232818](https://github.com/user-attachments/assets/3edabd96-863b-456e-b418-205d618de1b4)

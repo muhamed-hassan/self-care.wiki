@@ -1,3 +1,8 @@
+> Source as a Reference [We don't memorize it mate 😇] from Quran: `( 14 ) Beautified for people is the love of that which they desire - of women and sons, heaped-up sums of gold and silver, fine branded horses, and cattle and tilled land. That is the enjoyment of worldly life, but Allah has with Him the best return.` [Sura Aal-Imran - Aya 14]
+
+***
+***
+
 ![71OC8Xp+HLL _AC_SX466_](https://github.com/user-attachments/assets/83380fd6-694e-4ff3-8746-90ce5365270f)
 
 ![61c5Ic-AbIL _AC_SX569_](https://github.com/user-attachments/assets/91f7574f-e4db-4c0d-84e6-76bb2d04ca1d)

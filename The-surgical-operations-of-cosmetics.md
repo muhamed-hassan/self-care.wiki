@@ -1,5 +1,3 @@
-# The surgical operations of cosmetics:
-
 ![Breast-Augmentation](https://github.com/user-attachments/assets/1183432b-84b5-452d-bc3d-13c8c1e9ef1c)
 
 ![shutterstock_239287012](https://github.com/user-attachments/assets/92eb03cc-ece5-4aea-98e3-6ecad1aae8e7)

@@ -45,3 +45,12 @@
 ![iStock-903715608](https://github.com/user-attachments/assets/54c180e4-36c8-4235-a66b-631e13beb18a)
 
 ![micromanager](https://github.com/user-attachments/assets/f78e3f9c-b347-4e40-ad6d-3e09793ab1a0)
+
+## Foods that increase intelligence 🤪 🤣 🤡 🤓 😾 💩 🏳️‍🌈 ❌ is another fucken lie. You have to study from the proper educational materials under the proper circumstances based on your life specialization:
+
+![Foods that support brain health](https://github.com/user-attachments/assets/bb7719bd-7bad-4423-b5cd-62ab8059ba86)
+
+![LH_-_MAY_BLOG_1_Nutrients_Improving-2_1024x1024](https://github.com/user-attachments/assets/f4b46e6d-5213-4965-884a-0c26dd4c3208)
+
+![ERCTW73U15TH4E9TE-595d7f5d-e33e-46e1-af15-db5adc2274fd-thumbnail_webp-1080x1080-70](https://github.com/user-attachments/assets/0bd63346-ae9a-4a53-acce-fc2f0a129343)
+

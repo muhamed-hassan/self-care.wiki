@@ -4,6 +4,8 @@
 
 ![Feminist-Theory-Sociology-1](https://github.com/user-attachments/assets/0a18b794-4edb-4be7-a76b-52c2db5e800a)
 
+![Bella-Swan-Quote-Take-control-You-are-a-strong-independent-woman](https://github.com/user-attachments/assets/b087bac3-204f-4b91-873f-5b9e3fb3273e)
+
 ![ikon+feminism(1)-min](https://github.com/user-attachments/assets/381bcac4-6d63-47bd-af56-017da4c84fa7)
 
 ![Screen-Shot-2023-01-31-at-12 15 41-PM](https://github.com/user-attachments/assets/3adee397-9f1e-4be6-928a-560bed5bab0a)

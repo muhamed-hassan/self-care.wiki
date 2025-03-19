@@ -1,6 +1,6 @@
 ![samurai_knight_by_turbaturtle_di81des-fullview](https://github.com/user-attachments/assets/91a3151f-9769-4b76-8638-bf767ab59108)
 
-First of all, you can use the instructions mentioned [**`HERE`**](https://github.com/muhamed-hassan/safe_planet/wiki/Notes-for-Self-Study-During-the-University-Phase#find-the-proper-specs-for-your-needs-in-the-local-market-via-information-technology-malls) to reach the shop easily.
+First of all, you can use the instructions mentioned [**`HERE`**](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/How-to-buy-a-desktop-computer%3F) to reach the shop easily.
 
 ***
 

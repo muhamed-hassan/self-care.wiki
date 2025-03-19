@@ -45,3 +45,13 @@ You might need to buy a cover for your mobile later, if it's not already include
 You need to have an account via their website or mobile-app (you need to install this one on your mobile first).
 
 You can re-charge the balance in your SIM-card using your [bank-card](https://github.com/muhamed-hassan/self-care/wiki/Online-payment-using-your-bank-card-information) online.
+
+***
+
+![5da9fbdd4af9096be7333928](https://github.com/user-attachments/assets/45e56be0-bf59-484b-ace7-2b3360cfc69c)
+
+![black-phone-with-sim-card-out-and-removal-tool-nearby](https://github.com/user-attachments/assets/31a186cd-c1f1-4e3b-a964-77152e645861)
+
+![iPhone-with-SIM-card-SIM-tray-and-removal-pin](https://github.com/user-attachments/assets/bddb0413-ac44-4a6b-9e0a-bd0390e8fae0)
+
+

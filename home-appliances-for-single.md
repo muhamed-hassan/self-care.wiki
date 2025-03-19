@@ -54,6 +54,8 @@ Just follow the instructions of the store. No need to memorize anything.
 
 [**balcony**](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/equipping-balcony)
 
+[**Sewing at home**](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Sewing-at-home)
+
 ***
 
 You can buy [carpets](https://en.wikipedia.org/wiki/Carpet), [fans](https://en.wikipedia.org/wiki/Fan_(machine)) and [air conditioners](https://en.wikipedia.org/wiki/Air_conditioning) based on your need according to your imaginary image about your future home.

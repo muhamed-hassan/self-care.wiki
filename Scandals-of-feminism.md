@@ -30,6 +30,8 @@
 
 ![cropped-RT-24103-Mothers-Day-SEO-Content-Blog-Header-Images-5](https://github.com/user-attachments/assets/ae96734d-6d8b-4511-a4cd-d00e30df4f65)
 
+![p-mix-fruit-cake-for-mother-s-day-half-kg-135605-m_11zon](https://github.com/user-attachments/assets/00120b48-35ea-4305-af04-8d9300461dfe)
+
 ![lauren-phillips](https://github.com/user-attachments/assets/7e0d054f-7bc2-472c-b7d0-fd22f88dd95f)
 
 ![shutterstock_2279311691](https://github.com/user-attachments/assets/81758c2a-60c5-4beb-b0f8-facdf8ca996b)

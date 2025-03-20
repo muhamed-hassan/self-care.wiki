@@ -6,12 +6,6 @@
 
 ***
 
-# Stealing other citizens will bring you to jail or might kill you:
-
-![373556035-989c5dcc-1ed1-42fd-93c8-0f38e4041e97](https://github.com/user-attachments/assets/0631b1cc-3dbf-4cbb-8173-2386730a1fb1)
-
-***
-
 # [Social activities](https://github.com/muhamed-hassan/self-care/wiki/Social-activities)
 
 ***
@@ -30,6 +24,10 @@
 
 # [Rumors about human's intelligence](https://github.com/muhamed-hassan/self-care/wiki/Rumors-about-human's-intelligence)
 
+***
 
+# Stealing other citizens will bring you to jail or might kill you:
+
+![373556035-989c5dcc-1ed1-42fd-93c8-0f38e4041e97](https://github.com/user-attachments/assets/0631b1cc-3dbf-4cbb-8173-2386730a1fb1)
 
 

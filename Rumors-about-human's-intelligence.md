@@ -54,3 +54,6 @@
 
 ![ERCTW73U15TH4E9TE-595d7f5d-e33e-46e1-af15-db5adc2274fd-thumbnail_webp-1080x1080-70](https://github.com/user-attachments/assets/0bd63346-ae9a-4a53-acce-fc2f0a129343)
 
+## Non-sense bullshit ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌
+
+![Brain_Lateralization](https://github.com/user-attachments/assets/2abb9843-ee3a-495d-af2c-b9d054ebd6a1)

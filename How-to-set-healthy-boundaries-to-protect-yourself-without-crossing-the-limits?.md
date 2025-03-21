@@ -12,6 +12,10 @@
 
 Always teach 📚 yourself keeping your personal boundaries. Each person in the world 🗺 shall see a limit according to its closeness as wife, child, parents, relatives, friends, coworkers, ..., etc. Follow [social distancing rules 🛡](https://en.wikipedia.org/wiki/Social_distancing) during making conversations with others to avoid negative impression which might kill you or put you in prison 😇.
 
+![mhwheaderimage](https://github.com/user-attachments/assets/41a0c840-a2a1-4aa0-be70-9fc90f65acff)
+
+![Mental_Illness_V_Mental_Health_V1](https://github.com/user-attachments/assets/7d582665-fe41-4b3a-b3bd-d4a30a18361c)
+
 ***
 ***
 

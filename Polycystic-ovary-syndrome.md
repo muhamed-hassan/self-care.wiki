@@ -37,3 +37,17 @@
 ![2D274905891058-today-crossfit-pregnant-mom-140519-tease](https://github.com/user-attachments/assets/e5370c25-d830-411e-94c4-8229ffa96b8f)
 
 ![9_2000x](https://github.com/user-attachments/assets/bfacaf7a-31da-4aa1-bc65-25bd5ef805ab)
+
+# Masturbation ❌ is a [bad habit ☠](https://en.wikipedia.org/wiki/Bad_habit) that requires a medical support 🛡️ ⛑️, hence it won't cure your PCOS 🤪 💩
+
+![benefits_of_masturbation_in_females](https://github.com/user-attachments/assets/db971dad-4637-4208-92cc-f1f149b0d56f)
+
+![girls-masturbate-together](https://github.com/user-attachments/assets/a64c5e62-3cfc-4472-a125-7327aefcdd63)
+
+![nikkie_0001](https://github.com/user-attachments/assets/e172cc0b-f780-4dfc-8c3c-5a58ed005da7)
+
+![preview (1)](https://github.com/user-attachments/assets/deb511ac-c0f2-4ebd-b469-39354d7be7d5)
+
+![preview](https://github.com/user-attachments/assets/365e38b4-637d-4763-b317-094d5e7c9603)
+
+

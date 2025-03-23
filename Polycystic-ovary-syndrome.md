@@ -51,3 +51,15 @@
 ![preview](https://github.com/user-attachments/assets/365e38b4-637d-4763-b317-094d5e7c9603)
 
 # Illusion of [menopause](https://en.wikipedia.org/wiki/Menopause) 🤪 😱 🤣 🤪 😾  to marry in a young age 🤡 🏳️‍🌈
+
+![menopause-medications](https://github.com/user-attachments/assets/dd445018-073f-46ca-9107-3d94140c80cb)
+
+![menopause-treatments---picture-data](https://github.com/user-attachments/assets/a752d9d0-881d-4707-b3e7-9494b2017e8e)
+
+![Symptoms_menopause-1](https://github.com/user-attachments/assets/bcd5f913-b1b1-423e-ba8f-31826b2e4102)
+
+![ZxZZOIF3NbkBXxVF_HowMenopauseAffectsBody](https://github.com/user-attachments/assets/6cb55a35-a251-4658-8c8a-b5fa16f80c0d)
+
+![bgs-menopause-article-illustration-1920x2245-en-appro_1](https://github.com/user-attachments/assets/576a7de7-77e9-4fbf-992f-ec46a839572c)
+
+

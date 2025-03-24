@@ -1,4 +1,4 @@
-# Samsung:
+# [Samsung:](https://www.samsung.com/)
 
 ![SAMSUNG](https://github.com/user-attachments/assets/27c2b2c0-2fcc-4d57-9bfa-894a1c0e8ae6)
 

@@ -1,5 +1,7 @@
 # What is [first aid](https://en.wikipedia.org/wiki/First_aid)?
 
+1. [What is a symptom?](https://en.wikipedia.org/wiki/Signs_and_symptoms)
+
 1. [Pain killers](https://github.com/muhamed-hassan/self-care/wiki/Pain-killers)
 
 2. [Handling superficial wounds](https://github.com/muhamed-hassan/self-care/wiki/Handling-superficial-wounds)

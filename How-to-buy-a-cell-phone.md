@@ -4,6 +4,12 @@
 
 ![file](https://github.com/user-attachments/assets/ffe1ce7d-84a8-49bd-86ef-b168b499063a)
 
+![pixelsbudsgettyimages-1705742477](https://github.com/user-attachments/assets/4bb1064b-5d0b-4a7e-937f-9c4b18ce2430)
+
+![65a0ac4ad68a514af402d4ff-30w-usb-c-charger-and-cable-compatible](https://github.com/user-attachments/assets/1f7d0107-961e-44c5-8f07-c1ff8999b02a)
+
+![Google-Pixel-USB-C-Earbuds](https://github.com/user-attachments/assets/2648e02c-2b94-47e8-915c-81d8bfebe8a1)
+
 First of all, you can use the instructions mentioned [**`HERE`**](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/How-to-buy-a-desktop-computer%3F) to reach the shop easily.
 
 ***

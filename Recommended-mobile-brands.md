@@ -12,16 +12,14 @@
 ***
 ***
 
-# Motorola:
-
-![Moto-g-Power-5G-pdp-ecom-render-5-color-1-166ljejx1725070923332](https://github.com/user-attachments/assets/49193263-eb42-414f-992e-53160fea40fb)
-
-***
-***
-
-# Sony:
+# [Sony:](https://www.sony.com/)
 
 ![sony-xperia-pro-5g-0](https://github.com/user-attachments/assets/8bc5c086-3266-4064-aa93-3107d68c8cb2)
 
+***
+***
 
+# [Motorola:](https://www.motorola.com/)
+
+![Moto-g-Power-5G-pdp-ecom-render-5-color-1-166ljejx1725070923332](https://github.com/user-attachments/assets/49193263-eb42-414f-992e-53160fea40fb)
 

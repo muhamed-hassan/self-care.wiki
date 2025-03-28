@@ -22,6 +22,10 @@
 
 ***
 
+# [How to be a whore for beginners ???!!! ☠ 💩 🤪 🤡](https://github.com/muhamed-hassan/self-care/wiki/How-to-be-a-whore-for-beginners)
+
+***
+
 # [Rumors about human's intelligence](https://github.com/muhamed-hassan/self-care/wiki/Rumors-about-human's-intelligence)
 
 ***

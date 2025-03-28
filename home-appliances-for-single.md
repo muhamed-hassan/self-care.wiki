@@ -47,6 +47,7 @@ Just follow the instructions of the store. No need to memorize anything.
     - [Cupboard](https://en.wikipedia.org/wiki/Cupboard)
     - [Dish rack drainer](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Dish-rack-drainer)
     - [Eating table](https://en.wikipedia.org/wiki/Table_(furniture)) => **1 person capacity**
+    - You might need a [base for heavy appliances](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bases-for-heavy-appliances) like fridge, clothes washing machine, ..., etc.
 * [Bathroom](https://en.wikipedia.org/wiki/Bathroom)
   - is equipped with:
     - [Gas water heater](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Gas-water-heater)

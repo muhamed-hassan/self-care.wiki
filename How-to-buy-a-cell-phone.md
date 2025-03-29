@@ -10,7 +10,7 @@
 
 ![Google-Pixel-USB-C-Earbuds](https://github.com/user-attachments/assets/2648e02c-2b94-47e8-915c-81d8bfebe8a1)
 
-First of all, you can use the instructions mentioned [**`HERE`**](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/How-to-buy-a-desktop-computer%3F) to reach the shop easily.
+First of all, you can use the instructions mentioned [**`HERE`**](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/How-to-do-shopping-from-the-nearest-information-technology-mall) to reach the shop easily.
 
 ***
 

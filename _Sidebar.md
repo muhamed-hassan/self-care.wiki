@@ -12,4 +12,3 @@
 8. [Reporting incidents to the nearest police station](https://github.com/muhamed-hassan/self-care/wiki/Reporting-incidents-to-the-nearest-police-station)
 11. [How to send OR receive a parcel using postal office](https://github.com/muhamed-hassan/self-care/wiki/How-to-send-OR-receive-a-parcel-using-postal-office)
 12. [Time management for self re‐healing](https://github.com/muhamed-hassan/self-care/wiki/Time-management-for-self-re%E2%80%90healing)
-13. [Listen to radio by your country](https://github.com/muhamed-hassan/self-care/wiki/Listen-to-radio-by-your-country)

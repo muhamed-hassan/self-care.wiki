@@ -22,7 +22,7 @@ What is a [smartphone](https://en.wikipedia.org/wiki/Smartphone)?
 
 You can browse this [**`website`**](https://www.gsmarena.com/) to find the proper specifications to your future cell-phone according to your budget in your country according to availability.
 
-[**`Recommended mobile brands.`**](https://github.com/muhamed-hassan/self-care/wiki/Recommended-mobile-brands)
+[**`Recommended mobile brands.`**](https://github.com/muhamed-hassan/l2-of-information-technology/wiki/Recommended-mobile-brands)
 
 ### Technical specifications from GSM-arena:
 

@@ -16,8 +16,6 @@
 
 ![1920x517](https://github.com/user-attachments/assets/406ded81-7b4e-485c-8276-ba0cf421ae12)
 
-![29614631833_e1dbab7ada_k](https://github.com/user-attachments/assets/b8f29b81-9cc2-4ddc-a8ab-15103db3cf35)
-
 ![52383779726_5fd6f1f98e_k](https://github.com/user-attachments/assets/b2cdd475-1bd3-4485-8676-c5c29a5d1b4b)
 
 ## Mother's day ☠ 🤪 💩 🏳️‍🌈 😱 🤡 🛡 ⚠ 🚫 ❌ 💋 💓 😻 🖕

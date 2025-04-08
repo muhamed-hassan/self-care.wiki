@@ -4,15 +4,9 @@
 
 ![Feminist-Theory-Sociology-1](https://github.com/user-attachments/assets/0a18b794-4edb-4be7-a76b-52c2db5e800a)
 
-![Bella-Swan-Quote-Take-control-You-are-a-strong-independent-woman](https://github.com/user-attachments/assets/b087bac3-204f-4b91-873f-5b9e3fb3273e)
-
-![ikon+feminism(1)-min](https://github.com/user-attachments/assets/381bcac4-6d63-47bd-af56-017da4c84fa7)
-
 ![Screen-Shot-2023-01-31-at-12 15 41-PM](https://github.com/user-attachments/assets/3adee397-9f1e-4be6-928a-560bed5bab0a)
 
 ![3](https://github.com/user-attachments/assets/b37ce472-d2eb-4af3-bbb1-08a543ffcb3f)
-
-![71v6ZNVIldL](https://github.com/user-attachments/assets/859c46df-1932-4ab2-8111-2a495d730c87)
 
 ## [Women's rights](https://en.wikipedia.org/wiki/Women%27s_rights) or [family rights](https://en.wikipedia.org/wiki/Family_rights) or even WTF is [family court](https://en.wikipedia.org/wiki/Family_court)
 

@@ -7,6 +7,7 @@ Having a [shower](https://en.wikipedia.org/wiki/Shower) via warm (acceptable tem
 # If you do not want to live with your family anymore and [you do not plan to marry someone](https://github.com/muhamed-hassan/self-care/wiki/Rumors-of-countryside-savage-dogs-about-marriage), then you have to do the following:
 
 [Buy a flat from the government](https://github.com/muhamed-hassan/safe_planet/wiki/Annual-announcements-regarding-housing) via it's public channels for long term stay.
+  * Ground floor ☠ ❌ is not for living, you have to pick from the first floor ✅ and so on.
   * **Flat model:** [1 room, 1 living, 1 kitchen, 1 bathroom, 1 balcony].   
   * Plan for flat utilities as:
     - [Gas](https://en.wikipedia.org/wiki/Gas) subscription 

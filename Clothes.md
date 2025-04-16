@@ -14,6 +14,8 @@ Shoes 👞 or sneakers 👟 can be tried inside the store.
 
 You have to know the [`size 📏 📐`](https://en.wikipedia.org/wiki/Clothing_sizes) of your [underwear 🩲 👙](https://en.wikipedia.org/wiki/Underwear) in advance because you are not allowed to try it before buying it besides the [socks 🧦](https://en.wikipedia.org/wiki/Sock).
 
+As a male ♂️, your [hair](https://github.com/muhamed-hassan/self-care/wiki/Hair-trimming) and [beard](https://github.com/muhamed-hassan/self-care/wiki/Beard-shaving) should be well cut ✅ not as [countryside savage dogs ❌.](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-fagots)
+
 ### Note ⚠:
 
 You have to had a shower in the day of going to the clothes store to avoid spreading any kind of bad smell to the clothes that you're going to check in the **fitting room**.

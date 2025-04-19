@@ -95,6 +95,12 @@
 
 ![810js0CyQFL _AC_SL1500_](https://github.com/user-attachments/assets/54eb124b-ddc5-42ae-9990-98a76008e52c)
 
+![81+1jn80dCL _AC_SY575_](https://github.com/user-attachments/assets/b759bd97-1114-4a13-9372-d10ad5d3fc74)
+
+![8923NN-pochette-uomo-borsello-mano-nero-1-1200x1200](https://github.com/user-attachments/assets/5cf49a48-2e3d-4e13-ab9e-ea3f49f4113b)
+
+![hbeu50483566_001_200](https://github.com/user-attachments/assets/967afe4b-b661-4855-91f4-b9eee235620c)
+
 ***
 ***
 

@@ -8,7 +8,7 @@
 
 ![3](https://github.com/user-attachments/assets/b37ce472-d2eb-4af3-bbb1-08a543ffcb3f)
 
-## [Women's rights](https://en.wikipedia.org/wiki/Women%27s_rights) or [family rights](https://en.wikipedia.org/wiki/Family_rights) or [divorce 💩](https://en.wikipedia.org/wiki/Divorce) or even WTF is [family court 💩](https://en.wikipedia.org/wiki/Family_court)
+## [Women's rights](https://en.wikipedia.org/wiki/Women%27s_rights) or [family rights](https://en.wikipedia.org/wiki/Family_rights) or [divorce 💩](https://en.wikipedia.org/wiki/Divorce) or [renting slaves 💩](https://en.wikipedia.org/wiki/Bride_price) or even WTF is [family court 💩](https://en.wikipedia.org/wiki/Family_court)
 
 ![War_on_women_protest_ap_img](https://github.com/user-attachments/assets/4eafa9ee-e686-46d9-8114-869a2af83444)
 

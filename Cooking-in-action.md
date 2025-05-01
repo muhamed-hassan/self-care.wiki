@@ -98,7 +98,7 @@ After mastering the basic level of cooking, you can level yourself up a bit in c
 ***
 ***
 
-[Suggested list of eatable fruits](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Suggested-fruites) during breakfast or dinner.
+[Suggested list of eatable fruits](https://github.com/muhamed-hassan/self-care/wiki/Suggested-fruits) during breakfast or dinner.
 
 ***
 ***

@@ -12,7 +12,7 @@ Approximate cooking time on fire is **2 hours** with observation, to disjoint th
 
 # `FYA / FYI:`
 
-There is a [spread misconception](https://github.com/muhamed-hassan/self-care/wiki/Misconception-about-buying-meats) about buying / eating meat or poultry. 
+There is a [spread misconception](https://github.com/muhamed-hassan/self-care/wiki/Misconception-about-buying-meat-or-poultry) about buying / eating meat or poultry. 
 
 ### Meat is called **MEAT** not by strange non-sense names of cuts which means saying:
 

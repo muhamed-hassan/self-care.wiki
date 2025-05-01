@@ -1,0 +1,73 @@
+# Instructions to cook pieces of meat or poultry:
+
+* Ingredients (quantity is based on your preference):
+  - pieces of meat or poultry 🍖 🍗 🥩 🐄 🐑 🐓 🦆 on top of the casserole after mixing them well with the ingredients 
+  - slices of peeled [potatoes](https://en.wikipedia.org/wiki/Potato) 🥔
+  - slices of peeled [onions](https://en.wikipedia.org/wiki/Onion)
+  - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
+  - tomato sauce 🍅
+  - [ghee](https://en.wikipedia.org/wiki/Ghee) in a liquid state
+  - [salt](https://en.wikipedia.org/wiki/Salt)
+  - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
+  - fill the casserole with water
+
+* Mix the ingredients well
+
+* **1 hour** using `medium heat level` well covered using the largest burner
+  - adding the cover will increase the [pressure](https://en.wikipedia.org/wiki/Pressure) of the [thermal energy](https://en.wikipedia.org/wiki/Thermal_energy) inside the food, hence it'll be cooked faster
+  - make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) `upon need`
+
+* Finalization:
+  - Heat 🔥 the oven for **10 mins** before putting the casserole
+    - 15 minutes to 30 minutes in the oven to [caramelize](https://en.wikipedia.org/wiki/Caramelization) the top level of the casserole well
+      - you have to remove the cover of the casserole
+  - Squeeze some [lemon](https://en.wikipedia.org/wiki/Lemon) or [lime](https://en.wikipedia.org/wiki/Lime_(fruit)) based on your preference
+
+* You can use either bread or [rice](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Sample-of-rice-recipe) beside this main-dish
+
+***
+
+### FYI / FYA: 
+
+Proper heat in the oven is 250 celsius-degree (482 fahrenheit-degrees).
+
+***
+
+# [Casserole](https://en.wikipedia.org/wiki/Casserole) with cover:
+
+![Untitled-design-2023-07-03T163558 020](https://github.com/user-attachments/assets/e0043e73-6923-4f16-9a3f-2a8c83d23029)
+
+![a-135g-1](https://github.com/user-attachments/assets/0927dda9-4945-420b-b66e-2be7e350956a)
+
+![oven-with-lid](https://github.com/user-attachments/assets/a1177f26-2c53-4f3b-aedc-2a9d8fcd5ac4)
+
+***
+***
+***
+***
+
+# Special case that applies on ground-meat ONLY:
+
+* You need to cook this one on **direct-heat** not in the oven
+
+* Prepare a pot for that recipe 
+
+* Ingredients (quantity is based on your preference): `it takes around 1 hour on fire`
+  - ground-meat
+  - cubes of peeled [potatoes](https://en.wikipedia.org/wiki/Potato) 🥔
+  - cubes of peeled [onions](https://en.wikipedia.org/wiki/Onion)
+  - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
+  - tomato sauce 🍅
+  - [ghee](https://en.wikipedia.org/wiki/Ghee)
+  - [salt](https://en.wikipedia.org/wiki/Salt)
+  - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
+
+* Cook it on fire till it feels cooked
+
+* You can use either bread or [rice](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Sample-of-rice-recipe) beside this main-dish
+
+***
+
+![71h2CaANdeL _AC_SL1500_](https://github.com/user-attachments/assets/6f891e07-e524-4287-86dd-16bdaed8cc87)
+
+![98315_henckels-pro-skimmer_210830161425745_pfulodkkzq4n8cb6](https://github.com/user-attachments/assets/4d03b6d8-2cf4-4e7f-b1f4-b6aaec49b4ae)

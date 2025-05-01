@@ -6,7 +6,7 @@
 
 * [Hygiene - wiki](https://en.wikipedia.org/wiki/Hygiene)
 
-* [Tooth brushing](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/tooth-brushing)
+* [Tooth brushing](https://github.com/muhamed-hassan/self-care/wiki/Tooth-brushing)
 
 * [Deodorant](https://github.com/muhamed-hassan/self-care/wiki/Deodorant)
 

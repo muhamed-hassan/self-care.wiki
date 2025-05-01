@@ -81,7 +81,7 @@ You have to wash vegetables, fruits, meats and similar things **before eating or
 
 It's nice to read a bit about [**`gastrointestinal disease`**](https://en.wikipedia.org/wiki/Gastrointestinal_disease) 🛡.
 
-[Don't follow the rumors of countryside savage dogs regarding farting 💨 in public.](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Rumors-about-farting-in-public)
+[Don't follow the rumors of countryside savage dogs regarding farting 💨 in public.](https://github.com/muhamed-hassan/self-care/wiki/Rumors-about-farting-in-public)
 
 Avoid [livestock feed ☠ 💩 ❌](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/livestock-feed) for your own health as much as you can.
 

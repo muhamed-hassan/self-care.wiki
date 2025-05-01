@@ -23,7 +23,7 @@ First of all you need to know the raw materials you're about to combine ➕ to m
 * [Meat or poultry 🍖 🍗 🥩](https://github.com/muhamed-hassan/self-care/wiki/Meats-section)
   - Keep away 🛡 ⚠ ⛔ 🚫 ❌ from [processed meats](https://github.com/muhamed-hassan/self-care/wiki/Uneatable-meats)
 * [Spices](https://en.wikipedia.org/wiki/Spice)
-  - Keep away 🛡 ⚠ ⛔ 🚫 ❌ from [exotic spices](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Exotic-spices-that-should-be-avoided)
+  - Keep away 🛡 ⚠ ⛔ 🚫 ❌ from [exotic spices](https://github.com/muhamed-hassan/self-care/wiki/Exotic-spices-that-should-be-avoided)
 * [Salt](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Salt)
 * [Water](https://en.wikipedia.org/wiki/Water) 💧
 * Cooking Oil

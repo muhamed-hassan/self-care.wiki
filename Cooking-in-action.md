@@ -35,7 +35,8 @@ First of all you need to know the raw materials you're about to combine ➕ to m
 * [Ghee](https://en.wikipedia.org/wiki/Ghee)
 * [Lentil](https://en.wikipedia.org/wiki/Lentil) and [beans](https://en.wikipedia.org/wiki/Navy_bean)
 
-[Rice 🍚](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Sample-of-rice-recipe) or [bread 🍞 🥖](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Different-types-of-bread) can be eaten beside this meal upon desire.
+[Rice 🍚](https://github.com/muhamed-hassan/self-care/wiki/Sample-of-rice-recipe) or [bread 🍞 🥖](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread) can be eaten beside a meal upon desire.
+
 ***
 
 The `next state` is preparing the meal via [kitchen](https://en.wikipedia.org/wiki/Kitchen) [tools](https://en.wikipedia.org/wiki/Kitchenware) as knives 🔪.

@@ -8,11 +8,11 @@ Good taste came from well cleaning beside using fresh vegetables and [salt](http
 
 Approximate cooking time on fire is **2 hours** with observation, to disjoint the meat tissues well using proper degree of heat.
 
-[**`Example`** on cooking any kind of the below meat or poultry.](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Sample-meat-or-poultry-recipe)
+[**`Example`** on cooking any kind of the below meat or poultry.](https://github.com/muhamed-hassan/self-care/wiki/Sample-meat-or-poultry-recipe)
 
 # `FYA / FYI:`
 
-There is a [spread misconception](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Misconception-about-buying-meats) about buying / eating meat or poultry. 
+There is a [spread misconception](https://github.com/muhamed-hassan/self-care/wiki/Misconception-about-buying-meats) about buying / eating meat or poultry. 
 
 ### Meat is called **MEAT** not by strange non-sense names of cuts which means saying:
 

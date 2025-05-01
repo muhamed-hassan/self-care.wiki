@@ -3,7 +3,7 @@
 * [Zucchini](https://en.wikipedia.org/wiki/Zucchini): **it takes around 1 hour on fire 🔥, and make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) upon need**
   - slices of zucchini
   - cubes of peeled [onions](https://en.wikipedia.org/wiki/Onion)
-  - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) upon need **
+  - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
   - tomato sauce
   - [ghee](https://en.wikipedia.org/wiki/Ghee)
   - [salt](https://en.wikipedia.org/wiki/Salt)
@@ -38,7 +38,7 @@
 * [Okra](https://en.wikipedia.org/wiki/Okra): **it takes around 1 hour on fire 🔥, and make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) upon need**
   - slices of okra
   - cubes of peeled [garlic](https://en.wikipedia.org/wiki/Garlic)
-  - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) upon need **
+  - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
   - tomato sauce
   - [ghee](https://en.wikipedia.org/wiki/Ghee)
   - [salt](https://en.wikipedia.org/wiki/Salt)
@@ -79,7 +79,7 @@
   - peeled peas
   - peeled cubes of carrots
   - cubes of peeled [onions](https://en.wikipedia.org/wiki/Onion)
-  - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) upon need **
+  - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
   - tomato sauce
   - [ghee](https://en.wikipedia.org/wiki/Ghee)
   - [salt](https://en.wikipedia.org/wiki/Salt)
@@ -116,7 +116,7 @@
 * [Green beans](https://en.wikipedia.org/wiki/Green_bean): **it takes around 1 hour on fire 🔥, and make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) upon need**
   - slices of green beans
   - cubes of peeled [onions](https://en.wikipedia.org/wiki/Onion)
-  - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) upon need **
+  - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
   - tomato sauce
   - [ghee](https://en.wikipedia.org/wiki/Ghee)
   - [salt](https://en.wikipedia.org/wiki/Salt)
@@ -151,7 +151,7 @@
 * [White beans](https://en.wikipedia.org/wiki/Navy_bean), also works with [red beans](https://en.wikipedia.org/wiki/Kidney_bean): **it takes around 2 hours on fire 🔥, and make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) upon need**
   - washed white beans
   - cubes of peeled [onions](https://en.wikipedia.org/wiki/Onion)
-  - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) upon need **
+  - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
   - tomato sauce
   - [ghee](https://en.wikipedia.org/wiki/Ghee)
   - [salt](https://en.wikipedia.org/wiki/Salt)
@@ -188,7 +188,7 @@
 * [Yellow lentil](https://en.wikipedia.org/wiki/Lentil): **it takes around 1 hour on fire 🔥, and make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) upon need**
   - washed yellow lentil
   - cubes of peeled [garlic](https://en.wikipedia.org/wiki/Garlic)
-  - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) upon need **
+  - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
   - [ghee](https://en.wikipedia.org/wiki/Ghee)
   - [salt](https://en.wikipedia.org/wiki/Salt)
   - water
@@ -217,7 +217,7 @@
 * [Brown lentil](https://en.wikipedia.org/wiki/Lentil): **it takes around 1 hour on fire 🔥, and make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) upon need**
   - washed brown lentil
   - cubes of peeled [onions](https://en.wikipedia.org/wiki/Onion)
-  - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) upon need **
+  - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
   - tomato sauce
   - [ghee](https://en.wikipedia.org/wiki/Ghee)
   - [salt](https://en.wikipedia.org/wiki/Salt)

@@ -23,7 +23,7 @@
       - you have to remove the cover of the casserole
   - Squeeze some [lemon](https://en.wikipedia.org/wiki/Lemon) or [lime](https://en.wikipedia.org/wiki/Lime_(fruit)) based on your preference
 
-* You can use either bread or [rice](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Sample-of-rice-recipe) beside this main-dish
+* You can use either [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread) or [rice](https://github.com/muhamed-hassan/self-care/wiki/Sample-of-rice-recipe) beside this main-dish
 
 ***
 
@@ -64,7 +64,7 @@ Proper heat in the oven is 250 celsius-degree (482 fahrenheit-degrees).
 
 * Cook it on fire till it feels cooked
 
-* You can use either bread or [rice](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Sample-of-rice-recipe) beside this main-dish
+* You can use either [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread) or [rice](https://github.com/muhamed-hassan/self-care/wiki/Sample-of-rice-recipe) beside this main-dish
 
 ***
 

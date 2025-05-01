@@ -83,7 +83,7 @@ It's nice to read a bit about [**`gastrointestinal disease`**](https://en.wikipe
 
 [Don't follow the rumors of countryside savage dogs regarding farting 💨 in public.](https://github.com/muhamed-hassan/self-care/wiki/Rumors-about-farting-in-public)
 
-Avoid [livestock feed ☠ 💩 ❌](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/livestock-feed) for your own health as much as you can.
+Avoid [livestock feed ☠ 💩 ❌](https://github.com/muhamed-hassan/self-care/wiki/livestock-feed) for your own health as much as you can.
 
 [How to save raw vegetables and fruits in the kitchen safely?](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Saving-vegetables-and-fruits-outside-the-fridge-safely)
 

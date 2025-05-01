@@ -2,7 +2,7 @@
 
 ## Example on [deep frying](https://en.wikipedia.org/wiki/Deep_frying): 
 
-### `Fried potatoes` that can be eaten along with [vegetables salad](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Vegetables-salad).
+### `Fried potatoes` that can be eaten along with [vegetables salad](https://github.com/muhamed-hassan/self-care/wiki/Vegetables-salad).
 
 ![AR-35963-french-fried-potatoes-DDMFS-Beauty-3x4-3cdc08f0a9d64bb785fa2564425fe4dd](https://github.com/user-attachments/assets/f2c420d9-4483-48fe-86c4-49ab8e31a4ab)
 

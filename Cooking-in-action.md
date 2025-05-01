@@ -10,7 +10,7 @@ You can use [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) via yo
 
 ***
 
-**`Optimal balanced meal consists of:`** (rice, OR bread, OR [pasta](https://github.com/muhamed-hassan/self-care/wiki/Samples-of-pasta-recipes)) + (vegetables OR processed dried plants as lentil) + (meats if any)
+**`Optimal balanced meal consists of:`** (rice, OR bread, OR [pasta](https://github.com/muhamed-hassan/self-care/wiki/Samples-of-pasta-recipes)) + (vegetables OR processed dried plants as lentil) + (meat or poultry if any)
 
 What is [**cooking**](https://en.wikipedia.org/wiki/Cooking)?
 

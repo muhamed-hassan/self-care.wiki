@@ -10,7 +10,7 @@
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
   - water
 
-* Can be eaten with [rice](https://github.com/muhamed-hassan/self-care/wiki/Sample-of-rice-recipe) or bread
+* Can be eaten with [rice](https://github.com/muhamed-hassan/self-care/wiki/Sample-of-rice-recipe) or [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread)
 
 ![how-to-cut-zucchini-6](https://github.com/user-attachments/assets/d662ffdf-275e-4852-880a-9c21c64ae835)
 
@@ -48,7 +48,7 @@
 * Finalization:
   - Squeeze some [lemon](https://en.wikipedia.org/wiki/Lemon) or [lime](https://en.wikipedia.org/wiki/Lime_(fruit)) based on your preference
 
-* Can be eaten with [rice](https://github.com/muhamed-hassan/self-care/wiki/Sample-of-rice-recipe) or bread
+* Can be eaten with [rice](https://github.com/muhamed-hassan/self-care/wiki/Sample-of-rice-recipe) or [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread)
 
 ![fried-okra-32](https://github.com/user-attachments/assets/f2eb1eb6-d13b-4b7a-809d-30d8ae690e57)
 
@@ -86,7 +86,7 @@
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
   - water
 
-* Can be eaten with [rice](https://github.com/muhamed-hassan/self-care/wiki/Sample-of-rice-recipe) or bread
+* Can be eaten with [rice](https://github.com/muhamed-hassan/self-care/wiki/Sample-of-rice-recipe) or [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread)
 
 ![download](https://github.com/user-attachments/assets/aa3d0393-15a2-4fbb-a164-925db528188c)
 
@@ -123,7 +123,7 @@
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
   - water
 
-* Can be eaten with [rice](https://github.com/muhamed-hassan/self-care/wiki/Sample-of-rice-recipe) or bread
+* Can be eaten with [rice](https://github.com/muhamed-hassan/self-care/wiki/Sample-of-rice-recipe) or [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread)
 
 ![green-beans-isolated-on-white-260nw-1891962994](https://github.com/user-attachments/assets/85a2d2a8-5c20-4e31-9770-e710957ab9bd)
 
@@ -158,7 +158,7 @@
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
   - water
 
-* Can be eaten with [rice](https://github.com/muhamed-hassan/self-care/wiki/Sample-of-rice-recipe) or bread
+* Can be eaten with [rice](https://github.com/muhamed-hassan/self-care/wiki/Sample-of-rice-recipe) or [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread)
 
 ![cono-health-seeds-alubia-bean-alce-nero-200803-phk2051](https://github.com/user-attachments/assets/19eddadb-14cc-48ef-bf0f-a890af62adf3)
 
@@ -197,7 +197,7 @@
   - Squeeze some [lemon](https://en.wikipedia.org/wiki/Lemon) or [lime](https://en.wikipedia.org/wiki/Lime_(fruit)) based on your preference
   - add some [cumin](https://en.wikipedia.org/wiki/Cumin) to avoid losing its good smell
 
-* Can be eaten with bread
+* Can be eaten with [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread)
 
 ![McK-YellowSplitLentils-375g-FOP](https://github.com/user-attachments/assets/36ce6ca9-3dec-498c-b6f4-8e758048a604)
 
@@ -227,7 +227,7 @@
   - Squeeze some [lemon](https://en.wikipedia.org/wiki/Lemon) or [lime](https://en.wikipedia.org/wiki/Lime_(fruit)) based on your preference
   - add some [cumin](https://en.wikipedia.org/wiki/Cumin) to avoid losing its good smell
 
-* Can be eaten with bread
+* Can be eaten with [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread)
 
 ![223215-Brown-Lentils-HC__16164](https://github.com/user-attachments/assets/fc22d746-8fd8-4741-8d09-25c1351e612e)
 
@@ -258,7 +258,7 @@
     - cubes of peeled [garlic](https://en.wikipedia.org/wiki/Garlic)
     - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
 
-* Can be eaten with bread
+* Can be eaten with [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread)
 
 ![potatoes](https://github.com/user-attachments/assets/808435ac-17dc-4147-8bd9-5a2643d003cf)
 

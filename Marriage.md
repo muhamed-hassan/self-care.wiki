@@ -59,7 +59,7 @@ If you planned together to have kids in the future, then it's better to wait for
 
 Think in the future as [males](https://en.wikipedia.org/wiki/Male) ♂️ and [females](https://en.wikipedia.org/wiki/Female) ♀️ about [parenting](https://github.com/muhamed-hassan/self-care/wiki/Parenting) as well. So you can **educate yourself** well later according to a proper self-plan 📄 🖊 to prevent producing more [criminals with countryside savage attitude](https://en.wikipedia.org/wiki/Immature_personality_disorder) [🤡 🙀](https://en.wikipedia.org/wiki/Joker_(character)) to the [society](https://en.wikipedia.org/wiki/Earth).
 
-Also reading a bit in [**human rights**](https://en.wikipedia.org/wiki/Human_rights) to educate yourself well about your self-rights and its boundaries and avoiding crossing it subconsciously. Check this [guide](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/maintaining-privacy-between-couples) about maintaining privacy between couples.
+Also reading a bit in [**human rights**](https://en.wikipedia.org/wiki/Human_rights) to educate yourself well about your self-rights and its boundaries and avoiding crossing it subconsciously. Check this [guide](https://github.com/muhamed-hassan/self-care/wiki/Maintaining-privacy-between-couples) about maintaining privacy between couples.
 
 Beside that you need to teach yourselves how to [cook 🔪 🥄 🥘 🍱 🍖 🍲 🥧](https://github.com/muhamed-hassan/self-care/wiki/Cooking-in-action).
 

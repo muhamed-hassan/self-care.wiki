@@ -103,7 +103,7 @@ It's nice 💪 😇 ✅ 💯 to evaporate the **countryside savage dogs ☠ 💩
 
 ***
 
-# [Ignorance](https://en.wikipedia.org/wiki/Ignorance) [🤡 🙀](https://en.wikipedia.org/wiki/Joker_(character)) is a [terror phenomena](https://en.wikipedia.org/wiki/Terrorism) 💩 💣 ☠ which shall be eliminated upon identification via spreading [education](https://en.wikipedia.org/wiki/Education) 🏫 📚 🖊 [worldwide](https://en.wikipedia.org/wiki/Earth) 🌐 under the supervision of [Government](https://en.wikipedia.org/wiki/Government)s.
+# [Ignorance](https://en.wikipedia.org/wiki/Ignorance) 🤡 🙀 is a [terror phenomena](https://en.wikipedia.org/wiki/Terrorism) 💩 💣 ☠ which shall be eliminated upon identification via spreading [education](https://en.wikipedia.org/wiki/Education) 🏫 📚 🖊 [worldwide](https://en.wikipedia.org/wiki/Earth) 🌐 under the supervision of [Government](https://en.wikipedia.org/wiki/Government)s.
 
 ***
 

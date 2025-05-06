@@ -22,7 +22,7 @@ Then, there is a parental follow-up over the [national ID](https://en.wikipedia.
   - Kids learn their [habits](https://en.wikipedia.org/wiki/Habit) by mimicking the [habits](https://en.wikipedia.org/wiki/Habit) of others, so spend a good time with them before seeing the hell 🔥 during your life time.  
   - The best teacher is by giving a good example indirectly using a proper voice tone to write the words over the [brain](https://en.wikipedia.org/wiki/Human_brain) 🧠 [subconsciously](https://en.wikipedia.org/wiki/Subconscious) as a [habit](https://en.wikipedia.org/wiki/Habit) later not directly because it affects the [personal boundaries](https://en.wikipedia.org/wiki/Personal_boundaries) of the kids negatively.
   - Try to get on your knees as much as you can during talking to kids because it looks scary to them. You looks like as a giant person to them.
-  - [Nice examples to have a look.](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Teaching-indirectly-for-parents)
+  - [Nice examples to have a look.](https://github.com/muhamed-hassan/self-care/wiki/Teaching-indirectly-for-parents)
 
 ![Newborn-Baby-Vaccination](https://github.com/user-attachments/assets/8d474feb-632d-4196-ab72-e62a4042010c)
 

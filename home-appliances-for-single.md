@@ -34,7 +34,7 @@ Just follow the instructions of the store. No need to memorize anything.
 * [Living](https://en.wikipedia.org/wiki/Living_room) 
   - is equipped with:
     - [sofa](https://en.wikipedia.org/wiki/Couch) beside [desktop computer and small printer](https://github.com/muhamed-hassan/self-care/wiki/Computer-desk-sample)
-    - [iron table and iron](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/iron-table-and-iron)
+    - [iron table and iron](https://github.com/muhamed-hassan/self-care/wiki/Iron-table-and-iron)
     - [shoe cabinet](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/shoe-cabinet)
 * [Kitchen](https://en.wikipedia.org/wiki/Kitchen)
   - is equipped with:

@@ -1,4 +1,4 @@
-### [Computer 🖥 ⌨ 🖱](https://en.wikipedia.org/wiki/Desktop_computer) and [small printer 🖨](https://github.com/muhamed-hassan/safe_planet/wiki/How-to-purchase-a-printer)
+### Computer 🖥 ⌨ 🖱 and small printer 🖨
 
 **`Recommended specifications`** for [home-computers](https://github.com/muhamed-hassan/necessary-information-technology-to-kids/wiki/Specifications-of-computer-that-will-be-used-for-demonstration-purposes).
 

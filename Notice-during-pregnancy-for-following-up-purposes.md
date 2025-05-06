@@ -5,7 +5,7 @@
 
 ![iStock-1185810144](https://github.com/user-attachments/assets/e9ba53bd-7f76-41bd-b490-ad1975220c42)
 
-You have to buy a [pregnancy self-check up tool](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/pregnancy-self-check-up-tool) from the pharmacy.
+You have to buy a [pregnancy self-check up tool](https://github.com/muhamed-hassan/self-care/wiki/Pregnancy-self-check-up-tool) from the pharmacy.
 
 Upon confirmation you have to go to the nearest [governmental hospital 🏥](https://en.wikipedia.org/wiki/Hospital) to ask for medical advice from a [female ♀️](https://en.wikipedia.org/wiki/Female) doctor 👩‍⚕️ to avoid 😳 embarrassing yourself with [a corrupted _gay ⚧ 🤓 🐷 🤡 🎭 🎠 male doctors_](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/The-pride-of-medicine) as they shouldn't get specialized in that discipline because it belongs to [females ♀️](https://en.wikipedia.org/wiki/Female) **ONLY**.
 

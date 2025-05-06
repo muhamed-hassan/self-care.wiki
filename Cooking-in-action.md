@@ -17,7 +17,7 @@ What is [**cooking**](https://en.wikipedia.org/wiki/Cooking)?
 ***
 ***
 
-Before you start cooking, prepare the raw materials (diced or sliced washed vegetables, washed meat or poultry if any, washed rice, ..., etc) in a separate bowels before moving them to the final cooking pot, casserole, ..., etc.
+Before you start cooking, prepare the raw materials (diced or sliced washed vegetables, washed meat or poultry if any, washed rice, ..., etc) in a separate bowls before moving them to the final cooking pot, casserole, ..., etc.
 
 ***
 

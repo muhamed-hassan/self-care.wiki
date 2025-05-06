@@ -57,7 +57,7 @@ Just follow the instructions of the store. No need to memorize anything.
 
 [**balcony**](https://github.com/muhamed-hassan/self-care/wiki/Equipping-balcony)
 
-[**Sewing at home**](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Sewing-at-home)
+[**Sewing at home**](https://github.com/muhamed-hassan/self-care/wiki/Sewing-at-home)
 
 ***
 

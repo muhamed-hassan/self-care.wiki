@@ -71,7 +71,7 @@ If you got kids, you have to teach them how to socialize effectively starting wi
 
 Just think a bit for both [males](https://en.wikipedia.org/wiki/Male) ♂️ and [females](https://en.wikipedia.org/wiki/Female) ♀️ in the below text before deciding to build a legal family.
 
-You do not have to go to [summer resorts ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Made-pollution-via-countryside-savage-dogs) as animals AKA the countryside savage dogs that pollute water. Please be informed that this water as oceans, sea, lakes, ... etc - are used for trade exchange and military purposes ONLY, not this kind of bullshit. Just enjoy your time in private.
+You do not have to go to [summer resorts ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://github.com/muhamed-hassan/self-care/wiki/Made-pollution-via-countryside-savage-dogs) as animals AKA the countryside savage dogs that pollute water. Please be informed that this water as oceans, sea, lakes, ... etc - are used for trade exchange and military purposes ONLY, not this kind of bullshit. Just enjoy your time in private.
 
 **No fucken 🤬 stranger than the people who belongs to home 🏢 shall enter it. Just wife and husband and their kids if any. To avoid polluting it with shit 🎭 💩 🤡 😈 👽 🙀 💃 🐷 🐍 🥂 🎠 🚬 🚭.**
 

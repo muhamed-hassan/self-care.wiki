@@ -12,4 +12,4 @@
 8. [How to send OR receive a parcel using postal office](https://github.com/muhamed-hassan/self-care/wiki/How-to-send-OR-receive-a-parcel-using-postal-office)
 9. [Time management for self re‐healing](https://github.com/muhamed-hassan/self-care/wiki/Time-management-for-self-re%E2%80%90healing)
 10. [How to cook?](https://github.com/muhamed-hassan/self-care/wiki/Cooking-in-action)
-11. [Marriage]()
+11. [Marriage](https://github.com/muhamed-hassan/self-care/wiki/Marriage)

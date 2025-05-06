@@ -2,7 +2,7 @@
 
 ### [How to do parenting?](https://www.wikihow.com/Category:Parenting)
 
-### [Baby caring](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Baby-caring)
+### [Baby caring](https://github.com/muhamed-hassan/self-care/wiki/Baby-caring)
 
 # `PAID` vacations for [females ♀️](https://en.wikipedia.org/wiki/Female) to balance between the work 🏢 and the family 👨‍👩‍👧‍👦 that SHOULD exist globally 🌍 per country.
 

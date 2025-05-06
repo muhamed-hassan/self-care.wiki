@@ -45,7 +45,7 @@ Just follow the instructions of the store. No need to memorize anything.
     - [Clothes washing machine](https://github.com/muhamed-hassan/self-care/wiki/Clothes-washing-machine)
     - [Kitchenware](https://github.com/muhamed-hassan/self-care/wiki/Kitchenware)
     - [Cupboard](https://en.wikipedia.org/wiki/Cupboard)
-    - [Dish rack drainer](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Dish-rack-drainer)
+    - [Dish rack drainer](https://github.com/muhamed-hassan/self-care/wiki/Dish-rack-drainer)
     - [Eating table](https://en.wikipedia.org/wiki/Table_(furniture)) => **1 person capacity**
     - You might need a [base for heavy appliances](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bases-for-heavy-appliances) like fridge, clothes washing machine, ..., etc.
 * [Bathroom](https://en.wikipedia.org/wiki/Bathroom)

@@ -13,7 +13,7 @@
 
 * Get a shower 🚿 if you felt a bad smell over your body
 
-* Good smell using [perfumes](https://github.com/muhamed-hassan/self-care/wiki/Sample-of-perfumes-for-couples) besides [brushing the teeth](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/tooth-brushing) ✅ 💯.
+* Good smell using [perfumes](https://github.com/muhamed-hassan/self-care/wiki/Sample-of-perfumes-for-couples) besides [brushing the teeth](https://github.com/muhamed-hassan/self-care/wiki/Tooth-brushing) ✅ 💯.
 
 ### Mechanism:
 

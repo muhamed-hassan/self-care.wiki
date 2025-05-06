@@ -58,7 +58,7 @@ People, We are humans not fucken [demonic animals](https://youtu.be/2gwXDIiRmU8)
 
 ***
 
-Do not follow the [rumors](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/rumors-about-increasing-sexual-ability-from-ZERO-to-nothing) ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌ about increasing sexual ability from ZERO to NOTHING 🤡 🤮 💩 that is made by countryside savage dogs.
+Do not follow the [rumors](https://github.com/muhamed-hassan/self-care/wiki/rumors-about-increasing-sexual-ability-from-ZERO-to-nothing) ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌ about increasing sexual ability from ZERO to NOTHING 🤡 🤮 💩 that is made by countryside savage dogs.
 
 ***
 

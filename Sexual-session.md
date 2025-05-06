@@ -17,7 +17,7 @@
 
 ### Mechanism:
 
-* Over the bed 🛏 in a [closed room](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/closed-room).
+* Over the bed 🛏 in a [quiet room](https://github.com/muhamed-hassan/self-care/wiki/Sample-of-a-quiet-bedroom).
 
 * [Penis](https://en.wikipedia.org/wiki/Human_penis) into [vagina](https://en.wikipedia.org/wiki/Female_reproductive_system) to avoid 🛡 sexual diseases ([Gonorrhea](https://en.wikipedia.org/wiki/Gonorrhea), [Scabies](https://en.wikipedia.org/wiki/Scabies), [Syphilis](https://en.wikipedia.org/wiki/Syphilis), [AIDS](https://en.wikipedia.org/wiki/HIV/AIDS), ... etc) with warm shower 🚿 after each session **ALONE** to avoid 🛡 bacterial [infection 🤮 🤢 🤒](https://en.wikipedia.org/wiki/Infection).
 

@@ -38,9 +38,9 @@ More [education](https://en.wikipedia.org/wiki/Education) will not affect that m
 
 ***
 
-[**`Life wisdom:`**](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/rumors-about-increasing-sexual-ability-from-ZERO-to-nothing#valentine-%EF%B8%8F----) الخول للشرموطة و الشرموطة للخول - The whore get married to a gay and the gay marry a whore. [[Proven life facts over history](https://en.wikipedia.org/wiki/Adultery)] 🏳️‍🌈 💓 💞 💕 💟
+[**`Life wisdom:`**](https://github.com/muhamed-hassan/self-care/wiki/rumors-about-increasing-sexual-ability-from-ZERO-to-nothing#valentine-%EF%B8%8F----) الخول للشرموطة و الشرموطة للخول - The whore get married to a gay and the gay marry a whore. [[Proven life facts over history](https://en.wikipedia.org/wiki/Adultery)] 🏳️‍🌈 💓 💞 💕 💟
 
-### **Legal marriage** ✅
+# **Legal marriage** ✅
 
 As a mature male be aware of [whores ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-fake-women) to be able to choose a good wife.
 

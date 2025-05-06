@@ -15,8 +15,9 @@ You can use [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) via yo
 What is [**cooking**](https://en.wikipedia.org/wiki/Cooking)?
 
 ***
+***
 
-First of all you need to know the raw materials you're about to combine ➕ to make an eatable meal 🍽 💯 ✅.
+### First of all you need to know the raw materials you're about to combine ➕ to make an eatable meal 🍽 💯 ✅.
 
 * [Vegetables](https://en.wikipedia.org/wiki/Vegetable) 🍋 🍅 🥔 🥕 🌶
   - [Samples of vegetarian recipes](https://github.com/muhamed-hassan/self-care/wiki/Samples-of-vegetarian-recipes)
@@ -37,13 +38,12 @@ First of all you need to know the raw materials you're about to combine ➕ to m
 
 [Rice 🍚](https://github.com/muhamed-hassan/self-care/wiki/Sample-of-rice-recipe) or [bread 🍞 🥖](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread) can be eaten beside a meal upon desire.
 
+### The `next state` is preparing the meal via [kitchen](https://en.wikipedia.org/wiki/Kitchen) [tools](https://en.wikipedia.org/wiki/Kitchenware) as knives 🔪.
+
+### The `next state` is using fire 🔥 through [gas-stove](https://en.wikipedia.org/wiki/Gas_stove) to cook the meal properly.
+
 ***
-
-The `next state` is preparing the meal via [kitchen](https://en.wikipedia.org/wiki/Kitchen) [tools](https://en.wikipedia.org/wiki/Kitchenware) as knives 🔪.
-
 ***
-
-The `next state` is using fire 🔥 through [gas-stove](https://en.wikipedia.org/wiki/Gas_stove) to cook the meal properly.
 
 # Family class [5 burners capacity]:
 

@@ -17,7 +17,7 @@
     - [Heating system](https://github.com/muhamed-hassan/self-care/wiki/Heating-system) **based on the coldness ❄ of the weather in your country**
   - Note that, this flat that you're going to buy have a payment method called installments over a long run.
   - Know how to write postal [address](https://en.wikipedia.org/wiki/Address) to receive mails ✉ 📦 📮 📪 later
-  - Also you'll be asked about [home appliances](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/home-appliances) because the [female ♀️](https://en.wikipedia.org/wiki/Female) has [other duties](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/other-duties).
+  - Also you'll be asked about [home appliances](https://github.com/muhamed-hassan/self-care/wiki/Home-appliances) because the [female ♀️](https://en.wikipedia.org/wiki/Female) has [other duties](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/other-duties).
 
 ***
 

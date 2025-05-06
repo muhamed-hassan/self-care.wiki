@@ -29,7 +29,7 @@ Just follow the instructions of the store. No need to memorize anything.
 
 * Room 1 [Personal room ([wife](https://en.wikipedia.org/wiki/Female) ♀️ and [husband](https://en.wikipedia.org/wiki/Male) ♂️)] 
   - [Bed 🛏](https://en.wikipedia.org/wiki/Bed) and [cupboard](https://en.wikipedia.org/wiki/Cupboard)
-    - [room preparation](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bed-preparation)
+    - [room preparation](https://github.com/muhamed-hassan/self-care/wiki/Bed-preparation)
   - [Alarm clock ⏰](https://en.wikipedia.org/wiki/Alarm_clock)
 * Room 2
   - is empty and get equipped upon need AKA having kids 👶
@@ -37,29 +37,29 @@ Just follow the instructions of the store. No need to memorize anything.
   - is empty and get equipped upon need AKA having kids 👶
 * [Living](https://en.wikipedia.org/wiki/Living_room) 
   - is equipped with:
-    - [sofa](https://en.wikipedia.org/wiki/Couch) beside [desktop computer and small printer](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Computer-desk-sample)
-    - [iron table and iron](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/iron-table-and-iron)
-    - [shoe cabinet](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/shoe-cabinet)
+    - [sofa](https://en.wikipedia.org/wiki/Couch) beside [desktop computer and small printer](https://github.com/muhamed-hassan/self-care/wiki/Computer-desk-sample)
+    - [iron table and iron](https://github.com/muhamed-hassan/self-care/wiki/iron-table-and-iron)
+    - [shoe cabinet](https://github.com/muhamed-hassan/self-care/wiki/shoe-cabinet)
 * [Kitchen](https://en.wikipedia.org/wiki/Kitchen)
   - is equipped with:
     - [Fridge](https://en.wikipedia.org/wiki/Refrigerator) => **You can clean it via dried cleaning rag not as countryside savage dogs do using running water, then it'll need an immediate maintenance if it's not shutdown completely**
     - [Gas stove](https://en.wikipedia.org/wiki/Gas_stove) [5 burners capacity]
-    - [Clothes washing machine](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Clothes-washing-machine)
-    - [Kitchenware](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Kitchenware)
+    - [Clothes washing machine](https://github.com/muhamed-hassan/self-care/wiki/Clothes-washing-machine)
+    - [Kitchenware](https://github.com/muhamed-hassan/self-care/wiki/Kitchenware)
     - [Cupboard](https://en.wikipedia.org/wiki/Cupboard)
-    - [Dish rack drainer](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Dish-rack-drainer)
+    - [Dish rack drainer](https://github.com/muhamed-hassan/self-care/wiki/Dish-rack-drainer)
     - [Eating table](https://en.wikipedia.org/wiki/Table_(furniture)) => **2 persons capacity, then increase it per kid**
-    - You might need a [base for heavy appliances](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bases-for-heavy-appliances) like fridge, clothes washing machine, ..., etc.
+    - You might need a [base for heavy appliances](https://github.com/muhamed-hassan/self-care/wiki/Bases-for-heavy-appliances) like fridge, clothes washing machine, ..., etc.
 * [Bathroom](https://en.wikipedia.org/wiki/Bathroom)
   - is equipped with:
-    - [Gas water heater](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Gas-water-heater)
+    - [Gas water heater](https://github.com/muhamed-hassan/self-care/wiki/Gas-water-heater)
     - [Towels](https://en.wikipedia.org/wiki/Towel) 
 
-[`Cleaning tools`](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Cleaning-tools)
+[`Cleaning tools`](https://github.com/muhamed-hassan/self-care/wiki/Cleaning-tools)
 
-[**balcony**](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/equipping-balcony)
+[**balcony**](https://github.com/muhamed-hassan/self-care/wiki/equipping-balcony)
 
-[**Sewing at home**](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Sewing-at-home)
+[**Sewing at home**](https://github.com/muhamed-hassan/self-care/wiki/Sewing-at-home)
 
 ***
 

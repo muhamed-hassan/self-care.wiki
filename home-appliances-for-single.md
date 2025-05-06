@@ -29,7 +29,7 @@ Just follow the instructions of the store. No need to memorize anything.
 
 * Room 1
   - [Bed 🛏](https://en.wikipedia.org/wiki/Bed) and [cupboard](https://en.wikipedia.org/wiki/Cupboard)
-    - [room preparation](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bed-preparation)
+    - [room preparation](https://github.com/muhamed-hassan/self-care/wiki/Bed-preparation)
   - [Alarm clock ⏰](https://en.wikipedia.org/wiki/Alarm_clock)
 * [Living](https://en.wikipedia.org/wiki/Living_room) 
   - is equipped with:

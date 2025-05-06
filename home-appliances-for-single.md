@@ -50,7 +50,7 @@ Just follow the instructions of the store. No need to memorize anything.
     - You might need a [base for heavy appliances](https://github.com/muhamed-hassan/self-care/wiki/Bases-for-heavy-appliances) like fridge, clothes washing machine, ..., etc.
 * [Bathroom](https://en.wikipedia.org/wiki/Bathroom)
   - is equipped with:
-    - [Gas water heater](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Gas-water-heater)
+    - [Gas water heater](https://github.com/muhamed-hassan/self-care/wiki/Gas-water-heater)
     - [Towels](https://en.wikipedia.org/wiki/Towel) 
 
 [`Cleaning tools`](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Cleaning-tools)

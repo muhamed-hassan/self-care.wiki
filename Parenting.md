@@ -21,7 +21,7 @@
 
 # For managing kids production and healthy sexual relationships, Just check the below references for more details: 
 
-* The [female ♀️](https://en.wikipedia.org/wiki/Female) has to take [anti-pregnancy tablets 💊](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Anti%E2%80%90pregnancy-tablets) **after each [sexual session 🛏](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/sexual-session)** upon mutual acceptance ✅ 💯 with her [husband ♂️](https://en.wikipedia.org/wiki/Male) to prevent creating a [zygote](https://en.wikipedia.org/wiki/Zygote) inside her [womb](https://en.wikipedia.org/wiki/Uterus) 
+* The [female ♀️](https://en.wikipedia.org/wiki/Female) has to take [anti-pregnancy tablets 💊](https://github.com/muhamed-hassan/self-care/wiki/Anti%E2%80%90pregnancy-tablets) **after each [sexual session 🛏](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/sexual-session)** upon mutual acceptance ✅ 💯 with her [husband ♂️](https://en.wikipedia.org/wiki/Male) to prevent creating a [zygote](https://en.wikipedia.org/wiki/Zygote) inside her [womb](https://en.wikipedia.org/wiki/Uterus) 
 
 * The recommended period ⏱ between each kid is **5 years**, so each kid can take a reasonable amount ⌛ of [care](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/kids-care)
   - Always teach the elder kid supporting the parents in helping the younger ones

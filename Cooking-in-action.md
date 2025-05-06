@@ -17,6 +17,10 @@ What is [**cooking**](https://en.wikipedia.org/wiki/Cooking)?
 ***
 ***
 
+Before you start cooking, prepare the raw materials (diced or sliced washed vegetables, washed meat or poultry if any, washed rice, ..., etc) in a separate bowels before moving them to the final cooking pot, casserole, ..., etc.
+
+***
+
 ### First of all you need to know the raw materials you're about to combine ➕ to make an eatable meal 🍽 💯 ✅.
 
 * [Vegetables](https://en.wikipedia.org/wiki/Vegetable) 🍋 🍅 🥔 🥕 🌶

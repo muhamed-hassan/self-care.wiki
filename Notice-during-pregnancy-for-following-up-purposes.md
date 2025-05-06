@@ -47,7 +47,7 @@ You can use [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) via yo
 ***
 ***
 
-# [Rumors of countryside savage dogs:](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Rumors-of-countryside-savage-dogs-about-pregnancy)
+# [Rumors of countryside savage dogs:](https://github.com/muhamed-hassan/self-care/wiki/Rumors-of-countryside-savage-dogs-about-pregnancy)
 
 * There is no fucken special food that can be eaten during pregnancy. Those women are considered [whores](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-fake-women).
 

@@ -1,4 +1,4 @@
-You have to wash your [feet](https://en.wikipedia.org/wiki/Foot) daily before you sleep using running water.
+You have to wash your [feet](https://en.wikipedia.org/wiki/Foot) daily before you sleep using running water. Then dry your feet well.
 
 Washing feet including cleaning the parts between [toes](https://en.wikipedia.org/wiki/Toe) till the ankle.
 

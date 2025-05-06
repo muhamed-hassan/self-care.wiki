@@ -35,7 +35,7 @@ Just follow the instructions of the store. No need to memorize anything.
   - is equipped with:
     - [sofa](https://en.wikipedia.org/wiki/Couch) beside [desktop computer and small printer](https://github.com/muhamed-hassan/self-care/wiki/Computer-desk-sample)
     - [iron table and iron](https://github.com/muhamed-hassan/self-care/wiki/Iron-table-and-iron)
-    - [shoe cabinet](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/shoe-cabinet)
+    - [shoe cabinet](https://github.com/muhamed-hassan/self-care/wiki/Shoe-cabinet)
 * [Kitchen](https://en.wikipedia.org/wiki/Kitchen)
   - is equipped with:
     - [Fridge](https://en.wikipedia.org/wiki/Refrigerator) => **You can clean it via dried cleaning rag not as countryside savage dogs do using running water, then it'll need an immediate maintenance if it's not shutdown completely**

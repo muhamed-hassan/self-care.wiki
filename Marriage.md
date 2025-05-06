@@ -79,7 +79,7 @@ You do not have to go to [summer resorts ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 �
 
 # Note to [males](https://en.wikipedia.org/wiki/Male) ♂️ who turned to MEN 💪 🧠:
 
-Another addition to your [manhood](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/manhood) is covering the life expenses of the new home by having a [money](https://en.wikipedia.org/wiki/Salary) from [stable legal job](https://www.linkedin.com/pulse/how-professional-your-career-whether-youre-working-hassan-eg-/) to avoid being a `GAY 🤡`.
+Another addition to your [manhood](https://github.com/muhamed-hassan/self-care/wiki/Manhood) is covering the life expenses of the new home by having a [money](https://en.wikipedia.org/wiki/Salary) from [stable legal job](https://www.linkedin.com/pulse/how-professional-your-career-whether-youre-working-hassan-eg-/) to avoid being a `GAY 🤡`.
 
 There is a difference between a man 💪 🧠 and a fagot 🤡. 
 

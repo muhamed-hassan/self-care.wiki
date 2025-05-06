@@ -53,7 +53,7 @@ Just follow the instructions of the store. No need to memorize anything.
     - [Gas water heater](https://github.com/muhamed-hassan/self-care/wiki/Gas-water-heater)
     - [Towels](https://en.wikipedia.org/wiki/Towel) 
 
-[`Cleaning tools`](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Cleaning-tools)
+[`Cleaning tools`](https://github.com/muhamed-hassan/self-care/wiki/Cleaning-tools)
 
 [**balcony**](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/equipping-balcony)
 

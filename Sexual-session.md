@@ -1,4 +1,4 @@
-# `Hint:` [make-up](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/make-up-is-a-dirt-to-the-face) for both [males and females](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) makes you as clowns 🤡. 
+# `Hint:` [make-up](https://github.com/muhamed-hassan/self-care/wiki/Make-up-is-a-dirt-to-the-face) for both [males and females](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) makes you as clowns 🤡. 
 
 ***
 ***

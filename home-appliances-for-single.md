@@ -55,7 +55,7 @@ Just follow the instructions of the store. No need to memorize anything.
 
 [`Cleaning tools`](https://github.com/muhamed-hassan/self-care/wiki/Cleaning-tools)
 
-[**balcony**](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/equipping-balcony)
+[**balcony**](https://github.com/muhamed-hassan/self-care/wiki/Equipping-balcony)
 
 [**Sewing at home**](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Sewing-at-home)
 

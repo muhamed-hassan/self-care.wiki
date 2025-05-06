@@ -10,7 +10,7 @@
   - Plan for flat utilities as:
     - [Gas](https://en.wikipedia.org/wiki/Gas) subscription 
     - [Water 💧](https://en.wikipedia.org/wiki/Water) subscription 
-      - Do not follow the [rumors 🛡 ⚠ ⛔ 🚫 ❌](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/rumors-about-clean-water) of countryside savage dogs about clean water, because the water of any legal-flat is already clean because the usage of a governmental service called [water-purification](https://en.wikipedia.org/wiki/Water_purification)-stations
+      - Do not follow the [rumors 🛡 ⚠ ⛔ 🚫 ❌](https://github.com/muhamed-hassan/self-care/wiki/Rumors-about-clean-water) of countryside savage dogs about clean water, because the water of any legal-flat is already clean because the usage of a governmental service called [water-purification](https://en.wikipedia.org/wiki/Water_purification)-stations
     - [Electricity 🔌 💡 ⚡](https://en.wikipedia.org/wiki/Electricity) subscription 
     - [Landline ☎ 📞](https://en.wikipedia.org/wiki/Landline) subscription 
     - [Internet](https://en.wikipedia.org/wiki/Internet) subscription via [ISP](https://en.wikipedia.org/wiki/Internet_service_provider)

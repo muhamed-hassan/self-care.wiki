@@ -62,3 +62,10 @@
 
 ![81maN4B+0GS](https://github.com/user-attachments/assets/f8541ab7-cfe9-4987-a049-8441c9640a05)
 
+***
+***
+
+# For cleaning gas stove:
+
+![81yl1CHaOfL](https://github.com/user-attachments/assets/483734f3-ab83-4a6d-a4fd-69a540fc4e72)
+

@@ -1,0 +1,1 @@
+# What is an [air conditioner](https://en.wikipedia.org/wiki/Air_conditioning)?

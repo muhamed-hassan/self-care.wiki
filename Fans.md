@@ -1,0 +1,1 @@
+# What is a [fan](https://en.wikipedia.org/wiki/Fan_(machine))?

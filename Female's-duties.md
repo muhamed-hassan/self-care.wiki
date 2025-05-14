@@ -1,4 +1,5 @@
 * Cleaning the home upon need
+  - It's recommended to schedule the cleaning at the end of each month.
   - Is overtaken via husband during wife's sickness 🤢 🤕 🤒 💉 💊 🛏 🤧 🤮 🛡
 
 * Taking care of cooking and raw food planning

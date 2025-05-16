@@ -20,6 +20,8 @@
 
 * Can be eaten with [vegetables salad](https://github.com/muhamed-hassan/self-care/wiki/Vegetables-salad)
 
+***
+
 ![potatoes](https://github.com/user-attachments/assets/808435ac-17dc-4147-8bd9-5a2643d003cf)
 
 ![579756534054](https://github.com/user-attachments/assets/b286b1da-ca43-474f-bd76-ab53f3b1d526)

@@ -5,7 +5,9 @@
 * washed rice
 * [ghee](https://en.wikipedia.org/wiki/Ghee)
 * [salt](https://en.wikipedia.org/wiki/Salt)
-* water
+* hot water that cover the rice well in the pot
+
+You have to cook it on low heat till it becomes well cooked.
 
 ***
 

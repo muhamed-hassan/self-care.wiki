@@ -1,0 +1,19 @@
+Quantity of ingredients is based on your personal preference.
+
+1. Zucchini recipe
+
+2. Okra recipe
+
+3. Peas recipe
+
+4. Green beans recipe
+
+5. White beans recipe
+
+6. Yellow lentil recipe
+
+7. Brown lentil recipe
+
+8. Potatoes recipe
+
+9. Fava beans recipe

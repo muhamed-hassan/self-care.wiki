@@ -76,7 +76,7 @@ To get the best cooking experience, just follow [KISS](https://en.wikipedia.org/
 ***
 ***
 
-### Caution 🛡:
+# Caution 🛡:
 
 You have to wash vegetables, fruits, meats and similar things **before eating or cooking** using `running clean water` to avoid diseases as [typhoid](https://en.wikipedia.org/wiki/Typhoid_fever) or [ascaris](https://en.wikipedia.org/wiki/Ascaris_lumbricoides) besides quick-body-bad-smell as the bad smell of sweat ❌ and periodical issues in stomach as undesirable [locked-in gases](https://en.wikipedia.org/wiki/Flatulence) 💨 🤢 🤮, because these raw vegetables and fruits will be rotten if you washed them then saved them for long time whether in fridge or in kitchen without using them directly in cooking. Despite that meats shall be cleaned first then prepared in eatable pieces then they shall be stored in freezer using small plastic bags.
 

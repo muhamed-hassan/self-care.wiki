@@ -16,4 +16,4 @@ Quantity of ingredients is based on your personal preference.
 
 8. [Potatoes recipe](https://github.com/muhamed-hassan/self-care/wiki/Potatoes-recipe)
 
-9. Fava beans recipe
+9. [Fava beans recipe](https://github.com/muhamed-hassan/self-care/wiki/Fava-beans-recipe)

@@ -17,3 +17,8 @@ Quantity of ingredients is based on your personal preference.
 8. [Potatoes recipe](https://github.com/muhamed-hassan/self-care/wiki/Potatoes-recipe)
 
 9. [Fava beans recipe](https://github.com/muhamed-hassan/self-care/wiki/Fava-beans-recipe)
+
+***
+
+![Sumegi-var](https://github.com/user-attachments/assets/46e1341f-5d68-40d9-98e8-ba4b38b3a449)
+

@@ -19,6 +19,8 @@
 
 * Can be eaten with [vegetables salad](https://github.com/muhamed-hassan/self-care/wiki/Vegetables-salad)
 
+***
+
 ### You can turn this recipe into non vegan one as well if you would like as below:
 
 * You need to cook the meat or the poultry first 🍖 🍗 🥩 🐄 🐑 🐓 🦆 into water by boiling it on high heat for `exactly` **1 hour** with covering the pot
@@ -26,6 +28,8 @@
 * After that **first hour**, start using the aforementioned recipe of cooking the okra as it is by **adding its expected time of cooking**, so they will be cooked well together
 
 **`Hint:`** This modification is not applicable on ground-meat
+
+***
 
 ![fried-okra-32](https://github.com/user-attachments/assets/f2eb1eb6-d13b-4b7a-809d-30d8ae690e57)
 

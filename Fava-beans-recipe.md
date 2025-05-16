@@ -11,11 +11,11 @@
   - cook it well based on your personal preference.
   - make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) on `high heat level` while the pot is uncovered upon need.
 
-* Add the cooked tomato sauce 🍅 to the raw cooked fava beans, then smash it well.
-
 * Finalization:
   - squeeze some [lemon](https://en.wikipedia.org/wiki/Lemon) or [lime](https://en.wikipedia.org/wiki/Lime_(fruit)) based on your preference
   - add some [cumin](https://en.wikipedia.org/wiki/Cumin) to avoid losing its good smell
+
+* Add the cooked tomato sauce 🍅 to the raw cooked fava beans, then mash it well.
 
 * It is eaten with [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread)
 
@@ -36,6 +36,8 @@
 ![71h2CaANdeL _AC_SL1500_](https://github.com/user-attachments/assets/6f891e07-e524-4287-86dd-16bdaed8cc87)
 
 ***
+
+# For mashing the fava beans after being well cooked:
 
 ![48a5c524b9df43b1818f747fe52a1f3f-Optimal](https://github.com/user-attachments/assets/e1a0d550-0cf1-45d3-951d-d6f72ab70f28)
 

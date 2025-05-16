@@ -6,7 +6,7 @@ Quantity of ingredients is based on your personal preference.
 
 3. [Peas recipe](https://github.com/muhamed-hassan/self-care/wiki/Peas-recipe)
 
-4. Green beans recipe
+4. [Green beans recipe](https://github.com/muhamed-hassan/self-care/wiki/Green-beans-recipe)
 
 5. White beans recipe
 

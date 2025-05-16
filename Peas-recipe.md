@@ -17,6 +17,8 @@
 
 * Can be eaten with [vegetables salad](https://github.com/muhamed-hassan/self-care/wiki/Vegetables-salad)
 
+***
+
 ### You can turn this recipe into non vegan one as well if you would like as below:
 
 * You need to cook the meat or the poultry first 🍖 🍗 🥩 🐄 🐑 🐓 🦆 into water by boiling it on high heat for `exactly` **1 hour** with covering the pot
@@ -24,6 +26,8 @@
 * After that **first hour**, start using the aforementioned recipe of cooking the peas as it is by **adding its expected time of cooking**, so they will be cooked well together
 
 **`Hint:`** This modification is not applicable on ground-meat
+
+***
 
 ![download](https://github.com/user-attachments/assets/aa3d0393-15a2-4fbb-a164-925db528188c)
 

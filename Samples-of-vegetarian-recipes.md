@@ -20,7 +20,7 @@
 
 ![71h2CaANdeL _AC_SL1500_](https://github.com/user-attachments/assets/6f891e07-e524-4287-86dd-16bdaed8cc87)
 
-### You can make this recipe non vegan one as well if you would like:
+### You can turn this recipe into non vegan one as well if you would like as below:
 
 * You need to cook the meat or the poultry first 🍖 🍗 🥩 🐄 🐑 🐓 🦆 into water by boiling it on high heat for `exactly` **1 hour** with covering the pot
 
@@ -62,7 +62,7 @@
 
 ![71h2CaANdeL _AC_SL1500_](https://github.com/user-attachments/assets/6f891e07-e524-4287-86dd-16bdaed8cc87)
 
-### You can make this recipe non vegan one as well if you would like:
+### You can turn this recipe into non vegan one as well if you would like as below:
 
 * You need to cook the meat or the poultry first 🍖 🍗 🥩 🐄 🐑 🐓 🦆 into water by boiling it on high heat for `exactly` **1 hour** with covering the pot
 
@@ -102,7 +102,7 @@
 
 ![71h2CaANdeL _AC_SL1500_](https://github.com/user-attachments/assets/6f891e07-e524-4287-86dd-16bdaed8cc87)
 
-### You can make this recipe non vegan one as well if you would like:
+### You can turn this recipe into non vegan one as well if you would like as below:
 
 * You need to cook the meat or the poultry first 🍖 🍗 🥩 🐄 🐑 🐓 🦆 into water by boiling it on high heat for `exactly` **1 hour** with covering the pot
 
@@ -139,7 +139,7 @@
 
 ![71h2CaANdeL _AC_SL1500_](https://github.com/user-attachments/assets/6f891e07-e524-4287-86dd-16bdaed8cc87)
 
-### You can make this recipe non vegan one as well if you would like:
+### You can turn this recipe into non vegan one as well if you would like as below:
 
 * You need to cook the meat or the poultry first 🍖 🍗 🥩 🐄 🐑 🐓 🦆 into water by boiling it on high heat for `exactly` **1 hour** with covering the pot
 
@@ -178,7 +178,7 @@
 
 ![71h2CaANdeL _AC_SL1500_](https://github.com/user-attachments/assets/6f891e07-e524-4287-86dd-16bdaed8cc87)
 
-### You can make this recipe non vegan one as well if you would like:
+### You can turn this recipe into non vegan one as well if you would like as below:
 
 * You need to cook the meat or the poultry first 🍖 🍗 🥩 🐄 🐑 🐓 🦆 into water by boiling it on high heat for `exactly` **1 hour** with covering the pot
 

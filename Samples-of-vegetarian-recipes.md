@@ -299,3 +299,13 @@ Make sure the cooking-water is get dried well via [evaporation](https://en.wikip
   - add some [cumin](https://en.wikipedia.org/wiki/Cumin) to avoid losing its good smell
 
 * It is eaten with [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread)
+
+![98315_henckels-pro-skimmer_210830161425745_pfulodkkzq4n8cb6](https://github.com/user-attachments/assets/4d03b6d8-2cf4-4e7f-b1f4-b6aaec49b4ae)
+
+![71h2CaANdeL _AC_SL1500_](https://github.com/user-attachments/assets/6f891e07-e524-4287-86dd-16bdaed8cc87)
+
+![48a5c524b9df43b1818f747fe52a1f3f-Optimal](https://github.com/user-attachments/assets/e1a0d550-0cf1-45d3-951d-d6f72ab70f28)
+
+![ikea-365-bowl-rounded-sides-white__0712934_pe729146_s5](https://github.com/user-attachments/assets/d5b32d58-1e92-4159-af29-3d5487dc6547)
+
+![Soup_Spoon](https://github.com/user-attachments/assets/3fcf54c4-94a7-497e-9b49-152a96679a56)

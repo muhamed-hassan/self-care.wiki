@@ -13,15 +13,26 @@
 
 * mix both cooked pasta with the cooked tomato sauce
 
-# You can make this recipe non vegan one as well if you would like:
+# You can turn this recipe into non vegan one as well if you would like as below:
 
-Just prepare the [`ground-meat`](https://github.com/muhamed-hassan/self-care/wiki/Meats-section#ground) alone with the tomato sauce before being added to the pasta later. It shall take around **30 mins** on fire.
+Prepare the ground-meat as below before being added to the pasta later.
+
+### Ingredients (quantity is based on your preference): `it takes around 1 hour on fire`
+  * [`ground-meat`](https://github.com/muhamed-hassan/self-care/wiki/Meats-section#ground)
+  * cubes of peeled [onions](https://en.wikipedia.org/wiki/Onion) or [garlic](https://en.wikipedia.org/wiki/Garlic)
+  * slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
+  * raw [tomato](https://en.wikipedia.org/wiki/Tomato) sauce 🍅
+  * [ghee](https://en.wikipedia.org/wiki/Ghee)
+  * [salt](https://en.wikipedia.org/wiki/Salt)
+  * [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
 
 ***
 ***
 
 ## Recipe 2 - [Ingredients (quantity is based on your preference)]:
     
+Make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) on `high heat level` while the pot is uncovered upon need.
+
 * fry pasta using some [ghee](https://en.wikipedia.org/wiki/Ghee) till it becomes brown
 
 * fill the pot with water till it reaches the pasta's level

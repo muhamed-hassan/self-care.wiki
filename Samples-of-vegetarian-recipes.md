@@ -12,6 +12,8 @@
 
 * Can be eaten with [rice](https://github.com/muhamed-hassan/self-care/wiki/Sample-of-rice-recipe) or [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread)
 
+* Can be eaten with [vegetables salad](https://github.com/muhamed-hassan/self-care/wiki/Vegetables-salad)
+
 ![how-to-cut-zucchini-6](https://github.com/user-attachments/assets/d662ffdf-275e-4852-880a-9c21c64ae835)
 
 ![98315_henckels-pro-skimmer_210830161425745_pfulodkkzq4n8cb6](https://github.com/user-attachments/assets/4d03b6d8-2cf4-4e7f-b1f4-b6aaec49b4ae)
@@ -49,6 +51,8 @@
   - Squeeze some [lemon](https://en.wikipedia.org/wiki/Lemon) or [lime](https://en.wikipedia.org/wiki/Lime_(fruit)) based on your preference
 
 * Can be eaten with [rice](https://github.com/muhamed-hassan/self-care/wiki/Sample-of-rice-recipe) or [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread)
+
+* Can be eaten with [vegetables salad](https://github.com/muhamed-hassan/self-care/wiki/Vegetables-salad)
 
 ![fried-okra-32](https://github.com/user-attachments/assets/f2eb1eb6-d13b-4b7a-809d-30d8ae690e57)
 
@@ -88,6 +92,8 @@
 
 * Can be eaten with [rice](https://github.com/muhamed-hassan/self-care/wiki/Sample-of-rice-recipe) or [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread)
 
+* Can be eaten with [vegetables salad](https://github.com/muhamed-hassan/self-care/wiki/Vegetables-salad)
+
 ![download](https://github.com/user-attachments/assets/aa3d0393-15a2-4fbb-a164-925db528188c)
 
 ![20230905SEA-HowtocutCarrots-AmandaSuarez-13-daceee52f21f4647ac2c018b07d11491](https://github.com/user-attachments/assets/d1ffaadc-5d66-4d94-a27c-4c9ac8ecb654)
@@ -125,6 +131,8 @@
 
 * Can be eaten with [rice](https://github.com/muhamed-hassan/self-care/wiki/Sample-of-rice-recipe) or [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread)
 
+* Can be eaten with [vegetables salad](https://github.com/muhamed-hassan/self-care/wiki/Vegetables-salad)
+
 ![green-beans-isolated-on-white-260nw-1891962994](https://github.com/user-attachments/assets/85a2d2a8-5c20-4e31-9770-e710957ab9bd)
 
 ![98315_henckels-pro-skimmer_210830161425745_pfulodkkzq4n8cb6](https://github.com/user-attachments/assets/4d03b6d8-2cf4-4e7f-b1f4-b6aaec49b4ae)
@@ -159,6 +167,8 @@
   - water
 
 * Can be eaten with [rice](https://github.com/muhamed-hassan/self-care/wiki/Sample-of-rice-recipe) or [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread)
+
+* Can be eaten with [vegetables salad](https://github.com/muhamed-hassan/self-care/wiki/Vegetables-salad)
 
 ![cono-health-seeds-alubia-bean-alce-nero-200803-phk2051](https://github.com/user-attachments/assets/19eddadb-14cc-48ef-bf0f-a890af62adf3)
 

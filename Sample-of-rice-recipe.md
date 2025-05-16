@@ -7,7 +7,7 @@
 * [salt](https://en.wikipedia.org/wiki/Salt)
 * hot water that cover the rice well in the pot
 
-You have to cook it on low heat till it becomes well cooked.
+You have to cook it using `low heat level` till it becomes well cooked.
 
 ***
 

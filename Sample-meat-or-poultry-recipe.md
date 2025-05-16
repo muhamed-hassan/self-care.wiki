@@ -17,6 +17,7 @@
 
 * Finalization:
   - heat 🔥 the oven for **10 mins** before putting the casserole uncovered
+    - proper heat in the oven is 250 celsius-degree (482 fahrenheit-degrees)
     - 15 minutes to 30 minutes in the oven to [caramelize](https://en.wikipedia.org/wiki/Caramelization) the top level of the casserole well
   - squeeze some [lemon](https://en.wikipedia.org/wiki/Lemon) or [lime](https://en.wikipedia.org/wiki/Lime_(fruit)) based on your preference
 
@@ -32,11 +33,6 @@
 
 ***
 ***
-
-# FYI / FYA: 
-
-Proper heat in the oven is 250 celsius-degree (482 fahrenheit-degrees).
-
 ***
 ***
 

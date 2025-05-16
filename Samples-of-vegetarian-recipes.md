@@ -1,6 +1,6 @@
 # Recipe 1 - [Ingredients (quantity is based on your preference)]:
 
-* [Zucchini](https://en.wikipedia.org/wiki/Zucchini): **it takes around 1 hour on fire 🔥, and make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) upon need**
+* [Zucchini](https://en.wikipedia.org/wiki/Zucchini): **it takes around 1 hour on fire 🔥, and make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) on `high heat level` while the pot is uncovered upon need**
   - slices of zucchini
   - cubes of peeled [onions](https://en.wikipedia.org/wiki/Onion)
   - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
@@ -37,7 +37,7 @@
 
 # Recipe 2 - [Ingredients (quantity is based on your preference)]:
 
-* [Okra](https://en.wikipedia.org/wiki/Okra): **it takes around 1 hour on fire 🔥, and make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) upon need**
+* [Okra](https://en.wikipedia.org/wiki/Okra): **it takes around 1 hour on fire 🔥, and make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) on `high heat level` while the pot is uncovered upon need**
   - slices of okra
   - cubes of peeled [garlic](https://en.wikipedia.org/wiki/Garlic)
   - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
@@ -79,7 +79,7 @@
 
 # Recipe 3 - [Ingredients (quantity is based on your preference)]:
 
-* [Peas](https://en.wikipedia.org/wiki/Pea) + [Carrot](https://en.wikipedia.org/wiki/Carrot): **it takes around 1 hour on fire 🔥, and make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) upon need**
+* [Peas](https://en.wikipedia.org/wiki/Pea) + [Carrot](https://en.wikipedia.org/wiki/Carrot): **it takes around 1 hour on fire 🔥, and make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) on `high heat level` while the pot is uncovered upon need**
   - peeled peas
   - peeled cubes of carrots
   - cubes of peeled [onions](https://en.wikipedia.org/wiki/Onion)
@@ -119,7 +119,7 @@
 
 # Recipe 4 - [Ingredients (quantity is based on your preference)]:
 
-* [Green beans](https://en.wikipedia.org/wiki/Green_bean): **it takes around 1 hour on fire 🔥, and make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) upon need**
+* [Green beans](https://en.wikipedia.org/wiki/Green_bean): **it takes around 1 hour on fire 🔥, and make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) on `high heat level` while the pot is uncovered upon need**
   - slices of green beans
   - cubes of peeled [onions](https://en.wikipedia.org/wiki/Onion)
   - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
@@ -156,7 +156,7 @@
 
 # Recipe 5 - [Ingredients (quantity is based on your preference)]:
 
-* [White beans](https://en.wikipedia.org/wiki/Navy_bean), also works with [red beans](https://en.wikipedia.org/wiki/Kidney_bean): **it takes around 2 hours on fire 🔥, and make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) upon need**
+* [White beans](https://en.wikipedia.org/wiki/Navy_bean), also works with [red beans](https://en.wikipedia.org/wiki/Kidney_bean): **it takes around 2 hours on fire 🔥, and make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) on `high heat level` while the pot is uncovered upon need**
   - washed white beans
   - cubes of peeled [onions](https://en.wikipedia.org/wiki/Onion)
   - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
@@ -195,7 +195,7 @@
 
 # Recipe 6 - [Ingredients (quantity is based on your preference)]:
 
-* [Yellow lentil](https://en.wikipedia.org/wiki/Lentil): **it takes around 1 hour on fire 🔥, and make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) upon need**
+* [Yellow lentil](https://en.wikipedia.org/wiki/Lentil): **it takes around 1 hour on fire 🔥, and make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) on `high heat level` while the pot is uncovered upon need**
   - washed yellow lentil
   - cubes of peeled [garlic](https://en.wikipedia.org/wiki/Garlic)
   - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
@@ -224,7 +224,7 @@
 
 # Recipe 7 - [Ingredients (quantity is based on your preference)]:
 
-* [Brown lentil](https://en.wikipedia.org/wiki/Lentil): **it takes around 1 hour on fire 🔥, and make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) upon need**
+* [Brown lentil](https://en.wikipedia.org/wiki/Lentil): **it takes around 1 hour on fire 🔥, and make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) on `high heat level` while the pot is uncovered upon need**
   - washed brown lentil
   - cubes of peeled [onions](https://en.wikipedia.org/wiki/Onion)
   - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
@@ -254,7 +254,7 @@
 
 # Recipe 8 - [Ingredients (quantity is based on your preference)]:
 
-* [Potatoes](https://en.wikipedia.org/wiki/Potato): **it takes around 1 hour on fire 🔥, and make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) upon need**
+* [Potatoes](https://en.wikipedia.org/wiki/Potato): **it takes around 1 hour on fire 🔥, and make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) on `high heat level` while the pot is uncovered upon need**
   - slices of peeled potatoes 🥔
   - [ghee](https://en.wikipedia.org/wiki/Ghee)
   - [salt](https://en.wikipedia.org/wiki/Salt)
@@ -275,6 +275,8 @@
 ![potatoes](https://github.com/user-attachments/assets/808435ac-17dc-4147-8bd9-5a2643d003cf)
 
 ![579756534054](https://github.com/user-attachments/assets/b286b1da-ca43-474f-bd76-ab53f3b1d526)
+
+![creamy-baked-potatoes-dairy-2122205-step-03-af93398ec5ba4976ad01e38a00d4c621](https://github.com/user-attachments/assets/2dc41d95-72dc-4518-b4e9-77a8098392e6)
 
 ![y-shaped-peeler](https://github.com/user-attachments/assets/6afcefe9-0446-447b-bade-70f6f6fd9b37)
 
@@ -297,7 +299,7 @@
 
 ### Cooking raw cooked [fava beans](https://en.wikipedia.org/wiki/Vicia_faba):
 
-Make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) upon need.
+Make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) on `high heat level` while the pot is uncovered upon need.
 
 * Prepare the tomato sauce 🍅 (Cook it well on `medium heat level` based on your personal preferences):
   - cubes of peeled [onions](https://en.wikipedia.org/wiki/Onion) or [garlic](https://en.wikipedia.org/wiki/Garlic)
@@ -315,6 +317,8 @@ Make sure the cooking-water is get dried well via [evaporation](https://en.wikip
 * It is eaten with [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread)
 
 * Can be eaten with [vegetables salad](https://github.com/muhamed-hassan/self-care/wiki/Vegetables-salad)
+
+![canned_fava_beans](https://github.com/user-attachments/assets/62c68b77-1ac5-4c08-b0f1-8a3937f8c4da)
 
 ![98315_henckels-pro-skimmer_210830161425745_pfulodkkzq4n8cb6](https://github.com/user-attachments/assets/4d03b6d8-2cf4-4e7f-b1f4-b6aaec49b4ae)
 

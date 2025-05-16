@@ -263,7 +263,7 @@
 * Finalization:
   - add some [cumin](https://en.wikipedia.org/wiki/Cumin) to avoid losing its good smell
   - **`OR`**
-  - prepare the tomato sauce 🍅 (Cook it well on `medium heat level` based on your personal preferences):
+  - prepare the tomato sauce 🍅 (cook it well on `medium heat level` based on your personal preferences):
     - raw [tomato](https://en.wikipedia.org/wiki/Tomato) sauce 🍅
     - cubes of peeled [garlic](https://en.wikipedia.org/wiki/Garlic)
     - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
@@ -301,7 +301,7 @@
 
 Make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) on `high heat level` while the pot is uncovered upon need.
 
-* Prepare the tomato sauce 🍅 (Cook it well on `medium heat level` based on your personal preferences):
+* Prepare the tomato sauce 🍅 (cook it well on `medium heat level` based on your personal preferences):
   - cubes of peeled [onions](https://en.wikipedia.org/wiki/Onion) or [garlic](https://en.wikipedia.org/wiki/Garlic)
   - [ghee](https://en.wikipedia.org/wiki/Ghee)
   - [salt](https://en.wikipedia.org/wiki/Salt)

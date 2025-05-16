@@ -13,19 +13,16 @@ Salt, and cumin
 ***
 ***
 
-![ikea-365-bowl-rounded-sides-white__0712934_pe729146_s5](https://github.com/user-attachments/assets/d5b32d58-1e92-4159-af29-3d5487dc6547)
 
-![Soup_Spoon](https://github.com/user-attachments/assets/3fcf54c4-94a7-497e-9b49-152a96679a56)
 
 ***
 ***
 
-![308469400_771449633934582_3099246510845128992_n](https://github.com/user-attachments/assets/baadc0bc-4783-426d-9540-1934fd86f4b8)
+# Raw vegetables preparation:
 
 ![voerda-vegetable-knife-black__0710385_pe727513_s5](https://github.com/user-attachments/assets/600a7c3a-c662-402a-a604-18fd0ce36916)
 
-***
-***
+![308469400_771449633934582_3099246510845128992_n](https://github.com/user-attachments/assets/baadc0bc-4783-426d-9540-1934fd86f4b8)
 
 ![355806870-d1ffaadc-5d66-4d94-a27c-4c9ac8ecb654](https://github.com/user-attachments/assets/d5e43a02-2577-4025-844e-2a968df11d71)
 
@@ -37,3 +34,10 @@ Salt, and cumin
 
 ![CPK](https://github.com/user-attachments/assets/e48ed555-a21c-437c-8112-c3488e9ff26d)
 
+***
+
+# Eating tools:
+
+![ikea-365-bowl-rounded-sides-white__0712934_pe729146_s5](https://github.com/user-attachments/assets/d5b32d58-1e92-4159-af29-3d5487dc6547)
+
+![Soup_Spoon](https://github.com/user-attachments/assets/3fcf54c4-94a7-497e-9b49-152a96679a56)

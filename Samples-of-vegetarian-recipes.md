@@ -4,7 +4,7 @@
   - slices of zucchini
   - cubes of peeled [onions](https://en.wikipedia.org/wiki/Onion)
   - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
-  - tomato sauce
+  - tomato sauce 🍅
   - [ghee](https://en.wikipedia.org/wiki/Ghee)
   - [salt](https://en.wikipedia.org/wiki/Salt)
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
@@ -39,7 +39,7 @@
   - slices of okra
   - cubes of peeled [garlic](https://en.wikipedia.org/wiki/Garlic)
   - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
-  - tomato sauce
+  - tomato sauce 🍅
   - [ghee](https://en.wikipedia.org/wiki/Ghee)
   - [salt](https://en.wikipedia.org/wiki/Salt)
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
@@ -80,7 +80,7 @@
   - peeled cubes of carrots
   - cubes of peeled [onions](https://en.wikipedia.org/wiki/Onion)
   - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
-  - tomato sauce
+  - tomato sauce 🍅
   - [ghee](https://en.wikipedia.org/wiki/Ghee)
   - [salt](https://en.wikipedia.org/wiki/Salt)
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
@@ -117,7 +117,7 @@
   - slices of green beans
   - cubes of peeled [onions](https://en.wikipedia.org/wiki/Onion)
   - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
-  - tomato sauce
+  - tomato sauce 🍅
   - [ghee](https://en.wikipedia.org/wiki/Ghee)
   - [salt](https://en.wikipedia.org/wiki/Salt)
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
@@ -152,7 +152,7 @@
   - washed white beans
   - cubes of peeled [onions](https://en.wikipedia.org/wiki/Onion)
   - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
-  - tomato sauce
+  - tomato sauce 🍅
   - [ghee](https://en.wikipedia.org/wiki/Ghee)
   - [salt](https://en.wikipedia.org/wiki/Salt)
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
@@ -218,7 +218,7 @@
   - washed brown lentil
   - cubes of peeled [onions](https://en.wikipedia.org/wiki/Onion)
   - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
-  - tomato sauce
+  - tomato sauce 🍅
   - [ghee](https://en.wikipedia.org/wiki/Ghee)
   - [salt](https://en.wikipedia.org/wiki/Salt)
   - water
@@ -253,8 +253,8 @@
 * Finalization:
   - add some [cumin](https://en.wikipedia.org/wiki/Cumin) 
   - **`OR`**
-  - add pre-prepared tomato sauce that is mixed on fire 🔥 well using the below ingredients:
-    - raw tomato sauce
+  - add pre-prepared tomato sauce 🍅 that is mixed on fire 🔥 well using the below ingredients:
+    - raw tomato sauce 🍅
     - cubes of peeled [garlic](https://en.wikipedia.org/wiki/Garlic)
     - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
 

@@ -2,17 +2,16 @@
 
 ## Recipe 1 - [Ingredients (quantity is based on your preference)]:
 
-* boil the pasta in water till it becomes well cooked 
+* boil the pasta in water till it becomes well cooked, then drain its water via  
 
-* prepare the tomato sauce on fire 🔥 as below:
-  - mix the below together:
-    - raw tomato sauce
+* prepare the tomato sauce 🍅 (Cook it well on `medium heat level` based on your personal preferences):
+    - raw [tomato](https://en.wikipedia.org/wiki/Tomato) sauce
     - cubes of peeled [garlic](https://en.wikipedia.org/wiki/Garlic)
     - [ghee](https://en.wikipedia.org/wiki/Ghee)
     - [salt](https://en.wikipedia.org/wiki/Salt)
     - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
 
-* mix both cooked pasta with cooked tomato sauce
+* mix both cooked pasta with the cooked tomato sauce
 
 # You can make this recipe non vegan one as well if you would like:
 
@@ -25,9 +24,11 @@ Just prepare the [`ground-meat`](https://github.com/muhamed-hassan/self-care/wik
     
 * fry pasta using some [ghee](https://en.wikipedia.org/wiki/Ghee) till it becomes brown
 
-* fill the pot with water
+* fill the pot with water till it reaches the pasta's level
 
 * add salt and black pepper
+
+* cook it on `low heat level`
 
 * Finalization:
   - squeeze some [lemon](https://en.wikipedia.org/wiki/Lemon) or [lime](https://en.wikipedia.org/wiki/Lime_(fruit)) based on your preference

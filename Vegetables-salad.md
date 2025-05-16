@@ -13,11 +13,6 @@ Salt, and cumin
 ***
 ***
 
-
-
-***
-***
-
 # Raw vegetables preparation:
 
 ![voerda-vegetable-knife-black__0710385_pe727513_s5](https://github.com/user-attachments/assets/600a7c3a-c662-402a-a604-18fd0ce36916)

@@ -18,13 +18,7 @@
 
 ***
 
-### You can turn this recipe into non vegan one as well if you would like as below:
-
-* You need to cook the meat or the poultry first 🍖 🍗 🥩 🐄 🐑 🐓 🦆 into water by boiling it on high heat for `exactly` **1 hour** with covering the pot
-
-* After that **first hour**, start using the aforementioned recipe of cooking the zucchini as it is by **adding its expected time of cooking**, so they will be cooked well together
-
-**`Hint:`** This modification is not applicable on ground-meat
+**`Hint:`** [You can turn this recipe into non vegan one as well if you would like](https://github.com/muhamed-hassan/self-care/wiki/Turning-vegan-recipe-into-non-vegan-one).
 
 ***
 

@@ -22,11 +22,21 @@
 
 ***
 
+# Raw zucchini preparation:
+
 ![how-to-cut-zucchini-6](https://github.com/user-attachments/assets/d662ffdf-275e-4852-880a-9c21c64ae835)
+
+***
+
+# Cooking tools:
 
 ![98315_henckels-pro-skimmer_210830161425745_pfulodkkzq4n8cb6](https://github.com/user-attachments/assets/4d03b6d8-2cf4-4e7f-b1f4-b6aaec49b4ae)
 
 ![71h2CaANdeL _AC_SL1500_](https://github.com/user-attachments/assets/6f891e07-e524-4287-86dd-16bdaed8cc87)
+
+***
+
+# Eating tools:
 
 ![ikea-365-bowl-rounded-sides-white__0712934_pe729146_s5](https://github.com/user-attachments/assets/d5b32d58-1e92-4159-af29-3d5487dc6547)
 

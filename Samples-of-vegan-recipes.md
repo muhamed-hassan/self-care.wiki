@@ -12,7 +12,7 @@ Quantity of ingredients is based on your personal preference.
 
 6. [Yellow lentil recipe](https://github.com/muhamed-hassan/self-care/wiki/Yellow-lentil-recipe)
 
-7. Brown lentil recipe
+7. [Brown lentil recipe](https://github.com/muhamed-hassan/self-care/wiki/Brown-lentil-recipe)
 
 8. Potatoes recipe
 

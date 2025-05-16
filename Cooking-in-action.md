@@ -10,7 +10,7 @@ You can use [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) via yo
 
 ***
 
-**`Optimal balanced meal consists of:`** (rice, OR bread, OR [pasta](https://github.com/muhamed-hassan/self-care/wiki/Samples-of-pasta-recipes)) + (vegetables OR processed dried plants as lentil) + (meat or poultry if any)
+**`Optimal balanced meal consists of:`** ([rice 🍚](https://github.com/muhamed-hassan/self-care/wiki/Sample-of-rice-recipe), OR [bread 🍞 🥖](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread), OR [pasta](https://github.com/muhamed-hassan/self-care/wiki/Samples-of-pasta-recipes)) + (vegetables OR processed dried plants as lentil) + (meat or poultry if any)
 
 What is [**cooking**](https://en.wikipedia.org/wiki/Cooking)?
 
@@ -38,9 +38,6 @@ Before you start cooking, prepare the raw materials (diced or sliced washed vege
   - [Various methods in using oil during frying](https://github.com/muhamed-hassan/self-care/wiki/Various-methods-in-using-oil-during-frying)
     - [Corn shall not be eaten as a raw food, it's made for making oil](https://en.wikipedia.org/wiki/Maize)
 * [Ghee](https://en.wikipedia.org/wiki/Ghee)
-* [Lentil](https://en.wikipedia.org/wiki/Lentil) and [beans](https://en.wikipedia.org/wiki/Navy_bean)
-
-[Rice 🍚](https://github.com/muhamed-hassan/self-care/wiki/Sample-of-rice-recipe) or [bread 🍞 🥖](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread) can be eaten beside a meal upon desire.
 
 ### 2. The `next phase` is preparing the meal via [kitchen](https://en.wikipedia.org/wiki/Kitchen) [tools](https://en.wikipedia.org/wiki/Kitchenware) as knives 🔪.
 

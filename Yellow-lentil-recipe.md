@@ -16,6 +16,8 @@
 
 * Can be eaten with [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread)
 
+***
+
 ![McK-YellowSplitLentils-375g-FOP](https://github.com/user-attachments/assets/36ce6ca9-3dec-498c-b6f4-8e758048a604)
 
 ![sg-11134201-7rdxt-lzpxuqsd12iv8f](https://github.com/user-attachments/assets/16b03921-cdbd-48bd-8e55-3558180d0276)

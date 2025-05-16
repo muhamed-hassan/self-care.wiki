@@ -23,13 +23,23 @@
 
 ***
 
+# Raw peas and carrots preparation:
+
 ![download](https://github.com/user-attachments/assets/aa3d0393-15a2-4fbb-a164-925db528188c)
 
 ![20230905SEA-HowtocutCarrots-AmandaSuarez-13-daceee52f21f4647ac2c018b07d11491](https://github.com/user-attachments/assets/d1ffaadc-5d66-4d94-a27c-4c9ac8ecb654)
 
+***
+
+# Cooking tools:
+
 ![98315_henckels-pro-skimmer_210830161425745_pfulodkkzq4n8cb6](https://github.com/user-attachments/assets/4d03b6d8-2cf4-4e7f-b1f4-b6aaec49b4ae)
 
 ![71h2CaANdeL _AC_SL1500_](https://github.com/user-attachments/assets/6f891e07-e524-4287-86dd-16bdaed8cc87)
+
+***
+
+# Eating tools:
 
 ![ikea-365-bowl-rounded-sides-white__0712934_pe729146_s5](https://github.com/user-attachments/assets/d5b32d58-1e92-4159-af29-3d5487dc6547)
 

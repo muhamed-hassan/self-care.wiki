@@ -25,6 +25,12 @@
 
 * You can use either [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread) or [rice](https://github.com/muhamed-hassan/self-care/wiki/Sample-of-rice-recipe) beside this main-dish
 
+![98315_henckels-pro-skimmer_210830161425745_pfulodkkzq4n8cb6](https://github.com/user-attachments/assets/4d03b6d8-2cf4-4e7f-b1f4-b6aaec49b4ae)
+
+![Untitled-design-2023-07-03T163558 020](https://github.com/user-attachments/assets/e0043e73-6923-4f16-9a3f-2a8c83d23029)
+
+![Soup_Spoon](https://github.com/user-attachments/assets/3fcf54c4-94a7-497e-9b49-152a96679a56)
+
 ***
 
 # FYI / FYA: 
@@ -68,6 +74,8 @@ Proper heat in the oven is 250 celsius-degree (482 fahrenheit-degrees).
 
 ***
 
+![98315_henckels-pro-skimmer_210830161425745_pfulodkkzq4n8cb6](https://github.com/user-attachments/assets/4d03b6d8-2cf4-4e7f-b1f4-b6aaec49b4ae)
+
 ![71h2CaANdeL _AC_SL1500_](https://github.com/user-attachments/assets/6f891e07-e524-4287-86dd-16bdaed8cc87)
 
-![98315_henckels-pro-skimmer_210830161425745_pfulodkkzq4n8cb6](https://github.com/user-attachments/assets/4d03b6d8-2cf4-4e7f-b1f4-b6aaec49b4ae)
+![Soup_Spoon](https://github.com/user-attachments/assets/3fcf54c4-94a7-497e-9b49-152a96679a56)

@@ -245,7 +245,7 @@
 # Recipe 8 - [Ingredients (quantity is based on your preference)]:
 
 * [Potatoes](https://en.wikipedia.org/wiki/Potato): **it takes around 1 hour on fire 🔥, and make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) upon need**
-  - peeled sliced potatoes 🥔
+  - slices of peeled potatoes 🥔
   - [ghee](https://en.wikipedia.org/wiki/Ghee)
   - [salt](https://en.wikipedia.org/wiki/Salt)
   - water

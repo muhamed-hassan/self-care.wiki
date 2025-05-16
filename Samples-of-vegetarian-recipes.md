@@ -1,6 +1,6 @@
 # Recipe 1 - [Ingredients (quantity is based on your preference)]:
 
-* [Zucchini](https://en.wikipedia.org/wiki/Zucchini): **it takes around 1 hour on fire 🔥, and make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) on `high heat level` while the pot is uncovered upon need**
+* [Zucchini](https://en.wikipedia.org/wiki/Zucchini):
   - slices of zucchini
   - cubes of peeled [onions](https://en.wikipedia.org/wiki/Onion)
   - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
@@ -9,6 +9,10 @@
   - [salt](https://en.wikipedia.org/wiki/Salt)
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
   - fill the water by 75% of the pot that insures covering the zucchini well
+
+* Cook it on `medium heat level` while the pot is covered to increase the [pressure](https://en.wikipedia.org/wiki/Pressure) of the [thermal energy](https://en.wikipedia.org/wiki/Thermal_energy) inside the food, hence it'll be cooked well.
+  - it takes around 1 hour on fire 🔥.
+  - make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) on `high heat level` while the pot is uncovered upon need.
 
 * Can be eaten with [rice](https://github.com/muhamed-hassan/self-care/wiki/Sample-of-rice-recipe) or [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread)
 
@@ -37,7 +41,7 @@
 
 # Recipe 2 - [Ingredients (quantity is based on your preference)]:
 
-* [Okra](https://en.wikipedia.org/wiki/Okra): **it takes around 1 hour on fire 🔥, and make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) on `high heat level` while the pot is uncovered upon need**
+* [Okra](https://en.wikipedia.org/wiki/Okra):
   - slices of okra
   - cubes of peeled [garlic](https://en.wikipedia.org/wiki/Garlic)
   - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
@@ -47,8 +51,12 @@
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
   - fill the water by 75% of the pot that insures covering the okra well
 
+* Cook it on `medium heat level` while the pot is covered to increase the [pressure](https://en.wikipedia.org/wiki/Pressure) of the [thermal energy](https://en.wikipedia.org/wiki/Thermal_energy) inside the food, hence it'll be cooked well.
+  - it takes around 1 hour on fire 🔥.
+  - make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) on `high heat level` while the pot is uncovered upon need.
+
 * Finalization:
-  - Squeeze some [lemon](https://en.wikipedia.org/wiki/Lemon) or [lime](https://en.wikipedia.org/wiki/Lime_(fruit)) based on your preference
+  - squeeze some [lemon](https://en.wikipedia.org/wiki/Lemon) or [lime](https://en.wikipedia.org/wiki/Lime_(fruit)) based on your preference
 
 * Can be eaten with [rice](https://github.com/muhamed-hassan/self-care/wiki/Sample-of-rice-recipe) or [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread)
 
@@ -79,7 +87,7 @@
 
 # Recipe 3 - [Ingredients (quantity is based on your preference)]:
 
-* [Peas](https://en.wikipedia.org/wiki/Pea) + [Carrot](https://en.wikipedia.org/wiki/Carrot): **it takes around 1 hour on fire 🔥, and make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) on `high heat level` while the pot is uncovered upon need**
+* [Peas](https://en.wikipedia.org/wiki/Pea) + [Carrot](https://en.wikipedia.org/wiki/Carrot):
   - peeled peas
   - peeled cubes of carrots
   - cubes of peeled [onions](https://en.wikipedia.org/wiki/Onion)
@@ -89,6 +97,10 @@
   - [salt](https://en.wikipedia.org/wiki/Salt)
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
   - fill the water by 75% of the pot that insures covering the vegetables well
+
+* Cook it on `medium heat level` while the pot is covered to increase the [pressure](https://en.wikipedia.org/wiki/Pressure) of the [thermal energy](https://en.wikipedia.org/wiki/Thermal_energy) inside the food, hence it'll be cooked well.
+  - it takes around 1 hour on fire 🔥.
+  - make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) on `high heat level` while the pot is uncovered upon need.
 
 * Can be eaten with [rice](https://github.com/muhamed-hassan/self-care/wiki/Sample-of-rice-recipe) or [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread)
 
@@ -119,7 +131,7 @@
 
 # Recipe 4 - [Ingredients (quantity is based on your preference)]:
 
-* [Green beans](https://en.wikipedia.org/wiki/Green_bean): **it takes around 1 hour on fire 🔥, and make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) on `high heat level` while the pot is uncovered upon need**
+* [Green beans](https://en.wikipedia.org/wiki/Green_bean):
   - slices of green beans
   - cubes of peeled [onions](https://en.wikipedia.org/wiki/Onion)
   - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
@@ -128,6 +140,10 @@
   - [salt](https://en.wikipedia.org/wiki/Salt)
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
   - fill the water by 75% of the pot that insures covering the beans well
+
+* Cook it on `medium heat level` while the pot is covered to increase the [pressure](https://en.wikipedia.org/wiki/Pressure) of the [thermal energy](https://en.wikipedia.org/wiki/Thermal_energy) inside the food, hence it'll be cooked well.
+  - it takes around 1 hour on fire 🔥.
+  - make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) on `high heat level` while the pot is uncovered upon need.
 
 * Can be eaten with [rice](https://github.com/muhamed-hassan/self-care/wiki/Sample-of-rice-recipe) or [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread)
 
@@ -156,7 +172,7 @@
 
 # Recipe 5 - [Ingredients (quantity is based on your preference)]:
 
-* [White beans](https://en.wikipedia.org/wiki/Navy_bean), also works with [red beans](https://en.wikipedia.org/wiki/Kidney_bean): **it takes around 2 hours on fire 🔥, and make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) on `high heat level` while the pot is uncovered upon need**
+* [White beans](https://en.wikipedia.org/wiki/Navy_bean), also works with [red beans](https://en.wikipedia.org/wiki/Kidney_bean):
   - washed white beans
   - cubes of peeled [onions](https://en.wikipedia.org/wiki/Onion)
   - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
@@ -165,6 +181,10 @@
   - [salt](https://en.wikipedia.org/wiki/Salt)
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
   - fill the water by 75% of the pot that insures covering the beans well
+
+* Cook it on `medium heat level` while the pot is covered to increase the [pressure](https://en.wikipedia.org/wiki/Pressure) of the [thermal energy](https://en.wikipedia.org/wiki/Thermal_energy) inside the food, hence it'll be cooked well.
+  - it takes around 2 hours on fire 🔥.
+  - make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) on `high heat level` while the pot is uncovered upon need.
 
 * Can be eaten with [rice](https://github.com/muhamed-hassan/self-care/wiki/Sample-of-rice-recipe) or [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread)
 
@@ -195,13 +215,17 @@
 
 # Recipe 6 - [Ingredients (quantity is based on your preference)]:
 
-* [Yellow lentil](https://en.wikipedia.org/wiki/Lentil): **it takes around 1 hour on fire 🔥, and make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) on `high heat level` while the pot is uncovered upon need**
+* [Yellow lentil](https://en.wikipedia.org/wiki/Lentil):
   - washed yellow lentil
   - cubes of peeled [garlic](https://en.wikipedia.org/wiki/Garlic)
   - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
   - [ghee](https://en.wikipedia.org/wiki/Ghee)
   - [salt](https://en.wikipedia.org/wiki/Salt)
   - fill the water by 75% of the pot that insures covering the lentil well
+
+* Cook it on `medium heat level` while the pot is covered to increase the [pressure](https://en.wikipedia.org/wiki/Pressure) of the [thermal energy](https://en.wikipedia.org/wiki/Thermal_energy) inside the food, hence it'll be cooked well.
+  - it takes around 1 hour on fire 🔥.
+  - make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) on `high heat level` while the pot is uncovered upon need.
 
 * Finalization:
   - Squeeze some [lemon](https://en.wikipedia.org/wiki/Lemon) or [lime](https://en.wikipedia.org/wiki/Lime_(fruit)) based on your preference
@@ -224,7 +248,7 @@
 
 # Recipe 7 - [Ingredients (quantity is based on your preference)]:
 
-* [Brown lentil](https://en.wikipedia.org/wiki/Lentil): **it takes around 1 hour on fire 🔥, and make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) on `high heat level` while the pot is uncovered upon need**
+* [Brown lentil](https://en.wikipedia.org/wiki/Lentil):
   - washed brown lentil
   - cubes of peeled [onions](https://en.wikipedia.org/wiki/Onion)
   - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
@@ -232,6 +256,10 @@
   - [ghee](https://en.wikipedia.org/wiki/Ghee)
   - [salt](https://en.wikipedia.org/wiki/Salt)
   - fill the water by 75% of the pot that insures covering the lentil well
+
+* Cook it on `medium heat level` while the pot is covered to increase the [pressure](https://en.wikipedia.org/wiki/Pressure) of the [thermal energy](https://en.wikipedia.org/wiki/Thermal_energy) inside the food, hence it'll be cooked well.
+  - it takes around 1 hour on fire 🔥.
+  - make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) on `high heat level` while the pot is uncovered upon need.
 
 * Finalization:
   - squeeze some [lemon](https://en.wikipedia.org/wiki/Lemon) or [lime](https://en.wikipedia.org/wiki/Lime_(fruit)) based on your preference
@@ -254,11 +282,15 @@
 
 # Recipe 8 - [Ingredients (quantity is based on your preference)]:
 
-* [Potatoes](https://en.wikipedia.org/wiki/Potato): **it takes around 1 hour on fire 🔥, and make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) on `high heat level` while the pot is uncovered upon need**
+* [Potatoes](https://en.wikipedia.org/wiki/Potato):
   - slices of peeled potatoes 🥔
   - [ghee](https://en.wikipedia.org/wiki/Ghee)
   - [salt](https://en.wikipedia.org/wiki/Salt)
   - fill the water by 75% of the pot that insures covering the potatoes well
+
+* Cook it on `medium heat level` while the pot is covered to increase the [pressure](https://en.wikipedia.org/wiki/Pressure) of the [thermal energy](https://en.wikipedia.org/wiki/Thermal_energy) inside the food, hence it'll be cooked well.
+  - it takes around 1 hour on fire 🔥.
+  - make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) on `high heat level` while the pot is uncovered upon need.
 
 * Finalization:
   - add some [cumin](https://en.wikipedia.org/wiki/Cumin) to avoid losing its good smell
@@ -301,12 +333,16 @@
 
 Make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) on `high heat level` while the pot is uncovered upon need.
 
-* Prepare the tomato sauce 🍅 (cook it well on `medium heat level` based on your personal preferences):
+* Prepare the tomato sauce 🍅:
   - cubes of peeled [onions](https://en.wikipedia.org/wiki/Onion) or [garlic](https://en.wikipedia.org/wiki/Garlic)
   - [ghee](https://en.wikipedia.org/wiki/Ghee)
   - [salt](https://en.wikipedia.org/wiki/Salt)
   - cubes of [tomato 🍅](https://en.wikipedia.org/wiki/Tomato)
   - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
+
+* Cook the tomato sauce 🍅 on `medium heat level` while the pot is covered to increase the [pressure](https://en.wikipedia.org/wiki/Pressure) of the [thermal energy](https://en.wikipedia.org/wiki/Thermal_energy) inside the food, hence it'll be cooked well.
+  - it takes around 1 hour on fire 🔥.
+  - make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) on `high heat level` while the pot is uncovered upon need.
 
 * Add the cooked tomato sauce 🍅 to the raw cooked fava beans, then smash it well.
 

@@ -11,16 +11,13 @@
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
   - fill the casserole with water
 
-* Mix the ingredients well
-
-* **1 hour** using `medium heat level` well covered using the largest burner
-  - adding the cover will increase the [pressure](https://en.wikipedia.org/wiki/Pressure) of the [thermal energy](https://en.wikipedia.org/wiki/Thermal_energy) inside the food, hence it'll be cooked well
-  - make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) on `high heat level` while the casserole is uncovered `upon need`
+* Cook it on `medium heat level` while the pot is covered to increase the [pressure](https://en.wikipedia.org/wiki/Pressure) of the [thermal energy](https://en.wikipedia.org/wiki/Thermal_energy) inside the food, hence it'll be cooked well.
+  - it takes around **1 hour** on fire 🔥.
+  - make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) on `high heat level` while the casserole is uncovered upon need.
 
 * Finalization:
-  - heat 🔥 the oven for **10 mins** before putting the casserole
+  - heat 🔥 the oven for **10 mins** before putting the casserole uncovered
     - 15 minutes to 30 minutes in the oven to [caramelize](https://en.wikipedia.org/wiki/Caramelization) the top level of the casserole well
-      - you have to remove the cover of the casserole
   - squeeze some [lemon](https://en.wikipedia.org/wiki/Lemon) or [lime](https://en.wikipedia.org/wiki/Lime_(fruit)) based on your preference
 
 * You can use either [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread) or [rice](https://github.com/muhamed-hassan/self-care/wiki/Sample-of-rice-recipe) beside this main-dish
@@ -46,11 +43,7 @@ Proper heat in the oven is 250 celsius-degree (482 fahrenheit-degrees).
 
 # Special case that applies on ground-meat ONLY:
 
-* You need to cook this one on **direct-heat** not in the oven
-
-* Prepare a pot for that recipe 
-
-* Ingredients (quantity is based on your preference): `it takes around 1 hour on fire`
+* Ingredients (quantity is based on your preference):
   - ground-meat
   - cubes of peeled [potatoes](https://en.wikipedia.org/wiki/Potato) 🥔
   - cubes of peeled [onions](https://en.wikipedia.org/wiki/Onion)
@@ -60,7 +53,9 @@ Proper heat in the oven is 250 celsius-degree (482 fahrenheit-degrees).
   - [salt](https://en.wikipedia.org/wiki/Salt)
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
 
-* Cook it on fire till it feels well cooked based on your personal preferences
+* Cook it on `medium heat level` while the pot is covered to increase the [pressure](https://en.wikipedia.org/wiki/Pressure) of the [thermal energy](https://en.wikipedia.org/wiki/Thermal_energy) inside the food, hence it'll be cooked well.
+  - it takes around **1 hour** on fire 🔥.
+  - make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) on `high heat level` while the pot is uncovered upon need.
 
 * You can use either [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread) or [rice](https://github.com/muhamed-hassan/self-care/wiki/Sample-of-rice-recipe) beside this main-dish
 

@@ -13,7 +13,7 @@
 
 * mix both cooked pasta with the cooked tomato sauce
 
-# You can turn this recipe into non vegan one as well if you would like as below:
+# You can turn this recipe into non vegan one as well if you would like using the ground-meat:
 
 Prepare the ground-meat as below before being added to the pasta later.
 

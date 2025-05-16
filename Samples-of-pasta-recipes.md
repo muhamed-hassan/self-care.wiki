@@ -2,7 +2,7 @@
 
 ## Recipe 1 - [Ingredients (quantity is based on your preference)]:
 
-* boil the pasta in water till it becomes well cooked, then drain its water via  
+* boil the pasta in water till it becomes well cooked, then drain its water via the drainer
 
 * prepare the tomato sauce 🍅 (cook it well on `medium heat level` based on your personal preferences):
     - raw [tomato](https://en.wikipedia.org/wiki/Tomato) sauce

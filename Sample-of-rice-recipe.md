@@ -1,6 +1,6 @@
 ![bigstock-Close-Up-Of-Jasmine-Rice-On-Da-271985698](https://github.com/user-attachments/assets/97a97614-f28b-4b14-a1d4-1cf704eac9ba)
 
-# [Rice](https://en.wikipedia.org/wiki/Rice): **`it takes around 20 minutes on fire`**
+# [Rice](https://en.wikipedia.org/wiki/Rice): **`it takes around 20 minutes on fire 🔥`**
 
 * washed rice
 * [ghee](https://en.wikipedia.org/wiki/Ghee)

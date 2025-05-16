@@ -1,13 +1,5 @@
 ![di6ugmt-2702933a-5123-4446-9777-5debd9f2ab88](https://github.com/user-attachments/assets/f73b1747-8d5c-4bad-9610-6e650baaf705)
 
-Shopping 🛒 from the [grocery store](https://en.wikipedia.org/wiki/Grocery_store) upon need and it's better to plan 📝 it weekly as a HUMAN unlike [countryside savage dogs who play politics by storing large amounts of food or anything similar to corrupt a country using their fake money](https://github.com/muhamed-hassan/safe_planet/wiki/mercenaries-of-private%E2%80%90sector). Also be aware about [official holidays](https://en.wikipedia.org/wiki/Public_holiday) to avoid food shortage at your home. Because **WEEK** period is good especially if your fridge is under repairing, and in that unstable case of fridge, you have to cook meats as long as you buy it to avoid it get rot.
-
-**Used text 📝 to search in [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) which you can find in [google search engine 🔍](https://en.wikipedia.org/wiki/Google_Search):** `Grocery stores in manchester`
-
-You can use [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) via your cell-phone 📱 or your laptop 💻 to get the below results to choose from:
-
-![image](https://user-images.githubusercontent.com/17825804/220836207-5bfcd84e-f74f-4bb5-b540-caf92104b28e.png)
-
 ***
 
 **`Optimal balanced meal consists of:`** ([rice 🍚](https://github.com/muhamed-hassan/self-care/wiki/Sample-of-rice-recipe), OR [bread 🍞 🥖](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread), OR [pasta](https://github.com/muhamed-hassan/self-care/wiki/Samples-of-pasta-recipes)) + (vegetables OR processed dried plants as lentil) + (meat or poultry if any)

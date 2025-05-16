@@ -8,6 +8,23 @@
 
 ![crispiest-potato-chips](https://github.com/user-attachments/assets/30d16bf0-47bb-4190-aa0f-46b4e10771b1)
 
+***
+***
+
+# Raw potatoes preparation:
+
+![potatoes](https://github.com/user-attachments/assets/808435ac-17dc-4147-8bd9-5a2643d003cf)
+
+![y-shaped-peeler](https://github.com/user-attachments/assets/6afcefe9-0446-447b-bade-70f6f6fd9b37)
+
+![professional-swivel-peeler](https://github.com/user-attachments/assets/88e37357-bcb5-49a6-a235-b20496bc91f2)
+
+![579756534054](https://github.com/user-attachments/assets/b286b1da-ca43-474f-bd76-ab53f3b1d526)
+
+![Cutting+Board+Best+Pic](https://user-images.githubusercontent.com/17825804/227759219-19b20c88-db36-468b-ac78-28d5b4153f5d.jpg)
+
+***
+
 ![71YOPL4YARL _AC_SL1500_](https://github.com/user-attachments/assets/ae1a9792-a4cf-44ab-8a96-d059a24139e7)
 
 ![91EIMclzzHL _AC_SL1500_](https://github.com/user-attachments/assets/73108f00-002e-490a-9bbf-643aca801c40)
@@ -15,6 +32,8 @@
 ![61boq-ApXaL _AC_UF894,1000_QL80_](https://github.com/user-attachments/assets/b568ca96-654a-4287-b592-31553d86bbdc)
 
 ![71POnd9wdGL _AC_UF894,1000_QL80_](https://github.com/user-attachments/assets/7c32c18f-d665-48cf-bc75-9ae8c722287c)
+
+***
 
 ### `Optional tools`, if you can not make it using the knife:
 

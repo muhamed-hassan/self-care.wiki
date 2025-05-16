@@ -17,7 +17,7 @@
 
 Prepare the ground-meat as below before being added to the pasta later.
 
-### Ingredients (quantity is based on your preference): `it takes around 1 hour on fire`
+### Ingredients (quantity is based on your preference): `it takes around 1 hour on fire 🔥`
   * [`ground-meat`](https://github.com/muhamed-hassan/self-care/wiki/Meats-section#ground)
   * cubes of peeled [onions](https://en.wikipedia.org/wiki/Onion) or [garlic](https://en.wikipedia.org/wiki/Garlic)
   * slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **

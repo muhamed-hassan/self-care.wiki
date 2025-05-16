@@ -18,7 +18,7 @@
 
 ***
 
-**`Hint:`** [You can turn this recipe into non vegan one as well if you would like](https://github.com/muhamed-hassan/self-care/wiki/Turning-vegan-recipe-into-non-vegan-one) as below:
+**`Hint:`** [You can turn this recipe into non vegan one as well if you would like](https://github.com/muhamed-hassan/self-care/wiki/Turning-vegan-recipe-into-non-vegan-one).
 
 ***
 

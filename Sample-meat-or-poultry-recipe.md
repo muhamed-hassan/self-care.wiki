@@ -31,13 +31,12 @@
 ![Soup_Spoon](https://github.com/user-attachments/assets/3fcf54c4-94a7-497e-9b49-152a96679a56)
 
 ***
+***
 
 # FYI / FYA: 
 
 Proper heat in the oven is 250 celsius-degree (482 fahrenheit-degrees).
 
-***
-***
 ***
 ***
 

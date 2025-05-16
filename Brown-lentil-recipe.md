@@ -17,11 +17,15 @@
 
 * Can be eaten with [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread)
 
+***
+
 ![223215-Brown-Lentils-HC__16164](https://github.com/user-attachments/assets/fc22d746-8fd8-4741-8d09-25c1351e612e)
 
 ![sg-11134201-7rdxt-lzpxuqsd12iv8f](https://github.com/user-attachments/assets/16b03921-cdbd-48bd-8e55-3558180d0276)
 
 ![71h2CaANdeL _AC_SL1500_](https://github.com/user-attachments/assets/6f891e07-e524-4287-86dd-16bdaed8cc87)
+
+***
 
 ![ikea-365-bowl-rounded-sides-white__0712934_pe729146_s5](https://github.com/user-attachments/assets/d5b32d58-1e92-4159-af29-3d5487dc6547)
 

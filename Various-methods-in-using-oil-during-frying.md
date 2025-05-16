@@ -27,6 +27,8 @@
 
 ***
 
+# Frying tools:
+
 ![71YOPL4YARL _AC_SL1500_](https://github.com/user-attachments/assets/ae1a9792-a4cf-44ab-8a96-d059a24139e7)
 
 ![91EIMclzzHL _AC_SL1500_](https://github.com/user-attachments/assets/73108f00-002e-490a-9bbf-643aca801c40)

@@ -251,7 +251,7 @@
   - water
 
 * Finalization:
-  - add some [cumin](https://en.wikipedia.org/wiki/Cumin) 
+  - add some [cumin](https://en.wikipedia.org/wiki/Cumin) to avoid losing its good smell
   - **`OR`**
   - add pre-prepared tomato sauce 🍅 that is mixed on fire 🔥 well using the below ingredients:
     - raw tomato sauce 🍅

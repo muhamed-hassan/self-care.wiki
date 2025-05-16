@@ -48,7 +48,7 @@
 
 ***
 
-# For mashing the potatoes after its well cooked:
+# For mashing the potatoes after being well cooked:
 
 ![48a5c524b9df43b1818f747fe52a1f3f-Optimal](https://github.com/user-attachments/assets/e1a0d550-0cf1-45d3-951d-d6f72ab70f28)
 

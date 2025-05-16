@@ -14,6 +14,6 @@ Quantity of ingredients is based on your personal preference.
 
 7. [Brown lentil recipe](https://github.com/muhamed-hassan/self-care/wiki/Brown-lentil-recipe)
 
-8. Potatoes recipe
+8. [Potatoes recipe](https://github.com/muhamed-hassan/self-care/wiki/Potatoes-recipe)
 
 9. Fava beans recipe

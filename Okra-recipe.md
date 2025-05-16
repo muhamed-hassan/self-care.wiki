@@ -25,13 +25,27 @@
 
 ***
 
+# Raw okra preparation:
+
 ![fried-okra-32](https://github.com/user-attachments/assets/f2eb1eb6-d13b-4b7a-809d-30d8ae690e57)
 
+***
+
+# Frozen prepared okra:
+
 ![crown_farms_okra_cut_300g_101959_T1](https://github.com/user-attachments/assets/1da3c0d2-794f-4dd6-882f-4b25fd250fc9)
+
+***
+
+# Cooking tools:
 
 ![98315_henckels-pro-skimmer_210830161425745_pfulodkkzq4n8cb6](https://github.com/user-attachments/assets/4d03b6d8-2cf4-4e7f-b1f4-b6aaec49b4ae)
 
 ![71h2CaANdeL _AC_SL1500_](https://github.com/user-attachments/assets/6f891e07-e524-4287-86dd-16bdaed8cc87)
+
+***
+
+# Eating tools:
 
 ![ikea-365-bowl-rounded-sides-white__0712934_pe729146_s5](https://github.com/user-attachments/assets/d5b32d58-1e92-4159-af29-3d5487dc6547)
 

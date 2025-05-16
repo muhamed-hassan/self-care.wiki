@@ -35,7 +35,7 @@ Before you start cooking, prepare the raw materials (diced or sliced washed vege
   - Suggested common types
     - [Sunflower oil](https://en.wikipedia.org/wiki/Sunflower_oil)
     - [Corn oil](https://en.wikipedia.org/wiki/Corn_oil)
-  - [various methods in using oil during frying](https://github.com/muhamed-hassan/self-care/wiki/Various-methods-in-using-oil-during-frying)
+  - [Various methods in using oil during frying](https://github.com/muhamed-hassan/self-care/wiki/Various-methods-in-using-oil-during-frying)
     - [Corn shall not be eaten as a raw food, it's made for making oil](https://en.wikipedia.org/wiki/Maize)
 * [Ghee](https://en.wikipedia.org/wiki/Ghee)
 * [Lentil](https://en.wikipedia.org/wiki/Lentil) and [beans](https://en.wikipedia.org/wiki/Navy_bean)

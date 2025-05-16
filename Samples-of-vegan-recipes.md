@@ -1,6 +1,6 @@
 Quantity of ingredients is based on your personal preference.
 
-1. Zucchini recipe
+1. [Zucchini recipe](https://github.com/muhamed-hassan/self-care/wiki/Zucchini-recipe)
 
 2. Okra recipe
 

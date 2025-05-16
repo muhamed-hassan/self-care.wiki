@@ -260,6 +260,8 @@
 
 * Can be eaten with [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread)
 
+* Can be eaten with [vegetables salad](https://github.com/muhamed-hassan/self-care/wiki/Vegetables-salad)
+
 ![potatoes](https://github.com/user-attachments/assets/808435ac-17dc-4147-8bd9-5a2643d003cf)
 
 ![579756534054](https://github.com/user-attachments/assets/b286b1da-ca43-474f-bd76-ab53f3b1d526)
@@ -299,6 +301,8 @@ Make sure the cooking-water is get dried well via [evaporation](https://en.wikip
   - add some [cumin](https://en.wikipedia.org/wiki/Cumin) to avoid losing its good smell
 
 * It is eaten with [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread)
+
+* Can be eaten with [vegetables salad](https://github.com/muhamed-hassan/self-care/wiki/Vegetables-salad)
 
 ![98315_henckels-pro-skimmer_210830161425745_pfulodkkzq4n8cb6](https://github.com/user-attachments/assets/4d03b6d8-2cf4-4e7f-b1f4-b6aaec49b4ae)
 

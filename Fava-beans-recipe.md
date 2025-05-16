@@ -1,4 +1,4 @@
-### Cooking raw cooked [fava beans](https://en.wikipedia.org/wiki/Vicia_faba):
+# Cooking raw cooked [fava beans](https://en.wikipedia.org/wiki/Vicia_faba):
 
 * Prepare the tomato sauce 🍅:
   - cubes of peeled [onions](https://en.wikipedia.org/wiki/Onion) or [garlic](https://en.wikipedia.org/wiki/Garlic)
@@ -21,6 +21,7 @@
 
 * Can be eaten with [vegetables salad](https://github.com/muhamed-hassan/self-care/wiki/Vegetables-salad)
 
+***
 ***
 
 # Raw cooked fava beans:

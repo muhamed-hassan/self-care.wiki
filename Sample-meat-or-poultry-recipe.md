@@ -62,7 +62,7 @@ Proper heat in the oven is 250 celsius-degree (482 fahrenheit-degrees).
   - [salt](https://en.wikipedia.org/wiki/Salt)
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
 
-* Cook it on fire till it feels cooked
+* Cook it on fire till it feels well cooked based on your personal preferences
 
 * You can use either [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread) or [rice](https://github.com/muhamed-hassan/self-care/wiki/Sample-of-rice-recipe) beside this main-dish
 

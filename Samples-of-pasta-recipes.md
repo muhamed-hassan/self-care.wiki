@@ -33,7 +33,7 @@ Prepare the ground-meat as below before being added to the pasta later.
     
 Make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) on `high heat level` while the pot is uncovered upon need.
 
-* fry pasta using some [ghee](https://en.wikipedia.org/wiki/Ghee) till it becomes brown
+* fry the pasta using some [ghee](https://en.wikipedia.org/wiki/Ghee) till it becomes brown
 
 * fill the pot with water till it reaches the pasta's level
 

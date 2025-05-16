@@ -1,6 +1,6 @@
 Shopping 🛒 from the [grocery store](https://en.wikipedia.org/wiki/Grocery_store) upon need and it's better to plan 📝 it weekly as a HUMAN unlike [countryside savage dogs who play politics by storing large amounts of food or anything similar to corrupt a country using their fake money](https://github.com/muhamed-hassan/safe_planet/wiki/mercenaries-of-private%E2%80%90sector). Also be aware about [official holidays](https://en.wikipedia.org/wiki/Public_holiday) to avoid food shortage at your home. Because **WEEK** period is good especially if your fridge is under repairing, and in that unstable case of fridge, you have to cook meats as long as you buy it to avoid it get rot.
 
-**Used text 📝 to search in [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) which you can find in [google search engine 🔍](https://en.wikipedia.org/wiki/Google_Search):** `Grocery stores in manchester`
+**Used text 📝 to search in [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) which you can find in [google search engine 🔍](https://en.wikipedia.org/wiki/Google_Search):** `Grocery stores in <CITY>`
 
 You can use [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) via your cell-phone 📱 or your laptop 💻 to get the below results to choose from:
 

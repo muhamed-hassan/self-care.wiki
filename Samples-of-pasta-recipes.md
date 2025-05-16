@@ -67,7 +67,7 @@ Make sure the cooking-water is get dried well via [evaporation](https://en.wikip
 
 ![98315_henckels-pro-skimmer_210830161425745_pfulodkkzq4n8cb6](https://github.com/user-attachments/assets/4d03b6d8-2cf4-4e7f-b1f4-b6aaec49b4ae)
 
-![O1CN01irVED32B47iQ6MSOG__2185948284_1445x](https://github.com/user-attachments/assets/61176c3f-9ab3-47c5-9e76-ac4a4a1fa17c)
+![vitblecka-plate-white](https://github.com/user-attachments/assets/987e395e-4132-4341-856d-0896e56c0aa3)
 
 ![foernuft-fork-stainless-steel__0714592_pe730133_s5](https://github.com/user-attachments/assets/22e49d5f-e597-49f0-9ed3-faf16a2289f6)
 

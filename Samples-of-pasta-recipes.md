@@ -5,7 +5,7 @@
 * boil the pasta in water till it becomes well cooked, then drain its water via the drainer
 
 * prepare the tomato sauce 🍅 (cook it well on `medium heat level` based on your personal preferences):
-    - raw [tomato](https://en.wikipedia.org/wiki/Tomato) sauce
+    - raw [tomato 🍅](https://en.wikipedia.org/wiki/Tomato) sauce
     - cubes of peeled [garlic](https://en.wikipedia.org/wiki/Garlic)
     - [ghee](https://en.wikipedia.org/wiki/Ghee)
     - [salt](https://en.wikipedia.org/wiki/Salt)

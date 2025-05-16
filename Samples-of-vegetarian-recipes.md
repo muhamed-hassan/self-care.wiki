@@ -8,7 +8,7 @@
   - [ghee](https://en.wikipedia.org/wiki/Ghee)
   - [salt](https://en.wikipedia.org/wiki/Salt)
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
-  - water
+  - fill the water by 75% of the pot that insures covering the zucchini well
 
 * Can be eaten with [rice](https://github.com/muhamed-hassan/self-care/wiki/Sample-of-rice-recipe) or [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread)
 
@@ -45,7 +45,7 @@
   - [ghee](https://en.wikipedia.org/wiki/Ghee)
   - [salt](https://en.wikipedia.org/wiki/Salt)
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
-  - water
+  - fill the water by 75% of the pot that insures covering the okra well
 
 * Finalization:
   - Squeeze some [lemon](https://en.wikipedia.org/wiki/Lemon) or [lime](https://en.wikipedia.org/wiki/Lime_(fruit)) based on your preference
@@ -88,7 +88,7 @@
   - [ghee](https://en.wikipedia.org/wiki/Ghee)
   - [salt](https://en.wikipedia.org/wiki/Salt)
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
-  - water
+  - fill the water by 75% of the pot that insures covering the vegetables well
 
 * Can be eaten with [rice](https://github.com/muhamed-hassan/self-care/wiki/Sample-of-rice-recipe) or [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread)
 
@@ -127,7 +127,7 @@
   - [ghee](https://en.wikipedia.org/wiki/Ghee)
   - [salt](https://en.wikipedia.org/wiki/Salt)
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
-  - water
+  - fill the water by 75% of the pot that insures covering the beans well
 
 * Can be eaten with [rice](https://github.com/muhamed-hassan/self-care/wiki/Sample-of-rice-recipe) or [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread)
 
@@ -164,7 +164,7 @@
   - [ghee](https://en.wikipedia.org/wiki/Ghee)
   - [salt](https://en.wikipedia.org/wiki/Salt)
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
-  - water
+  - fill the water by 75% of the pot that insures covering the beans well
 
 * Can be eaten with [rice](https://github.com/muhamed-hassan/self-care/wiki/Sample-of-rice-recipe) or [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread)
 
@@ -201,7 +201,7 @@
   - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
   - [ghee](https://en.wikipedia.org/wiki/Ghee)
   - [salt](https://en.wikipedia.org/wiki/Salt)
-  - water
+  - fill the water by 75% of the pot that insures covering the lentil well
 
 * Finalization:
   - Squeeze some [lemon](https://en.wikipedia.org/wiki/Lemon) or [lime](https://en.wikipedia.org/wiki/Lime_(fruit)) based on your preference
@@ -231,7 +231,7 @@
   - raw [tomato](https://en.wikipedia.org/wiki/Tomato) sauce 🍅
   - [ghee](https://en.wikipedia.org/wiki/Ghee)
   - [salt](https://en.wikipedia.org/wiki/Salt)
-  - water
+  - fill the water by 75% of the pot that insures covering the lentil well
 
 * Finalization:
   - squeeze some [lemon](https://en.wikipedia.org/wiki/Lemon) or [lime](https://en.wikipedia.org/wiki/Lime_(fruit)) based on your preference
@@ -258,7 +258,7 @@
   - slices of peeled potatoes 🥔
   - [ghee](https://en.wikipedia.org/wiki/Ghee)
   - [salt](https://en.wikipedia.org/wiki/Salt)
-  - water
+  - fill the water by 75% of the pot that insures covering the potatoes well
 
 * Finalization:
   - add some [cumin](https://en.wikipedia.org/wiki/Cumin) to avoid losing its good smell

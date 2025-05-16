@@ -4,7 +4,7 @@
   - slices of zucchini
   - cubes of peeled [onions](https://en.wikipedia.org/wiki/Onion)
   - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
-  - tomato sauce 🍅
+  - raw [tomato](https://en.wikipedia.org/wiki/Tomato) sauce 🍅
   - [ghee](https://en.wikipedia.org/wiki/Ghee)
   - [salt](https://en.wikipedia.org/wiki/Salt)
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
@@ -39,7 +39,7 @@
   - slices of okra
   - cubes of peeled [garlic](https://en.wikipedia.org/wiki/Garlic)
   - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
-  - tomato sauce 🍅
+  - raw [tomato](https://en.wikipedia.org/wiki/Tomato) sauce 🍅
   - [ghee](https://en.wikipedia.org/wiki/Ghee)
   - [salt](https://en.wikipedia.org/wiki/Salt)
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
@@ -80,7 +80,7 @@
   - peeled cubes of carrots
   - cubes of peeled [onions](https://en.wikipedia.org/wiki/Onion)
   - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
-  - tomato sauce 🍅
+  - raw [tomato](https://en.wikipedia.org/wiki/Tomato) sauce 🍅
   - [ghee](https://en.wikipedia.org/wiki/Ghee)
   - [salt](https://en.wikipedia.org/wiki/Salt)
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
@@ -117,7 +117,7 @@
   - slices of green beans
   - cubes of peeled [onions](https://en.wikipedia.org/wiki/Onion)
   - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
-  - tomato sauce 🍅
+  - raw [tomato](https://en.wikipedia.org/wiki/Tomato) sauce 🍅
   - [ghee](https://en.wikipedia.org/wiki/Ghee)
   - [salt](https://en.wikipedia.org/wiki/Salt)
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
@@ -152,7 +152,7 @@
   - washed white beans
   - cubes of peeled [onions](https://en.wikipedia.org/wiki/Onion)
   - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
-  - tomato sauce 🍅
+  - raw [tomato](https://en.wikipedia.org/wiki/Tomato) sauce 🍅
   - [ghee](https://en.wikipedia.org/wiki/Ghee)
   - [salt](https://en.wikipedia.org/wiki/Salt)
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
@@ -218,13 +218,13 @@
   - washed brown lentil
   - cubes of peeled [onions](https://en.wikipedia.org/wiki/Onion)
   - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
-  - tomato sauce 🍅
+  - raw [tomato](https://en.wikipedia.org/wiki/Tomato) sauce 🍅
   - [ghee](https://en.wikipedia.org/wiki/Ghee)
   - [salt](https://en.wikipedia.org/wiki/Salt)
   - water
 
 * Finalization:
-  - Squeeze some [lemon](https://en.wikipedia.org/wiki/Lemon) or [lime](https://en.wikipedia.org/wiki/Lime_(fruit)) based on your preference
+  - squeeze some [lemon](https://en.wikipedia.org/wiki/Lemon) or [lime](https://en.wikipedia.org/wiki/Lime_(fruit)) based on your preference
   - add some [cumin](https://en.wikipedia.org/wiki/Cumin) to avoid losing its good smell
 
 * Can be eaten with [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread)
@@ -254,7 +254,7 @@
   - add some [cumin](https://en.wikipedia.org/wiki/Cumin) to avoid losing its good smell
   - **`OR`**
   - add pre-prepared tomato sauce 🍅 that is mixed on fire 🔥 well using the below ingredients:
-    - raw tomato sauce 🍅
+    - raw [tomato](https://en.wikipedia.org/wiki/Tomato) sauce 🍅
     - cubes of peeled [garlic](https://en.wikipedia.org/wiki/Garlic)
     - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
 
@@ -276,3 +276,26 @@
 
 ![Soup_Spoon](https://github.com/user-attachments/assets/3fcf54c4-94a7-497e-9b49-152a96679a56)
 
+***
+***
+
+# Recipe 9 - [Ingredients (quantity is based on your preference)]:
+
+### Cooking raw cooked [fava beans](https://en.wikipedia.org/wiki/Vicia_faba):
+
+Make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) upon need.
+
+* Tomato sauce preparation (Cook it well on `medium heat level` based on your personal preferences):
+  - cubes of peeled [onions](https://en.wikipedia.org/wiki/Onion) or [garlic](https://en.wikipedia.org/wiki/Garlic)
+  - [ghee](https://en.wikipedia.org/wiki/Ghee)
+  - [salt](https://en.wikipedia.org/wiki/Salt)
+  - cubes of [tomato 🍅](https://en.wikipedia.org/wiki/Tomato)
+  - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
+
+* Add the prepared tomato sauce 🍅 to the raw cooked fava beans, then smash it well.
+
+* Finalization:
+  - squeeze some [lemon](https://en.wikipedia.org/wiki/Lemon) or [lime](https://en.wikipedia.org/wiki/Lime_(fruit)) based on your preference
+  - add some [cumin](https://en.wikipedia.org/wiki/Cumin) to avoid losing its good smell
+
+* It is eaten with [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread)

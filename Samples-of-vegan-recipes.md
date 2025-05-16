@@ -4,7 +4,7 @@ Quantity of ingredients is based on your personal preference.
 
 2. [Okra recipe](https://github.com/muhamed-hassan/self-care/wiki/Okra-recipe)
 
-3. Peas recipe
+3. [Peas recipe](https://github.com/muhamed-hassan/self-care/wiki/Peas-recipe)
 
 4. Green beans recipe
 

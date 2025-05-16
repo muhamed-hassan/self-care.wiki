@@ -21,8 +21,6 @@
 
 ![579756534054](https://github.com/user-attachments/assets/b286b1da-ca43-474f-bd76-ab53f3b1d526)
 
-![Cutting+Board+Best+Pic](https://user-images.githubusercontent.com/17825804/227759219-19b20c88-db36-468b-ac78-28d5b4153f5d.jpg)
-
 ![1077698](https://github.com/user-attachments/assets/511e215c-2612-4ae2-80b7-0287cc1de89d)
 
 ![creamy-baked-potatoes-dairy-2122205-step-03-af93398ec5ba4976ad01e38a00d4c621](https://github.com/user-attachments/assets/2dc41d95-72dc-4518-b4e9-77a8098392e6)

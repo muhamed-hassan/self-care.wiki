@@ -11,7 +11,7 @@
   - fill the water by 75% of the pot that insures covering the zucchini well
 
 * Cook it on `medium heat level` while the pot is covered to increase the [pressure](https://en.wikipedia.org/wiki/Pressure) of the [thermal energy](https://en.wikipedia.org/wiki/Thermal_energy) inside the food, hence it'll be cooked well.
-  - it takes around 1 hour on fire 🔥.
+  - it takes around **1 hour** on fire 🔥.
   - make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) on `high heat level` while the pot is uncovered upon need.
 
 * Can be eaten with [rice](https://github.com/muhamed-hassan/self-care/wiki/Sample-of-rice-recipe) or [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread)
@@ -52,7 +52,7 @@
   - fill the water by 75% of the pot that insures covering the okra well
 
 * Cook it on `medium heat level` while the pot is covered to increase the [pressure](https://en.wikipedia.org/wiki/Pressure) of the [thermal energy](https://en.wikipedia.org/wiki/Thermal_energy) inside the food, hence it'll be cooked well.
-  - it takes around 1 hour on fire 🔥.
+  - it takes around **1 hour** on fire 🔥.
   - make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) on `high heat level` while the pot is uncovered upon need.
 
 * Finalization:
@@ -99,7 +99,7 @@
   - fill the water by 75% of the pot that insures covering the vegetables well
 
 * Cook it on `medium heat level` while the pot is covered to increase the [pressure](https://en.wikipedia.org/wiki/Pressure) of the [thermal energy](https://en.wikipedia.org/wiki/Thermal_energy) inside the food, hence it'll be cooked well.
-  - it takes around 1 hour on fire 🔥.
+  - it takes around **1 hour** on fire 🔥.
   - make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) on `high heat level` while the pot is uncovered upon need.
 
 * Can be eaten with [rice](https://github.com/muhamed-hassan/self-care/wiki/Sample-of-rice-recipe) or [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread)
@@ -142,7 +142,7 @@
   - fill the water by 75% of the pot that insures covering the beans well
 
 * Cook it on `medium heat level` while the pot is covered to increase the [pressure](https://en.wikipedia.org/wiki/Pressure) of the [thermal energy](https://en.wikipedia.org/wiki/Thermal_energy) inside the food, hence it'll be cooked well.
-  - it takes around 1 hour on fire 🔥.
+  - it takes around **1 hour** on fire 🔥.
   - make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) on `high heat level` while the pot is uncovered upon need.
 
 * Can be eaten with [rice](https://github.com/muhamed-hassan/self-care/wiki/Sample-of-rice-recipe) or [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread)
@@ -183,7 +183,7 @@
   - fill the water by 75% of the pot that insures covering the beans well
 
 * Cook it on `medium heat level` while the pot is covered to increase the [pressure](https://en.wikipedia.org/wiki/Pressure) of the [thermal energy](https://en.wikipedia.org/wiki/Thermal_energy) inside the food, hence it'll be cooked well.
-  - it takes around 2 hours on fire 🔥.
+  - it takes around **2 hours** on fire 🔥.
   - make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) on `high heat level` while the pot is uncovered upon need.
 
 * Can be eaten with [rice](https://github.com/muhamed-hassan/self-care/wiki/Sample-of-rice-recipe) or [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread)
@@ -224,20 +224,20 @@
   - fill the water by 75% of the pot that insures covering the lentil well
 
 * Cook it on `medium heat level` while the pot is covered to increase the [pressure](https://en.wikipedia.org/wiki/Pressure) of the [thermal energy](https://en.wikipedia.org/wiki/Thermal_energy) inside the food, hence it'll be cooked well.
-  - it takes around 1 hour on fire 🔥.
+  - it takes around **1 hour** on fire 🔥.
   - make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) on `high heat level` while the pot is uncovered upon need.
 
 * Finalization:
-  - Squeeze some [lemon](https://en.wikipedia.org/wiki/Lemon) or [lime](https://en.wikipedia.org/wiki/Lime_(fruit)) based on your preference
+  - squeeze some [lemon](https://en.wikipedia.org/wiki/Lemon) or [lime](https://en.wikipedia.org/wiki/Lime_(fruit)) based on your preference
   - add some [cumin](https://en.wikipedia.org/wiki/Cumin) to avoid losing its good smell
 
 * Can be eaten with [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread)
 
 ![McK-YellowSplitLentils-375g-FOP](https://github.com/user-attachments/assets/36ce6ca9-3dec-498c-b6f4-8e758048a604)
 
-![71h2CaANdeL _AC_SL1500_](https://github.com/user-attachments/assets/6f891e07-e524-4287-86dd-16bdaed8cc87)
-
 ![sg-11134201-7rdxt-lzpxuqsd12iv8f](https://github.com/user-attachments/assets/16b03921-cdbd-48bd-8e55-3558180d0276)
+
+![71h2CaANdeL _AC_SL1500_](https://github.com/user-attachments/assets/6f891e07-e524-4287-86dd-16bdaed8cc87)
 
 ![ikea-365-bowl-rounded-sides-white__0712934_pe729146_s5](https://github.com/user-attachments/assets/d5b32d58-1e92-4159-af29-3d5487dc6547)
 
@@ -258,7 +258,7 @@
   - fill the water by 75% of the pot that insures covering the lentil well
 
 * Cook it on `medium heat level` while the pot is covered to increase the [pressure](https://en.wikipedia.org/wiki/Pressure) of the [thermal energy](https://en.wikipedia.org/wiki/Thermal_energy) inside the food, hence it'll be cooked well.
-  - it takes around 1 hour on fire 🔥.
+  - it takes around **1 hour** on fire 🔥.
   - make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) on `high heat level` while the pot is uncovered upon need.
 
 * Finalization:
@@ -289,7 +289,7 @@
   - fill the water by 75% of the pot that insures covering the potatoes well
 
 * Cook it on `medium heat level` while the pot is covered to increase the [pressure](https://en.wikipedia.org/wiki/Pressure) of the [thermal energy](https://en.wikipedia.org/wiki/Thermal_energy) inside the food, hence it'll be cooked well.
-  - it takes around 1 hour on fire 🔥.
+  - it takes around **1 hour** on fire 🔥.
   - make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) on `high heat level` while the pot is uncovered upon need.
 
 * Finalization:
@@ -331,8 +331,6 @@
 
 ### Cooking raw cooked [fava beans](https://en.wikipedia.org/wiki/Vicia_faba):
 
-Make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) on `high heat level` while the pot is uncovered upon need.
-
 * Prepare the tomato sauce 🍅:
   - cubes of peeled [onions](https://en.wikipedia.org/wiki/Onion) or [garlic](https://en.wikipedia.org/wiki/Garlic)
   - [ghee](https://en.wikipedia.org/wiki/Ghee)
@@ -341,7 +339,7 @@ Make sure the cooking-water is get dried well via [evaporation](https://en.wikip
   - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
 
 * Cook the tomato sauce 🍅 on `medium heat level` while the pot is covered to increase the [pressure](https://en.wikipedia.org/wiki/Pressure) of the [thermal energy](https://en.wikipedia.org/wiki/Thermal_energy) inside the food, hence it'll be cooked well.
-  - it takes around 1 hour on fire 🔥.
+  - cook it well based on your personal preference.
   - make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) on `high heat level` while the pot is uncovered upon need.
 
 * Add the cooked tomato sauce 🍅 to the raw cooked fava beans, then smash it well.

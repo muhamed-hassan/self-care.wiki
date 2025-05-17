@@ -24,8 +24,7 @@
 
 ![Hd16962f5e96141f48caabbcbc4e4e760L](https://github.com/user-attachments/assets/bc6b69c4-b6fd-44b3-b800-0821196a8a9c)
 
-![indian-garment-karwi-chitrakoot-up-crepe-uniform-saree-distributors-wh1u2x2u67](https://github.com/user-attachments/assets/bb406a54-910e-40ef-805f-
-b1ead1473853)
+![df9ba22f4da3deb1aedd450909ae7be6](https://github.com/user-attachments/assets/a0fbb9da-9cd6-4769-a3d7-8b74b8c161f7)
 
 ![kMJ7eOHOUBcpLkTO5Al5HStiDZPDCYJbHE78Zedo](https://github.com/user-attachments/assets/bf1c5b47-d5d0-4134-a689-b72b28370f66)
 

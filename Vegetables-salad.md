@@ -17,8 +17,6 @@ Salt, and cumin
 
 ![voerda-vegetable-knife-black__0710385_pe727513_s5](https://github.com/user-attachments/assets/600a7c3a-c662-402a-a604-18fd0ce36916)
 
-![308469400_771449633934582_3099246510845128992_n](https://github.com/user-attachments/assets/baadc0bc-4783-426d-9540-1934fd86f4b8)
-
 ![355806870-d1ffaadc-5d66-4d94-a27c-4c9ac8ecb654](https://github.com/user-attachments/assets/d5e43a02-2577-4025-844e-2a968df11d71)
 
 ![cucumber2_1500x](https://github.com/user-attachments/assets/defb05d6-5ebb-4240-bec5-ab3d7c61f3ab)

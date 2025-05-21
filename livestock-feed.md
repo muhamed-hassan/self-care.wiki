@@ -4,6 +4,8 @@
 
 ***
 
+![Smoked-Marinated-Eggplant-Recipe-scaled](https://github.com/user-attachments/assets/696200fd-159d-4e89-806f-2343deb67b97)
+
 ![AN172-Beets-1296x728-Header](https://github.com/user-attachments/assets/69d44b05-d072-44a2-aaf1-d341548a5578)
 
 ![102677817-fresh-artichokes-in-bowl-photo-by-meredith](https://github.com/user-attachments/assets/0f8714b4-45c2-4b33-aed7-7933a034820e)

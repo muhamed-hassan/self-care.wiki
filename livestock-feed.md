@@ -64,7 +64,7 @@
 
 ![81G0h2NbMIL _AC_SL1500_](https://github.com/user-attachments/assets/8141b785-d58c-475d-adca-e0cbaeaaee32)
 
-![front_de 12 full](https://github.com/user-attachments/assets/141f33f1-4726-44b7-978f-fac162fa1950)
+![91MYsu16Q1L](https://github.com/user-attachments/assets/14a2ed1e-7d26-4259-a6b1-2cc63b8d8638)
 
 ![fried-egg-pile](https://github.com/user-attachments/assets/2acc3a83-be6d-4825-94e0-95800db4433a)
 

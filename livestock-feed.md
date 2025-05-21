@@ -50,6 +50,10 @@
 
 ![what-is-celery-5199268-hero-01-cb9c645dfb614f0a8eef5b0c316ce16d](https://github.com/user-attachments/assets/73d0ed06-1b4a-4d1d-8f01-55e3c3449caf)
 
+![bell peppers](https://github.com/user-attachments/assets/68aa15bb-6a89-49e8-b703-2be0ff88884d)
+
+![Stuffed Peppers - NCBA Beef Aug 202431717](https://github.com/user-attachments/assets/93ad9db0-be90-4ee0-8ec0-a9101948aad1)
+
 ![71cs3WsAMYL _AC_UF894,1000_QL80_](https://github.com/user-attachments/assets/abaaa493-22e9-4ece-b103-41759a4c5c0b)
 
 ![front_de 12 full](https://github.com/user-attachments/assets/141f33f1-4726-44b7-978f-fac162fa1950)

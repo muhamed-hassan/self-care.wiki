@@ -62,7 +62,7 @@
 
 ![reuben-cabbage-rolls-scaled-scaled](https://github.com/user-attachments/assets/bda9563c-0b88-4591-ab2d-07259d2e8956)
 
-![71cs3WsAMYL _AC_UF894,1000_QL80_](https://github.com/user-attachments/assets/abaaa493-22e9-4ece-b103-41759a4c5c0b)
+![81G0h2NbMIL _AC_SL1500_](https://github.com/user-attachments/assets/8141b785-d58c-475d-adca-e0cbaeaaee32)
 
 ![front_de 12 full](https://github.com/user-attachments/assets/141f33f1-4726-44b7-978f-fac162fa1950)
 

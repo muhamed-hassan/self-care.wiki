@@ -12,8 +12,6 @@
 
 ![HANDSTITCHVISCO_1_New](https://github.com/user-attachments/assets/132e5eac-3393-4a7a-91f4-1f449ac2e889)
 
-![NILKAMALSLEEPPRODUCT20MAR20246071copy2](https://github.com/user-attachments/assets/48a3dda6-1277-49ce-9e41-2edc9229b7bd)
-
 ***
 
 ![sonesta-feather-and-down-pillow-SON-108-F-S_xlrg](https://github.com/user-attachments/assets/2650394b-f03c-47f2-a365-7815607bbb6c)

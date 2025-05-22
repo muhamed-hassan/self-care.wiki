@@ -6,7 +6,7 @@
 
 ***
 
-* [Room 1](https://github.com/muhamed-hassan/self-care/wiki/Preparation-of-room-1-for-single-person)
+* [Room 1](https://github.com/muhamed-hassan/self-care/wiki/Preparation-of-room-1-for-single-person) [Main bedroom]
 * [Living](https://en.wikipedia.org/wiki/Living_room) 
   - is equipped with:
     - [sofa](https://en.wikipedia.org/wiki/Couch) beside [desktop computer and small printer](https://github.com/muhamed-hassan/self-care/wiki/Computer-desk-sample)

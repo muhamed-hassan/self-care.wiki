@@ -16,11 +16,6 @@
 
 ***
 
-## Bed sheets:
-
-
-***
-
 ![sonesta-feather-and-down-pillow-SON-108-F-S_xlrg](https://github.com/user-attachments/assets/2650394b-f03c-47f2-a365-7815607bbb6c)
 
 ![71iKALDbKqL _AC_SL1500_](https://github.com/user-attachments/assets/2eb05728-7850-43c2-96d0-c81fb5afdafd)

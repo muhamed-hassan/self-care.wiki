@@ -16,15 +16,19 @@
 
 ***
 
-## Recommended number of pillows is 2:
+## Recommended number of pillows is 2 beside its cover:
 
 ![sonesta-feather-and-down-pillow-SON-108-F-S_xlrg](https://github.com/user-attachments/assets/2650394b-f03c-47f2-a365-7815607bbb6c)
 
 ***
 
+## Blanket of size `SINGLE`:
+
 ![71iKALDbKqL _AC_SL1500_](https://github.com/user-attachments/assets/2eb05728-7850-43c2-96d0-c81fb5afdafd)
 
 ![81Ng16ep33L _AC_SL1500_](https://github.com/user-attachments/assets/ca372cfe-7ab9-4e4f-ada3-489ff569fe16)
+
+***
 
 ![snygging-hanger-grey__1179298_pe895903_s5](https://github.com/user-attachments/assets/2e8ce4d2-80b1-4432-a397-7bdf5f40a1ea)
 

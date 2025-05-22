@@ -30,7 +30,11 @@
 
 ***
 
+## Hangers
+
 ![snygging-hanger-grey__1179298_pe895903_s5](https://github.com/user-attachments/assets/2e8ce4d2-80b1-4432-a397-7bdf5f40a1ea)
+
+***
 
 ![51yuxF6j3BS _AC_SL1500_](https://github.com/user-attachments/assets/211dd359-3f94-4635-aad1-5de40e1d59af)
 

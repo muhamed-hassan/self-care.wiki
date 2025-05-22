@@ -36,8 +36,18 @@
 
 ***
 
+## 
+
 ![51yuxF6j3BS _AC_SL1500_](https://github.com/user-attachments/assets/211dd359-3f94-4635-aad1-5de40e1d59af)
 
 ![5152LeTMAPL _AC_SL1500_](https://github.com/user-attachments/assets/32dae117-4a22-421e-a77f-ade6af26c94f)
 
+***
+
+## [Cupboard:](https://en.wikipedia.org/wiki/Cupboard)
+
 ![vilhatten-wardrobe-with-2-doors-and-2-drawers-oak-effect__1163149_pe890130_s5](https://github.com/user-attachments/assets/d92766f3-1945-4c7a-b806-f6e85e4c9d25)
+
+***
+
+## [Alarm clock ⏰:](https://en.wikipedia.org/wiki/Alarm_clock)

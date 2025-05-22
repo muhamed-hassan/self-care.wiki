@@ -6,10 +6,7 @@
 
 ***
 
-* Room 1
-  - [Bed 🛏](https://en.wikipedia.org/wiki/Bed) and [cupboard](https://en.wikipedia.org/wiki/Cupboard)
-    - [room preparation](https://github.com/muhamed-hassan/self-care/wiki/Preparation-of-room-1-for-single-person)
-  - [Alarm clock ⏰](https://en.wikipedia.org/wiki/Alarm_clock)
+* [Room 1](https://github.com/muhamed-hassan/self-care/wiki/Preparation-of-room-1-for-single-person)
 * [Living](https://en.wikipedia.org/wiki/Living_room) 
   - is equipped with:
     - [sofa](https://en.wikipedia.org/wiki/Couch) beside [desktop computer and small printer](https://github.com/muhamed-hassan/self-care/wiki/Computer-desk-sample)

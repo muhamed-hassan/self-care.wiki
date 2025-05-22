@@ -50,6 +50,14 @@
 
 ***
 
+## Bedside cabinet:
+
+![71YHNuTEvDL](https://github.com/user-attachments/assets/e1564364-5379-49a8-9b5c-6bc2fffca415)
+
+![brimnes-bedside-table-white__1326566_pe944283_s5](https://github.com/user-attachments/assets/7c53f41b-ff88-47f6-8aba-b0ddcf179f45)
+
+***
+
 ## Electric [alarm clock ⏰:](https://en.wikipedia.org/wiki/Alarm_clock)
 
 ![51VypMshkwL _AC_SL1000_](https://github.com/user-attachments/assets/e65215a6-b0ea-459f-a9e8-6fd991b3937b)

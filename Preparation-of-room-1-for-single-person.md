@@ -1,6 +1,6 @@
 # [Bed 🛏](https://en.wikipedia.org/wiki/Bed)
 
-## Recommended [bed size](https://en.wikipedia.org/wiki/Bed_size) is `SINGLE`
+## Recommended [bed size](https://en.wikipedia.org/wiki/Bed_size), bed mattress, bed sheet is `SINGLE`
 
 ![6360e60b690fec2b4e162fd3-hyprest-floral-bed-sheets-king-size-16](https://github.com/user-attachments/assets/1ad3e10f-9031-4a2d-b1f2-882cd0df15b4)
 

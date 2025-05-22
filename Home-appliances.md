@@ -6,7 +6,7 @@
 
 ***
 
-* [Room 1](https://github.com/muhamed-hassan/self-care/wiki/Preparation-of-room-1-for-couples) [Personal room ([wife](https://en.wikipedia.org/wiki/Female) ♀️ and [husband](https://en.wikipedia.org/wiki/Male) ♂️)]
+* [Room 1](https://github.com/muhamed-hassan/self-care/wiki/Preparation-of-room-1-for-couples) [Bedroom ([wife](https://en.wikipedia.org/wiki/Female) ♀️ and [husband](https://en.wikipedia.org/wiki/Male) ♂️)]
 * Room 2
   - is empty and get equipped upon need AKA having kids 👶
 * Room 3

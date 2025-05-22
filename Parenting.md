@@ -25,6 +25,8 @@
 
 * The recommended period ⏱ between each kid is **5 years**, so each kid can take a reasonable amount ⌛ of [care](https://github.com/muhamed-hassan/self-care/wiki/kids-care)
   - Always teach the elder kid supporting the parents in helping the younger ones
+  - Recommended max number of kids is **2**
+    - Each kid shall have its own room equipped with bed, bedside cabinet, cupboard, office table, office chair and personal desktop computer.
 
 * [Notice during pregnancy 🤰 for following up purposes](https://github.com/muhamed-hassan/self-care/wiki/Notice-during-pregnancy-for-following-up-purposes).
 

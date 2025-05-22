@@ -1,6 +1,6 @@
 # [Bed 🛏](https://en.wikipedia.org/wiki/Bed)
 
-## Recommended [bed size](https://en.wikipedia.org/wiki/Bed_size), bed mattress, bed sheet is `SINGLE`
+## Recommended [bed size](https://en.wikipedia.org/wiki/Bed_size), bed mattress, bed sheet is `SINGLE`:
 
 ![grodtag-duvet-cover-and-pillowcase-white-floral-patterned__0936708_pe793336_s5](https://github.com/user-attachments/assets/801b298f-5265-46aa-87a1-ad7c786f0f0b)
 
@@ -30,7 +30,7 @@
 
 ***
 
-## Hangers
+## Hangers:
 
 ![snygging-hanger-grey__1179298_pe895903_s5](https://github.com/user-attachments/assets/2e8ce4d2-80b1-4432-a397-7bdf5f40a1ea)
 

@@ -9,6 +9,12 @@ Be a good person ✅ by having **`Saint Mary ✝ (Mariam in Arabic)`** a good ex
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 72 ) They have certainly disbelieved who say, "Allah is the Messiah, the son of Mary" while the Messiah has said, "O Children of Israel, worship Allah, my Lord and your Lord." Indeed, he who associates others with Allah - Allah has forbidden him Paradise, and his refuge is the Fire. And there are not for the wrongdoers any helpers. ( 73 ) They have certainly disbelieved who say, "Allah is the third of three." And there is no god except one God. And if they do not desist from what they are saying, there will surely afflict the disbelievers among them a painful punishment. ( 74 ) So will they not repent to Allah and seek His forgiveness? And Allah is Forgiving and Merciful. ( 75 ) The Messiah, son of Mary, was not but a messenger; [other] messengers have passed on before him. And his mother was a supporter of truth. They both used to eat food. Look how We make clear to them the signs; then look how they are deluded. ( 76 ) Say, "Do you worship besides Allah that which holds for you no [power of] harm or benefit while it is Allah who is the Hearing, the Knowing?"` [Sura Al-Maaida - Aya 72 to Aya 76]
 
 ***
+
+> Source as a Reference [We don't memorize it mate 😇] from Quran: `( 156 ) And [We cursed them] for their disbelief and their saying against Mary a great slander, ( 157 ) And [for] their saying, "Indeed, we have killed the Messiah, Jesus, the son of Mary, the messenger of Allah." And they did not kill him, nor did they crucify him; but [another] was made to resemble him to them. And indeed, those who differ over it are in doubt about it. They have no knowledge of it except the following of assumption. And they did not kill him, for certain.` [Sura An-Nisaa - Aya 156 to Aya 157]
+
+![ex3gdkweqihcXX1](https://github.com/user-attachments/assets/6b436570-1488-4c43-a1ef-7ca0a0cf0255)
+
+***
 ***
 
 ![613Sy3CAHgL _AC_SL1500_](https://github.com/user-attachments/assets/1b4d948e-cd40-47a8-ae35-df5c6a78eb3b)

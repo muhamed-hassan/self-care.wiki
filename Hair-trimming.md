@@ -1,3 +1,7 @@
+Be aware from this [shit ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://github.com/muhamed-hassan/self-care/wiki/Countryside-hair-trimming)
+
+***
+
 # [Hairstyle:](https://en.wikipedia.org/wiki/Hairstyle)
 
 * [Trim your own hair](https://www.wikihow.life/Trim-Your-Own-Hair)

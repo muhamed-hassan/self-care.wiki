@@ -6,7 +6,7 @@ Buy your own clothes via [cash 💶](https://en.wikipedia.org/wiki/Cash) or [ban
 
 **Not ❌ ⛔ 🚫 🛡 ⚠ 🔥 🚨** the _clothes of [whores](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-fagots) or [gays](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-fake-women) as tight and torn ones and too wide clothes that makes you feel [humiliated](https://en.wikipedia.org/wiki/Humiliation) and uncomfortable_ 🤢 🤡 💩 🐷 ☠ because it belongs to [uneducated peoples](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents).
 
-Also select **suitable colors** not the `repulsive colors ❌` of countryside savage dogs to avoid embarrassing yourself. As choosing `red clothes ❌` for examples for your entire body or `inconsistent colors of clowns ❌`.
+Also select **suitable colors** not the `repulsive colors ❌` of countryside savage dogs to avoid embarrassing yourself. As choosing `red clothes ❌` for examples for your entire body or [`inconsistent colors of clowns ❌`](https://github.com/muhamed-hassan/self-care/wiki/Countryside-bad-choices).
 
 **Fitting room 🚪** for outer ones AKA clothes. 
 

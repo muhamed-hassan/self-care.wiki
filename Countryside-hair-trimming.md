@@ -18,3 +18,6 @@
 
 ![15-top-knot](https://github.com/user-attachments/assets/0d2e74f8-26b0-43e2-a015-14210567cfec)
 
+![mens_barbershop_Taper_Fade_comb_over](https://github.com/user-attachments/assets/ab9c4f32-cf03-4fe0-a74e-01e4ac94b19a)
+
+![The-Soft-Transition-Burst-Fade-Haircut-with-Elegance-895x1024](https://github.com/user-attachments/assets/9885af69-2dd6-4253-b658-12f448888708)

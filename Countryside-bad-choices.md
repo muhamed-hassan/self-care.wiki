@@ -34,3 +34,10 @@
 
 ![VF-0182-GREN_1_c3d42e5c-8006-49b8-aada-e7ab631cc019](https://github.com/user-attachments/assets/8fec9859-1ff6-4e3a-afee-c7e98a2fe2fd)
 
+![Banner_0000s_0001_Lucca-Vudor-17](https://github.com/user-attachments/assets/f2aa8985-45b5-4a12-aeb4-640e5d4aaf1f)
+
+![best-summer-shoes-for-women-scaled](https://github.com/user-attachments/assets/066f7176-b754-4b06-b00f-1f472c2d97ef)
+
+![WhatsAppImage2023-07-19at8 36 31AM_10](https://github.com/user-attachments/assets/9f953fd8-a08c-4e7d-92a1-496e8fc9e774)
+
+![ss9](https://github.com/user-attachments/assets/aa163dd6-ae43-4c48-9875-ccdcddfd64cc)

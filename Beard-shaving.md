@@ -1,3 +1,7 @@
+# Be aware from this [shit ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://github.com/muhamed-hassan/self-care/wiki/Countryside-beard-shaving)
+
+***
+
 # There are various ways to pick up from as below:
 
 ## [Manual one](https://en.wikipedia.org/wiki/Safety_razor): `washable tool that can be used multiple times`

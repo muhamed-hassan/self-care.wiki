@@ -67,6 +67,8 @@ Be a good person ✅ by having **`Saint Mary ✝ (Mariam in Arabic)`** a good ex
 
 # Sample of a clean head-cover (Veil): 
 
+## Be aware from this [shit ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://github.com/muhamed-hassan/self-care/wiki/Countryside-head-covers)
+
 ![71BLBs4zZYL _AC_SX569_](https://github.com/user-attachments/assets/f479f85a-cf13-4fa8-b037-b2a08b2d33f9)
 
 ![71PtkzBFonL _AC_SX569_](https://github.com/user-attachments/assets/153ac3e3-f83e-467f-891f-a7f5d7955de4)

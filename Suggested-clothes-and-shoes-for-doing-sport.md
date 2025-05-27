@@ -6,11 +6,11 @@
 
 ## Cotton t-shirts
 
+![Regular_fit_Basic_tee-T-shirts-1010113-1073_Dark_Grey_Melange](https://github.com/user-attachments/assets/9f5a4703-1494-4481-94e0-18794ea1ac8f)
+
 ![330010301000_CF](https://user-images.githubusercontent.com/17825804/216810886-3a9465f2-da84-4eb4-8e6b-2beddf1327d4.jpg)
 
 ![indigo-blue-cotton-tshirt](https://github.com/user-attachments/assets/01636b70-ff57-4afc-96dd-0263dcd90645)
-
-![Regular_fit_Basic_tee-T-shirts-1010113-1073_Dark_Grey_Melange](https://github.com/user-attachments/assets/9f5a4703-1494-4481-94e0-18794ea1ac8f)
 
 ![s-l1200](https://github.com/user-attachments/assets/def5dc40-6018-463e-9325-0451b7fd122f)
 
@@ -20,7 +20,7 @@
 
 ## Long sleeve t-shirts:
 
-![365368987-c519b893-1c12-4aec-9e98-a1ed6d409e82](https://github.com/user-attachments/assets/5546701a-8969-4b97-9962-b6ab194cf300)
+![819-LightBlue-5-G2400LightBlueFlatFront3-1200W](https://github.com/user-attachments/assets/5e756fa0-4221-4083-8df9-37c77988ce2a)
 
 ## Hooded sweatshirts:
 

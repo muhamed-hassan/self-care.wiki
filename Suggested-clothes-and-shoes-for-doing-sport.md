@@ -4,21 +4,17 @@
 
 # During warm weather:
 
-## Cotton t-shirts
+## Cotton t-shirt:
 
 ![Regular_fit_Basic_tee-T-shirts-1010113-1073_Dark_Grey_Melange](https://github.com/user-attachments/assets/9f5a4703-1494-4481-94e0-18794ea1ac8f)
 
-![330010301000_CF](https://user-images.githubusercontent.com/17825804/216810886-3a9465f2-da84-4eb4-8e6b-2beddf1327d4.jpg)
-
-![indigo-blue-cotton-tshirt](https://github.com/user-attachments/assets/01636b70-ff57-4afc-96dd-0263dcd90645)
-
-![s-l1200](https://github.com/user-attachments/assets/def5dc40-6018-463e-9325-0451b7fd122f)
+![JC9575_01_laydown](https://github.com/user-attachments/assets/7920438c-031c-4947-a32b-09a8410dc3e9)
 
 ***
 
 # During cold weather:
 
-## Long sleeve t-shirts:
+## Long sleeve t-shirt:
 
 ![819-LightBlue-5-G2400LightBlueFlatFront3-1200W](https://github.com/user-attachments/assets/5e756fa0-4221-4083-8df9-37c77988ce2a)
 
@@ -30,7 +26,7 @@
 
 ![Trefoil_Essentials_Full-Zip_Hoodie_Black_IW5791_01_laydown](https://github.com/user-attachments/assets/706059b1-ef88-4145-978b-4614ba08d87c)
 
-![s-l1200](https://github.com/user-attachments/assets/def5dc40-6018-463e-9325-0451b7fd122f)
+![JC9575_01_laydown](https://github.com/user-attachments/assets/7920438c-031c-4947-a32b-09a8410dc3e9)
 
 ***
 

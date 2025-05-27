@@ -3,6 +3,8 @@
 ***
 ***
 
+# Cold weather:
+
 ![71OC8Xp+HLL _AC_SX466_](https://github.com/user-attachments/assets/83380fd6-694e-4ff3-8746-90ce5365270f)
 
 ![61c5Ic-AbIL _AC_SX569_](https://github.com/user-attachments/assets/91f7574f-e4db-4c0d-84e6-76bb2d04ca1d)
@@ -23,45 +25,41 @@
 
 ![813XLNgnCiL _AC_SX425_](https://github.com/user-attachments/assets/97e651b6-6c45-4cc4-832d-dcf57c5520c0)
 
+![jackjones-jjimarkjjoriginalsbd304-blue](https://github.com/user-attachments/assets/f22ef8fa-7a38-4c5e-94ad-d562836f1895)
+
+![74878_60900_42-4_1600x2500](https://github.com/user-attachments/assets/207be09d-9e29-4d0e-a5f3-72689eb4cc8c)
+
+![74878_60900_44-4_1600x2500](https://github.com/user-attachments/assets/faa4c14b-684d-4f6c-98b1-e98246ca72b0)
+
 ***
+
+# Warm weather:
 
 ![71eB8mpAJzL _AC_SX466_](https://github.com/user-attachments/assets/81102b42-eee6-4d1c-9b32-c03a01ba40d9)
 
 ![81LQKqWP-SL _AC_SX466_](https://github.com/user-attachments/assets/99c6bc08-9e5e-40c9-bd04-21b9308a4d99)
 
 ![8173Udo-b-L _AC_SX466_](https://github.com/user-attachments/assets/c3181c8a-083c-4961-bc0a-93c83090e748)
+
+![s7-1266707_lifestyle](https://github.com/muhamed-hassan/self-care/assets/17825804/9f233fdb-0082-4bcb-8584-e6798734f982)
+
+![l_20251-s51973z8-sp7_u](https://github.com/user-attachments/assets/770f346e-58b8-430e-ad3c-7d250d569095)
+
+![jackjones-jjimarkjjoriginalsbd304-blue](https://github.com/user-attachments/assets/f22ef8fa-7a38-4c5e-94ad-d562836f1895)
+
+![74878_60900_42-4_1600x2500](https://github.com/user-attachments/assets/207be09d-9e29-4d0e-a5f3-72689eb4cc8c)
+
+![74878_60900_44-4_1600x2500](https://github.com/user-attachments/assets/faa4c14b-684d-4f6c-98b1-e98246ca72b0)
+
+![s7-1277790_lifestyle](https://github.com/muhamed-hassan/self-care/assets/17825804/3ae012e0-f991-4690-aee5-920c8358e830)
 
 ![30104803-1_sized_dbdf3922-cb14-456c-9f0f-7463d7e70b0b](https://github.com/user-attachments/assets/f9bbae2b-220c-4a0d-89b9-5c3b02a90820)
 
 ![30500504-6_sized_fba8bb26-4b3a-4a75-82fd-d6d19d73e8ea](https://github.com/user-attachments/assets/48a1f98f-4528-40df-8563-589c7ffaabfb)
 
-![boston-black-7818d](https://github.com/user-attachments/assets/d29e5828-8229-4d76-8e65-f74d68660a71)
-
-![boston-silver](https://github.com/user-attachments/assets/5b0e1e12-9993-4817-953f-3da639b21144)
-
-![boston-charcoal-7818c](https://github.com/user-attachments/assets/c4e0dfa3-0697-4408-af5f-cb18079d2b3a)
-
 ***
 
-![71eB8mpAJzL _AC_SX466_](https://github.com/user-attachments/assets/81102b42-eee6-4d1c-9b32-c03a01ba40d9)
-
-![81LQKqWP-SL _AC_SX466_](https://github.com/user-attachments/assets/99c6bc08-9e5e-40c9-bd04-21b9308a4d99)
-
-![8173Udo-b-L _AC_SX466_](https://github.com/user-attachments/assets/c3181c8a-083c-4961-bc0a-93c83090e748)
-
-![817021-9762286](https://user-images.githubusercontent.com/17825804/220279543-6254adbf-ec53-4ecd-ad42-76e6e334fc33.jpg)
-
-![new-3-10](https://user-images.githubusercontent.com/17825804/220279582-fe368785-f521-4e99-9b5a-bb68ce80d994.jpg)
-
-***
-
-![s7-1266707_lifestyle](https://github.com/muhamed-hassan/self-care/assets/17825804/9f233fdb-0082-4bcb-8584-e6798734f982)
-
-![s7-1277790_lifestyle](https://github.com/muhamed-hassan/self-care/assets/17825804/3ae012e0-f991-4690-aee5-920c8358e830)
-
-***
-
-### Cotton ones are the best:
+# Underwear (cotton ones):
 
 ![81j0TuzLt4L _AC_SX569_](https://github.com/user-attachments/assets/340d8049-13d8-4f79-bdad-1e32fae930db)
 
@@ -102,14 +100,12 @@
 ***
 ***
 
-# Extra clothes during too cold weather:
+# Extra clothes and umbrella during too cold weather:
 
 ![71IceAORxzL _AC_SX569_men](https://github.com/user-attachments/assets/87087f8e-4fbd-4246-8a35-3ea6f30a290d)
 
 ![71KFMwSkI2L _AC_SX522_](https://github.com/user-attachments/assets/0a7dc017-8b97-4c43-a9f8-384f89b08248)
 
 ![81otZKVjlUL _AC_SX522_](https://github.com/user-attachments/assets/6930ee35-8e1f-4738-be24-710e1faa01b7)
-
-***
 
 ![815QDVMuY2L _AC_SX569_](https://github.com/user-attachments/assets/034d51ba-64f4-42ef-832d-5f7dd06bddaa)

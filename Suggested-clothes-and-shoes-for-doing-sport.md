@@ -8,6 +8,8 @@
 
 ![Regular_fit_Basic_tee-T-shirts-1010113-1073_Dark_Grey_Melange](https://github.com/user-attachments/assets/9f5a4703-1494-4481-94e0-18794ea1ac8f)
 
+## Cotton sporting sweatpants:
+
 ![JC9575_01_laydown](https://github.com/user-attachments/assets/7920438c-031c-4947-a32b-09a8410dc3e9)
 
 ***
@@ -25,6 +27,8 @@
 ![Future_Icons_3-Stripes_Hoodie_Black_JD4838_01_laydown](https://github.com/user-attachments/assets/cf7da8ac-f9ba-47bf-b959-aa6589a7e1a5)
 
 ![Trefoil_Essentials_Full-Zip_Hoodie_Black_IW5791_01_laydown](https://github.com/user-attachments/assets/706059b1-ef88-4145-978b-4614ba08d87c)
+
+## Cotton sporting sweatpants:
 
 ![JC9575_01_laydown](https://github.com/user-attachments/assets/7920438c-031c-4947-a32b-09a8410dc3e9)
 

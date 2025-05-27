@@ -17,7 +17,7 @@ Be a good person ✅ by having **`Saint Mary ✝ (Mariam in Arabic)`** a good ex
 ***
 ***
 
-![613Sy3CAHgL _AC_SL1500_](https://github.com/user-attachments/assets/1b4d948e-cd40-47a8-ae35-df5c6a78eb3b)
+![9860e7214d504d5995d1b7f90497166c](https://github.com/user-attachments/assets/b870ddd2-5798-4760-b7df-c22d0801f2ac)
 
 ![622c0469c476449f9d765211f7bfb42a](https://github.com/user-attachments/assets/cb5c5a6e-cb3a-44a9-b2bf-835f625d158b)
 

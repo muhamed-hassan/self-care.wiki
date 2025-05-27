@@ -25,6 +25,8 @@ To know yourself well, it's not a shame to read. Check this guide about [puberty
 
 ![71NmDSGbgBL _AC_UF1000,1000_QL80_](https://github.com/user-attachments/assets/d85d7078-748a-43d7-8afa-0d99ec42e4d3)
 
+![4x3_CT___GROUP](https://github.com/user-attachments/assets/8852f53e-d586-4e8b-a888-5271fb7edcdc)
+
 ![nose%20makeup](https://user-images.githubusercontent.com/17825804/221348360-fd93fed4-3b76-426d-90b0-1c7ecd2e1123.png)
 
 ![5d023894250000ae13e3fd06](https://github.com/user-attachments/assets/8ceef852-8e3d-46b2-91cf-a1c55278df8c)

@@ -45,3 +45,8 @@ Note that all appointments shall take place during the 2 days of the weekend.
 * your age in the form of your date of birth.
 * your education whether you're a university graduate or a vocational education graduate.
 * your profession name ONLY without exposing the privacy 🛡 of your work.
+
+***
+***
+
+![freedom_by_88grzes_dbqcqcp-414w-2x](https://github.com/user-attachments/assets/43d93b0f-b408-4453-8398-33b62fe1fa86)

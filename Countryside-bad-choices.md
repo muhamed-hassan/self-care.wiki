@@ -2,6 +2,10 @@
 
 ![Ruby-Radiance-Red-Satin-Mini-Dress-1_e8a6ec03-89d2-4b73-9092-12e20adac71a](https://github.com/user-attachments/assets/b8c29672-3a8e-4e66-972a-b5e53e1dfcf9)
 
+![458187938_1212081989835702_2392170511662067488_n-edited](https://github.com/user-attachments/assets/425f5a69-4245-4975-8b8a-2f967a0da23c)
+
+![image10_55da9254-29d2-4bb1-b0f1-72cf9a6c5ead](https://github.com/user-attachments/assets/66859e71-dba3-48f0-925d-ab2ecdbe5a08)
+
 ![097B8E39-DB6E-43EE-8B10-E5140F29D37E](https://github.com/user-attachments/assets/098a9c04-d439-4056-ab79-f27b0bddc5ae)
 
 ![20171025-GQ-Style-Upgrades-AW_1139-02](https://github.com/user-attachments/assets/daf0d5e0-e299-41ea-b455-80f94c6b7b7b)

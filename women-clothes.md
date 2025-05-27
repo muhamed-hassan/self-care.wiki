@@ -17,6 +17,8 @@ Be a good person ✅ by having **`Saint Mary ✝ (Mariam in Arabic)`** a good ex
 ***
 ***
 
+# Cold weather:
+
 ![9860e7214d504d5995d1b7f90497166c](https://github.com/user-attachments/assets/b870ddd2-5798-4760-b7df-c22d0801f2ac)
 
 ![622c0469c476449f9d765211f7bfb42a](https://github.com/user-attachments/assets/cb5c5a6e-cb3a-44a9-b2bf-835f625d158b)
@@ -31,9 +33,15 @@ Be a good person ✅ by having **`Saint Mary ✝ (Mariam in Arabic)`** a good ex
 
 ![ed11f0f454dd2337bf941dbf05223d5eb317ebee](https://github.com/user-attachments/assets/410e899a-2c2a-4fa4-803f-c4ea20cc95d2)
 
+![2127215](https://github.com/user-attachments/assets/1ed65472-9e85-4f80-8c0a-c36b81026994)
+
+![77002543_TM_B](https://github.com/user-attachments/assets/d7c3fe03-111e-49e5-98ea-8f0afc1306a5)
+
 ***
 
-# It's `better` to put the shirt outside your jeans:
+# Warm weather:
+
+## It's `better` to put the shirt outside your jeans:
 
 ![23005ac69218733c3c92a5e9df19f11faa1c908d](https://github.com/user-attachments/assets/201e48c7-65ad-4c5d-bdd8-a0a0805d437a)
 
@@ -79,7 +87,7 @@ Be a good person ✅ by having **`Saint Mary ✝ (Mariam in Arabic)`** a good ex
 
 ***
 
-### Cotton ones are the best:
+# Underwear (cotton ones):
 
 ![71UWCyXrMlL _AC_SX569_](https://github.com/user-attachments/assets/d7ef8154-36db-4322-a29e-804e46e30964)
 
@@ -116,14 +124,12 @@ Be a good person ✅ by having **`Saint Mary ✝ (Mariam in Arabic)`** a good ex
 ***
 ***
 
-# Extra clothes during too cold weather:
+# Extra clothes and umbrella during too cold weather:
 
 ![81lDj4IShFL _AC_SX569_women](https://github.com/user-attachments/assets/b5ccde0d-c8d2-43ad-85a6-1d8d1824fe8f)
 
 ![81otZKVjlUL _AC_SX522_](https://github.com/user-attachments/assets/8ad23a61-dc52-4ad9-b95d-6f5c2bdbbd1a)
 
 ![71KFMwSkI2L _AC_SX522_](https://github.com/user-attachments/assets/f2ca1012-347f-46dc-bda1-3e00c5ea7f81)
-
-***
 
 ![815QDVMuY2L _AC_SX569_](https://github.com/user-attachments/assets/034d51ba-64f4-42ef-832d-5f7dd06bddaa)

@@ -49,8 +49,6 @@
 
 ![s7-1277790_lifestyle](https://github.com/muhamed-hassan/self-care/assets/17825804/3ae012e0-f991-4690-aee5-920c8358e830)
 
-![30104803-1_sized_dbdf3922-cb14-456c-9f0f-7463d7e70b0b](https://github.com/user-attachments/assets/f9bbae2b-220c-4a0d-89b9-5c3b02a90820)
-
 ![30500504-6_sized_fba8bb26-4b3a-4a75-82fd-d6d19d73e8ea](https://github.com/user-attachments/assets/48a1f98f-4528-40df-8563-589c7ffaabfb)
 
 ***

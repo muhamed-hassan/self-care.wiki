@@ -31,11 +31,11 @@
 
 # Warm weather:
 
-![71eB8mpAJzL _AC_SX466_](https://github.com/user-attachments/assets/81102b42-eee6-4d1c-9b32-c03a01ba40d9)
+![42638_GRMU_2048x](https://github.com/user-attachments/assets/bae25bee-278b-48bc-ae84-65542a392c8a)
 
-![81LQKqWP-SL _AC_SX466_](https://github.com/user-attachments/assets/99c6bc08-9e5e-40c9-bd04-21b9308a4d99)
+![1045079_37259_7](https://github.com/user-attachments/assets/071b094f-acef-44a0-a7d2-82bcf8f91d33)
 
-![8173Udo-b-L _AC_SX466_](https://github.com/user-attachments/assets/c3181c8a-083c-4961-bc0a-93c83090e748)
+![webpxxx](https://github.com/user-attachments/assets/6562498e-71d0-4110-b125-d1ba279cc32d)
 
 ![s7-1266707_lifestyle](https://github.com/muhamed-hassan/self-care/assets/17825804/9f233fdb-0082-4bcb-8584-e6798734f982)
 

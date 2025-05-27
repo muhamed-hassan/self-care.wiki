@@ -9,26 +9,26 @@ Note that all appointments shall take place during the 2 days of the weekend.
   - The mother and her daughter shall listen ONLY to him carefully during his self introduction.
 
 * The father shall call him back to let him know about her daughter's decision after consulting her mother.
-  - If the daughter is ok with him, then the father shall schedule another appointment with him to bring his parents as well.
+  - If the daughter is ok ✅ with him, then the father shall schedule another appointment with him to bring his parents as well.
 
 * **SECOND MEETING:** The father will let you speak with his daughter in the living room as they sit publicly.
   - They shall introduce themselves to each other.
 
 * The father shall call him back to let him know about her daughter's decision after consulting her mother.
-  - If the daughter is ok with him, then the father shall schedule another appointment with him to visit his prepared apartment as a family, to let his daughter check the apartment to see if everything is ok with her or she shall ask him to bring something else after a proper justification.
+  - If the daughter is ok ✅ with him, then the father shall schedule another appointment with him to visit his prepared apartment as a family, to let his daughter check the apartment to see if everything is ok ✅ with her or she shall ask him to bring something else after a proper justification.
 
 * The father shall call him back to let him know about her daughter's decision after consulting her mother.
-  - If the daughter is ok with him, then the father shall schedule another appointment with him to write the marriage document.
+  - If the daughter is ok ✅ with him, then the father shall schedule another appointment with him to write the marriage document.
 
 * **THIRD MEETING:** Writing the marriage document in the presence of the 2 families.
-  - The bride will go to the apartment of marriage with her clothes ONLY, when her father is done from the procedures of the marriage document, then give it to her groom.
+  - The bride will go to the apartment of marriage with her clothes ONLY, when her father is done ✅ from the procedures of the marriage document, then give it to her groom.
 
 * The 2 families have to spread the marriage along with their relatives for future internal networking purposes.
 
 ***
 ***
 
-# Self introduction for the male:
+# Self introduction for the male ♂️:
 
 ### Speak about those points:
 
@@ -37,7 +37,7 @@ Note that all appointments shall take place during the 2 days of the weekend.
 * your profession name ONLY without exposing the privacy of your work.
 * the apartment you had bought from the government and had prepared it for marriage as its location, ..., etc.
 
-# Self introduction for the female:
+# Self introduction for the female ♀️:
 
 ### Speak about those points:
 

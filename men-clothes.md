@@ -5,7 +5,9 @@
 
 # Cold weather:
 
-![71OC8Xp+HLL _AC_SX466_](https://github.com/user-attachments/assets/83380fd6-694e-4ff3-8746-90ce5365270f)
+![Dustin-mens-softshell-Seneca-Rock-A](https://github.com/user-attachments/assets/6d30fed8-e996-4249-94d6-8ca36b588bea)
+
+![RM2433_265_1](https://github.com/user-attachments/assets/650e13a1-0b07-4aa7-91d4-636645715fa6)
 
 ![61c5Ic-AbIL _AC_SX569_](https://github.com/user-attachments/assets/91f7574f-e4db-4c0d-84e6-76bb2d04ca1d)
 

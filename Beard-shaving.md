@@ -1,4 +1,4 @@
-# Be aware from this [shit ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://github.com/muhamed-hassan/self-care/wiki/Countryside-beard-shaving)
+# Take care from this [shit ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://github.com/muhamed-hassan/self-care/wiki/Countryside-beard-shaving)
 
 ***
 

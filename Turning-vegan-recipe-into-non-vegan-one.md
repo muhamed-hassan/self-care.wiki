@@ -1,4 +1,4 @@
-* Boil the pieces of meat or the poultry first 🍖 🍗 🥩 🐄 🐑 🐓 🦆 on `high heat level` for **exactly 1 hour** while the pot is covered 
+* Boil the pieces of meat or the poultry first 🍖 🍗 🥩 🐄 🐑 🐓 🦆 on `high heat level` for **1 hour** while the pot is covered 
   - fill the pot by 75% of hot water
 
 * Re-fill the pot till it reaches 75% of hot water after passing the 1st hour of cooking the meat or poultry

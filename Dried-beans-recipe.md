@@ -37,6 +37,12 @@
 
 ***
 
+# White cowpea vigna beans:
+
+![Black-Eyed-Peas_Edited-scaled](https://github.com/user-attachments/assets/c5f92149-6f09-4d69-9e3a-0803a22416f6)
+
+***
+
 # Cooking tools:
 
 ![98315_henckels-pro-skimmer_210830161425745_pfulodkkzq4n8cb6](https://github.com/user-attachments/assets/4d03b6d8-2cf4-4e7f-b1f4-b6aaec49b4ae)

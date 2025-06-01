@@ -37,7 +37,7 @@
 
 ***
 
-# White cowpea vigna beans:
+# Raw white cowpea vigna beans:
 
 ![Black-Eyed-Peas_Edited-scaled](https://github.com/user-attachments/assets/c5f92149-6f09-4d69-9e3a-0803a22416f6)
 

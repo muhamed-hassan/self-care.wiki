@@ -77,7 +77,9 @@ You do not have to go to [summer resorts ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 �
 
 ***
 
-# Guideline of [marriage interview process](https://github.com/muhamed-hassan/self-care/wiki/Marriage-interview-process)
+# Guideline of [marriage interview process ✅](https://github.com/muhamed-hassan/self-care/wiki/Marriage-interview-process)
+
+Note that you have to marry someone from the same the nationality as yourself, besides your religion (islam OR christianity) as yourself.
 
 ***
 

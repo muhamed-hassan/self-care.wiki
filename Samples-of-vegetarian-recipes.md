@@ -8,7 +8,7 @@ Quantity of ingredients is based on your personal preference.
 
 4. [Green beans recipe](https://github.com/muhamed-hassan/self-care/wiki/Green-beans-recipe)
 
-5. [Dried beans recipe](https://github.com/muhamed-hassan/self-care/wiki/White-beans-recipe)
+5. [Dried beans recipe](https://github.com/muhamed-hassan/self-care/wiki/Dried-beans-recipe)
 
 6. [Yellow lentil recipe](https://github.com/muhamed-hassan/self-care/wiki/Yellow-lentil-recipe)
 

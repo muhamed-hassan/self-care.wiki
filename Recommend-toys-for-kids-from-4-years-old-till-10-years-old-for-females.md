@@ -1,0 +1,22 @@
+![2-078-webp](https://github.com/user-attachments/assets/c4cd2949-a054-4d29-a95b-acba9b108c9e)
+
+![917VJi4JwiL](https://github.com/user-attachments/assets/440271a2-12d7-4f87-905d-2368b85e0780)
+
+***
+
+# Drawing:
+
+![617KFeu8N4L _AC_SL1200_](https://github.com/user-attachments/assets/6dc637c9-0e78-478a-a536-7cfd85640e13)
+
+![41lxF+pY3uL _AC_SL1500_](https://github.com/user-attachments/assets/b00567ee-4230-4583-af2d-1980de4c672e)
+
+![faber-castell-graphite-sketch-pencil-set](https://github.com/user-attachments/assets/e9f07a27-67e3-49df-80ab-93fea58759b8)
+
+![NewSlim-FlexiCase_12L_ac88b5e9-be5f-4727-91f9-75b582297d95](https://github.com/user-attachments/assets/036a3a89-58c4-46d4-bf9e-e31b48567b5e)
+
+![9556089885201](https://github.com/user-attachments/assets/cc1e8303-cb3b-46ae-990b-e49218739144)
+
+![61FrvWxQwzL](https://github.com/user-attachments/assets/21f9561e-955d-47a1-90cc-fbfd257f0176)
+
+***
+***

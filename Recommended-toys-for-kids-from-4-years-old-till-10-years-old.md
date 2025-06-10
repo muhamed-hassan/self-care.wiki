@@ -1,6 +1,6 @@
-1. [Males ♂️](https://github.com/muhamed-hassan/self-care/wiki/Recommend-toys-for-kids-from-4-years-old-till-10-years-old-for-males)
+1. [Males ♂️](https://github.com/muhamed-hassan/self-care/wiki/Recommended-toys-for-kids-from-4-years-old-till-10-years-old-for-males)
 
-2. [Females ♀️](https://github.com/muhamed-hassan/self-care/wiki/Recommend-toys-for-kids-from-4-years-old-till-10-years-old-for-females)
+2. [Females ♀️](https://github.com/muhamed-hassan/self-care/wiki/Recommended-toys-for-kids-from-4-years-old-till-10-years-old-for-females)
 
 ***
 

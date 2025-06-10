@@ -36,7 +36,7 @@
 
 ***
 
-# [Recommended self-toys for kids from 4 years old till 10 years old](https://github.com/muhamed-hassan/self-care/wiki/Recommended-toys-for-kids-from-4-years-old-till-10-years-old)
+# [Recommended self-toys 🔫 🧸 ✅ for kids from 4 years old till 10 years old](https://github.com/muhamed-hassan/self-care/wiki/Recommended-toys-for-kids-from-4-years-old-till-10-years-old)
 
 ***
 

@@ -1,22 +1,20 @@
 Quantity of ingredients is based on your personal preference.
 
-1. [Zucchini recipe](https://github.com/muhamed-hassan/self-care/wiki/Zucchini-recipe)
+* [Zucchini recipe](https://github.com/muhamed-hassan/self-care/wiki/Zucchini-recipe)
 
-2. [Okra recipe](https://github.com/muhamed-hassan/self-care/wiki/Okra-recipe)
+* [Okra recipe](https://github.com/muhamed-hassan/self-care/wiki/Okra-recipe)
 
-3. [Peas recipe](https://github.com/muhamed-hassan/self-care/wiki/Peas-recipe)
+* [Peas recipe](https://github.com/muhamed-hassan/self-care/wiki/Peas-recipe)
 
-4. [Green beans recipe](https://github.com/muhamed-hassan/self-care/wiki/Green-beans-recipe)
+* [Green beans recipe](https://github.com/muhamed-hassan/self-care/wiki/Green-beans-recipe)
 
-5. [Dried beans recipe](https://github.com/muhamed-hassan/self-care/wiki/Dried-beans-recipe)
+* [Potatoes recipe](https://github.com/muhamed-hassan/self-care/wiki/Potatoes-recipe)
 
-6. [Yellow lentil recipe](https://github.com/muhamed-hassan/self-care/wiki/Yellow-lentil-recipe)
-
-7. [Brown lentil recipe](https://github.com/muhamed-hassan/self-care/wiki/Brown-lentil-recipe)
-
-8. [Potatoes recipe](https://github.com/muhamed-hassan/self-care/wiki/Potatoes-recipe)
-
-9. [Fava beans recipe](https://github.com/muhamed-hassan/self-care/wiki/Fava-beans-recipe)
+* [Legumes](https://en.wikipedia.org/wiki/Legume)
+  - [Dried beans recipe](https://github.com/muhamed-hassan/self-care/wiki/Dried-beans-recipe)
+  - [Yellow lentil recipe](https://github.com/muhamed-hassan/self-care/wiki/Yellow-lentil-recipe)
+  - [Brown lentil recipe](https://github.com/muhamed-hassan/self-care/wiki/Brown-lentil-recipe)
+  - [Fava beans recipe](https://github.com/muhamed-hassan/self-care/wiki/Fava-beans-recipe)
 
 ***
 

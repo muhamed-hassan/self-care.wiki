@@ -36,6 +36,10 @@
 
 ***
 
+# [Recommended toys for kids from 4 years old till 10 years old](https://github.com/muhamed-hassan/self-care/wiki/Recommended-toys-for-kids-from-4-years-old-till-10-years-old)
+
+***
+
 # Note to both wives and husbands:
 
 That being unemployed and having no good purpose in life causes [`depression`](https://en.wikipedia.org/wiki/Major_depressive_disorder) and can lead to [`suicide`](https://en.wikipedia.org/wiki/Suicide). So both husband and wife shall be attached to a [`legal job`](https://en.wikipedia.org/wiki/Work_(human_activity)) according to their responsibility level in life.

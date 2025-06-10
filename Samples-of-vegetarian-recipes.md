@@ -4,12 +4,11 @@ Quantity of ingredients is based on your personal preference.
 
 * [Okra recipe](https://github.com/muhamed-hassan/self-care/wiki/Okra-recipe)
 
-* [Green beans recipe](https://github.com/muhamed-hassan/self-care/wiki/Green-beans-recipe)
-
 * [Potatoes recipe](https://github.com/muhamed-hassan/self-care/wiki/Potatoes-recipe)
 
 * [Legumes](https://en.wikipedia.org/wiki/Legume)
   - [Peas recipe](https://github.com/muhamed-hassan/self-care/wiki/Peas-recipe)
+  - [Green beans recipe](https://github.com/muhamed-hassan/self-care/wiki/Green-beans-recipe)
   - [Dried beans recipe](https://github.com/muhamed-hassan/self-care/wiki/Dried-beans-recipe)
   - [Yellow lentil recipe](https://github.com/muhamed-hassan/self-care/wiki/Yellow-lentil-recipe)
   - [Brown lentil recipe](https://github.com/muhamed-hassan/self-care/wiki/Brown-lentil-recipe)

@@ -12,6 +12,8 @@
 
 ![102677817-fresh-artichokes-in-bowl-photo-by-meredith](https://github.com/user-attachments/assets/0f8714b4-45c2-4b33-aed7-7933a034820e)
 
+![Crockpot-chickpeas-1200](https://github.com/user-attachments/assets/366eb867-e03d-426e-853d-4553e9b6e89a)
+
 ![watercress-photo-1](https://github.com/user-attachments/assets/9f0304b9-88b0-4106-9d0a-bcae31b0aa1f)
 
 ![133396](https://github.com/user-attachments/assets/03bb1f46-b2d4-4304-997e-8001cfc274ca)

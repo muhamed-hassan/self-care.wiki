@@ -1,3 +1,11 @@
+# Comics:
+
+![81ReTVfT1CL](https://github.com/user-attachments/assets/b682ebfa-b039-4798-a97f-9fa17cc616a2)
+
+![wdcs-372-4](https://github.com/user-attachments/assets/86d34fb0-4a78-4e5c-a135-4aefa6ee4cea)
+
+***
+
 ![2-078-webp](https://github.com/user-attachments/assets/c4cd2949-a054-4d29-a95b-acba9b108c9e)
 
 ![917VJi4JwiL](https://github.com/user-attachments/assets/440271a2-12d7-4f87-905d-2368b85e0780)

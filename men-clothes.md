@@ -71,6 +71,8 @@
 
 ![71fEyN7iQaL _AC_SX575_](https://github.com/user-attachments/assets/e9b06972-fb2d-4734-9939-9f97291b6ccf)
 
+![K71181_MAIN_960x_crop_center](https://github.com/user-attachments/assets/42bd7469-fe12-4363-99ae-516571895e59)
+
 ![l_20222-w2g431z8-k00_a](https://user-images.githubusercontent.com/17825804/220281574-dd09d7be-c8a3-4eca-b6ba-e413393fd127.png)
 
 ***

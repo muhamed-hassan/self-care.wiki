@@ -69,6 +69,8 @@ To get the best cooking experience, just follow [KISS](https://en.wikipedia.org/
 
 **`FYI / FYA:`** you have to wait around **1 hour**, when you turn-off the fire 🔥, so you can be able to eat your meal properly in an acceptable 🍽 💯 ✅ temperature.
 
+DO NOT forget to wash your hand ✋ using running water and soap BEFORE ✅ and AFTER ✅ having your meal.
+
 ***
 ***
 

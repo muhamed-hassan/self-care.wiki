@@ -38,4 +38,13 @@
 
 ***
 
-#
+# Electric stove:
+
+![ceramic_cooktop_1___1](https://github.com/user-attachments/assets/cf6989e1-01d7-4df8-9389-a3e0602a6055)
+
+![electric_cooktop_1](https://github.com/user-attachments/assets/860ceb4e-61c1-4363-89c8-540df0d4dbfc)
+
+![l-intro-1704554326](https://github.com/user-attachments/assets/fa577111-0219-4b93-921e-720fe2b9439d)
+
+![61y1zvj6fNL _AC_SL1500_](https://github.com/user-attachments/assets/4de6daba-232c-44ca-9542-e387e97a20c7)
+

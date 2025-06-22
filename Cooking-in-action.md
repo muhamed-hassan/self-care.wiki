@@ -39,6 +39,8 @@ Before you start cooking, prepare the raw materials (diced or sliced washed vege
 
 ### 3. The `next phase` is using fire 🔥 through [gas-stove](https://en.wikipedia.org/wiki/Gas_stove) to cook the meal properly.
 
+* If you have such kind of gas-stove as below ✅, then no need for such [toys ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://github.com/muhamed-hassan/self-care/wiki/Cooking-toys).
+
 ***
 ***
 

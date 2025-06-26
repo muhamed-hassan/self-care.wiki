@@ -16,6 +16,6 @@
 
 ***
 
-# Electricity subscriber [6 outlets are recommended]:
+# Power strip [6 outlets are recommended]:
 
 ![71OlRKHMQ8L _AC_SL1500_](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/b8a1f75c-8bf5-4f58-a83e-436469daf0c3)

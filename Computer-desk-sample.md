@@ -10,4 +10,8 @@
 
 ![Kal-Office-Chair-1](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/8a952d21-cb38-4ac7-bb4d-aa6f3d27ecc3)
 
+***
+
+# Electricity subscriber [6 outlets are recommended]:
+
 ![71OlRKHMQ8L _AC_SL1500_](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/b8a1f75c-8bf5-4f58-a83e-436469daf0c3)

@@ -6,9 +6,9 @@
 
 # Computer desk:
 
-![91i8-7Thm9L _AC_SL1500_](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/cdbf8be7-d0f8-464f-9728-bcd5f23b0469)
+![office-computer-desk-with-drawers-b](https://github.com/user-attachments/assets/e9afde0f-6ebe-418a-8a47-89948c037d07)
 
-![1636455115_12_6444](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/16273560-4ce9-4539-82d9-dff9105d2aff)
+![81Aof5V3EqL _AC_SL1500_](https://github.com/user-attachments/assets/14ed1ad0-6dff-4b5c-979f-be4a7792e8ca)
 
 ***
 

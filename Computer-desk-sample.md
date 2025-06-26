@@ -18,4 +18,6 @@
 
 # Power strip [6 outlets are recommended]:
 
-![71OlRKHMQ8L _AC_SL1500_](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/b8a1f75c-8bf5-4f58-a83e-436469daf0c3)
+![eu-power-strip-with-6-outlets-and-switch-168335-5](https://github.com/user-attachments/assets/7fabc83f-bd4b-4357-8803-99ca22cd0007)
+
+![72348-1 1](https://github.com/user-attachments/assets/9c6550df-f695-4627-93ef-ebf6dc9feef4)

@@ -17,6 +17,10 @@ Before you start cooking, prepare the raw materials (diced or sliced washed vege
 
 ***
 
+Quantity of ingredients is based on your personal preference.
+
+***
+
 ### 1. You need to know the raw materials you're about to combine ➕ to make an eatable meal 🍽 💯 ✅.
 
 * [Vegetables](https://en.wikipedia.org/wiki/Vegetable) 🍋 🍅 🥔 🥕 🌶

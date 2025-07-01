@@ -14,9 +14,13 @@ Mix them well together.
 
 # Preparation:
 
+![should-you-refrigerate-tahini_HERO_071323_17830_VOG_final](https://github.com/user-attachments/assets/0b7a26cd-0e72-4f8f-80d5-a8eedc5560c9)
+
 ![voerda-vegetable-knife-black__0710385_pe727513_s5](https://github.com/user-attachments/assets/600a7c3a-c662-402a-a604-18fd0ce36916)
 
 ![cucumber2_1500x](https://github.com/user-attachments/assets/defb05d6-5ebb-4240-bec5-ab3d7c61f3ab)
+
+![Garlic-w-spoon-edit](https://github.com/user-attachments/assets/8cf56ce1-f108-4f3c-92c8-35c79544211d)
 
 ![51SH2jvnefL](https://github.com/user-attachments/assets/9afffb58-4e14-4c42-b8a0-e00086537f3e)
 

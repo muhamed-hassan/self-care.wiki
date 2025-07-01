@@ -1,4 +1,4 @@
-### Ingredients:
+# Ingredients:
   * [tahini](https://en.wikipedia.org/wiki/Tahini)
   * cubes of [cucumber](https://en.wikipedia.org/wiki/Cucumber)
   * cubes of peeled [garlic](https://en.wikipedia.org/wiki/Garlic)
@@ -9,3 +9,15 @@
   * add some water 💧
 
 Mix them well together.
+
+***
+
+# Preparation:
+
+![voerda-vegetable-knife-black__0710385_pe727513_s5](https://github.com/user-attachments/assets/600a7c3a-c662-402a-a604-18fd0ce36916)
+
+![cucumber2_1500x](https://github.com/user-attachments/assets/defb05d6-5ebb-4240-bec5-ab3d7c61f3ab)
+
+![51SH2jvnefL](https://github.com/user-attachments/assets/9afffb58-4e14-4c42-b8a0-e00086537f3e)
+
+![CPK](https://github.com/user-attachments/assets/e48ed555-a21c-437c-8112-c3488e9ff26d)

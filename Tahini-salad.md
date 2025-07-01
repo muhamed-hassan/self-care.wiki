@@ -21,3 +21,11 @@ Mix them well together.
 ![51SH2jvnefL](https://github.com/user-attachments/assets/9afffb58-4e14-4c42-b8a0-e00086537f3e)
 
 ![CPK](https://github.com/user-attachments/assets/e48ed555-a21c-437c-8112-c3488e9ff26d)
+
+***
+
+# Eating tools:
+
+![ikea-365-bowl-rounded-sides-white__0712934_pe729146_s5](https://github.com/user-attachments/assets/d5b32d58-1e92-4159-af29-3d5487dc6547)
+
+![Soup_Spoon](https://github.com/user-attachments/assets/3fcf54c4-94a7-497e-9b49-152a96679a56)

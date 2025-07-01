@@ -21,7 +21,9 @@
     - 15 minutes to 30 minutes in the oven to [caramelize](https://en.wikipedia.org/wiki/Caramelization) the top level of the casserole well
   - squeeze some [lemon](https://en.wikipedia.org/wiki/Lemon) or [lime](https://en.wikipedia.org/wiki/Lime_(fruit)) based on your preference
 
-* You can use either [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread) or [rice](https://github.com/muhamed-hassan/self-care/wiki/Sample-of-rice-recipe) beside this main-dish
+* Can be eaten with [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread) or [rice](https://github.com/muhamed-hassan/self-care/wiki/Sample-of-rice-recipe)
+
+* Can be eaten with [vegetables salad](https://github.com/muhamed-hassan/self-care/wiki/Vegetables-salad) or [tahini salad](https://github.com/muhamed-hassan/self-care/wiki/Tahini-salad)
 
 ![98315_henckels-pro-skimmer_210830161425745_pfulodkkzq4n8cb6](https://github.com/user-attachments/assets/4d03b6d8-2cf4-4e7f-b1f4-b6aaec49b4ae)
 
@@ -52,7 +54,9 @@
   - it takes around **1 hour** on fire 🔥.
   - make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) on `high heat level` while the pot is uncovered upon need.
 
-* You can use either [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread) or [rice](https://github.com/muhamed-hassan/self-care/wiki/Sample-of-rice-recipe) beside this main-dish
+* Can be eaten with [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread) or [rice](https://github.com/muhamed-hassan/self-care/wiki/Sample-of-rice-recipe)
+
+* Can be eaten with [vegetables salad](https://github.com/muhamed-hassan/self-care/wiki/Vegetables-salad) or [tahini salad](https://github.com/muhamed-hassan/self-care/wiki/Tahini-salad)
 
 ***
 

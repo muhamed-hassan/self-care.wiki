@@ -70,6 +70,8 @@ Do not follow the [rumors](https://github.com/muhamed-hassan/self-care/wiki/rumo
 
 It's not necessary to enter the penis into the vagina on the first time or every time you had sex with your wife. Just let things take It's time. Enjoy your time ✅ without following the rumors of countryside savage dogs ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌.
 
+![HUMAN_REPRODUCTIVE_SYSTEM_BROCHURE](https://github.com/user-attachments/assets/be554a78-4b0b-484f-aaa2-c9918c79ff86)
+
 ***
 
 ![119336](https://github.com/user-attachments/assets/02fbb885-9bc2-4e1f-8449-918f5469e990)

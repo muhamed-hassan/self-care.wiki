@@ -14,6 +14,8 @@ Shoes 👞 or sneakers 👟 can be tried inside the store.
 
 You have to know the [`size 📏 📐`](https://en.wikipedia.org/wiki/Clothing_sizes) of your [underwear 🩲 👙](https://en.wikipedia.org/wiki/Underwear) in advance because you are not allowed to try it before buying it besides the [socks 🧦](https://en.wikipedia.org/wiki/Sock).
 
+Watch out 🛡 ⚠ for such [Bad examples ❌ of underwear](https://github.com/muhamed-hassan/self-care/wiki/Bad-examples-of-underwear).
+
 As a male ♂️, your [hair](https://github.com/muhamed-hassan/self-care/wiki/Hair-trimming) and [beard](https://github.com/muhamed-hassan/self-care/wiki/Beard-shaving) should be well cut ✅ not as [countryside savage dogs ❌](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-fagots).
 
 As a female ♀️, your hair should be [well tied up ✅](https://github.com/muhamed-hassan/self-care/wiki/women-clothes#hair-care) even if you're wearing a veil not as [countryside savage dogs ❌](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-fake-women).

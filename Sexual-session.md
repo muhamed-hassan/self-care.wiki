@@ -66,6 +66,8 @@ People, We are humans not fucken [demonic animals](https://youtu.be/2gwXDIiRmU8)
 
 Do not follow the [rumors](https://github.com/muhamed-hassan/self-care/wiki/rumors-about-increasing-sexual-ability-from-ZERO-to-nothing) ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌ about increasing sexual ability from ZERO to NOTHING 🤡 🤮 💩 that is made by countryside savage dogs.
 
+Watch out from such [animal attitude](https://github.com/muhamed-hassan/self-care/wiki/Orgasm) ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌ that is picked up from the porn movies of countryside savage dogs.
+
 ***
 
 It's not necessary to enter the penis into the vagina on the first time or every time you had sex with your wife. Just let things take It's time. Enjoy your time ✅ without following the rumors of countryside savage dogs ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌.

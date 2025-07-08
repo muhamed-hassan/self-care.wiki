@@ -4,6 +4,12 @@
 
 ***
 
+Watch out 🛡 ⚠ 🚫 ❌ for your own health from the below unsafe food ☠:
+
+* [Shitty 💩 vegetables](https://github.com/muhamed-hassan/self-care/wiki/Bad-vegetables)
+
+***
+
 ![Crockpot-chickpeas-1200](https://github.com/user-attachments/assets/366eb867-e03d-426e-853d-4553e9b6e89a)
 
 ![persimmon-fruit-on-old-wooden-background-top-view-royalty-free-image-1651607677](https://github.com/user-attachments/assets/15f15b6d-14b4-40c4-98e8-75a420c03a75)

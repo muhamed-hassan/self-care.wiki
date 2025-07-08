@@ -3,7 +3,7 @@
 * Prepare the tomato sauce 🍅:
   - cubes of peeled [onions](https://en.wikipedia.org/wiki/Onion) or [garlic](https://en.wikipedia.org/wiki/Garlic)
   - [ghee](https://en.wikipedia.org/wiki/Ghee)
-  - [salt](https://en.wikipedia.org/wiki/Salt)
+  - [salt](https://github.com/muhamed-hassan/self-care/wiki/Salt)
   - cubes of [tomato 🍅](https://en.wikipedia.org/wiki/Tomato)
   - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
 

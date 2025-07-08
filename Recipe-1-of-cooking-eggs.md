@@ -12,7 +12,7 @@
 * Add the eggs 🥚
   - Cook it on a `medium heat level` while you're moving it well till it feels well done ✅.
   
-* It is eaten with [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread).
+* It is eaten with [bread 🥖](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread).
 
 ***
 ***

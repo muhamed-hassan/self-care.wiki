@@ -76,6 +76,8 @@
 
 ![Stuffed Peppers - NCBA Beef Aug 202431717](https://github.com/user-attachments/assets/93ad9db0-be90-4ee0-8ec0-a9101948aad1)
 
+![pexels-photo-8197792](https://github.com/user-attachments/assets/35231bb8-4b47-4050-b17b-ee2324b71e03)
+
 ![1-min-4](https://github.com/user-attachments/assets/2479a23e-6ece-4cce-8257-36c687216571)
 
 ![Cabbage_and_cross_section_on_white](https://github.com/user-attachments/assets/74c778dc-6916-403a-933a-71fb26bee1c5)

@@ -8,6 +8,10 @@
 
 ![dsc_0785](https://github.com/user-attachments/assets/ae8dfa75-57fb-461d-8e07-7026b2dd3f04)
 
+![dried-eggplant-and-capsicum-dolma-recipe-01-959883-2](https://github.com/user-attachments/assets/a0c274a7-480f-47a1-8c7c-6307fe9675b5)
+
+![257670109_011d6738fe_b](https://github.com/user-attachments/assets/34093624-358c-47fd-950a-4bbda4dd39c8)
+
 ![shutterstock_282032609_3000x](https://github.com/user-attachments/assets/a76cd68f-bfee-47d3-a7f0-328c803e9f01)
 
 ![EggplantStorage_HERO_062922_36252](https://github.com/user-attachments/assets/44e56093-1990-4294-bde3-962392c6a28f)

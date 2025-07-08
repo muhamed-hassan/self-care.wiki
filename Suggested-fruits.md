@@ -44,3 +44,18 @@
 
 ![FD2FE7AE2C678C77D418920D8CD3C2891798779FF77D78E8F14E2EB66CCC5091](https://github.com/user-attachments/assets/39e072ba-aa14-4288-9b96-0cbf38ac58e7)
 
+***
+
+# [Watermelon](https://en.wikipedia.org/wiki/Watermelon)
+
+
+
+***
+
+# [Cantaloupe](https://en.wikipedia.org/wiki/Cantaloupe)
+
+
+
+***
+
+# [Pineapple](https://en.wikipedia.org/wiki/Pineapple)

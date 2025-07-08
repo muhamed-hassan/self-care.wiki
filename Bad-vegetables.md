@@ -28,6 +28,8 @@
 
 ![broccoli](https://github.com/user-attachments/assets/fea9acd6-f80e-4235-913a-fc6ee9f745ef)
 
+![Simply-Recipes-Bang-Bang-Broccoli-LEAD-2](https://github.com/user-attachments/assets/6b2a23ac-eb73-4ab4-9f1e-c34a406aa54f)
+
 ![cauliflower](https://github.com/user-attachments/assets/32c3dabd-823d-456a-a82b-dd2a459837e9)
 
 ![Coriander](https://github.com/user-attachments/assets/b23ec7ed-4ed7-4947-bcc6-286e6abac59d)

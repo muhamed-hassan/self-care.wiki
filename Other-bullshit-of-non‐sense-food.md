@@ -12,6 +12,8 @@
 
 ![81G0h2NbMIL _AC_SL1500_](https://github.com/user-attachments/assets/8141b785-d58c-475d-adca-e0cbaeaaee32)
 
+![simply-recipes-cheesy-couscous](https://github.com/user-attachments/assets/ea594988-e92a-48ec-a766-602eb391df13)
+
 ![91MYsu16Q1L](https://github.com/user-attachments/assets/14a2ed1e-7d26-4259-a6b1-2cc63b8d8638)
 
 ![Zaytoun-Green-Wheat-Freekeh](https://github.com/user-attachments/assets/7d2ed2a3-8486-4940-880d-4c623ab74432)

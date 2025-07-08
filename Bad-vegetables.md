@@ -63,3 +63,10 @@
 ![Cabbage_and_cross_section_on_white](https://github.com/user-attachments/assets/74c778dc-6916-403a-933a-71fb26bee1c5)
 
 ![reuben-cabbage-rolls-scaled-scaled](https://github.com/user-attachments/assets/bda9563c-0b88-4591-ab2d-07259d2e8956)
+
+![corn](https://github.com/user-attachments/assets/fcde276f-6ae9-41a8-b8f6-5880df2906b5)
+
+![Corn-Boil](https://github.com/user-attachments/assets/d84eb4f9-2460-4923-8a6e-6b4b3567c72d)
+
+![boiled-corn-1](https://github.com/user-attachments/assets/d58a66f2-03be-4d02-b9b2-0df229630232)
+

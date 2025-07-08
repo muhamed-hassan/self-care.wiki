@@ -10,7 +10,7 @@
 
 ***
 
-# Caution 🛡:
+# [Caution 🛡](https://github.com/muhamed-hassan/self-care/wiki/Nasty-examples-about-eating-raw-egg-and-boiled-ones):
 
 **`DO NOT`** ⚠ 🚫 ❌ boil the eggs or fry it without being well cooked to avoid the fucken bad smell or having [salmonella](https://en.wikipedia.org/wiki/Salmonella) into your body 🤒 🤮 🤢.
 

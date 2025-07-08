@@ -1,6 +1,6 @@
 # What is [pasta](https://en.wikipedia.org/wiki/Pasta)?
 
-## Recipe 1 - [Ingredients (quantity is based on your preference)]:
+## Recipe 1:
 
 * boil the pasta in water till it becomes well cooked, then drain its water via the drainer
 
@@ -17,7 +17,7 @@
 
 Prepare the ground-meat as below before being added to the pasta later.
 
-### Ingredients (quantity is based on your preference): `it takes around 1 hour on fire 🔥`
+### Ingredients: `it takes around 1 hour on fire 🔥`
   * [`ground-meat`](https://github.com/muhamed-hassan/self-care/wiki/Meats-section#ground)
   * cubes of peeled [onions](https://en.wikipedia.org/wiki/Onion) or [garlic](https://en.wikipedia.org/wiki/Garlic)
   * slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
@@ -29,7 +29,7 @@ Prepare the ground-meat as below before being added to the pasta later.
 ***
 ***
 
-## Recipe 2 - [Ingredients (quantity is based on your preference)]:
+## Recipe 2:
     
 Make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) on `high heat level` while the pot is uncovered upon need.
 

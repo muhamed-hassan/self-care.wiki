@@ -27,7 +27,7 @@ Before you start cooking, prepare the raw materials (diced or sliced washed vege
   - [Samples of vegetarian recipes](https://github.com/muhamed-hassan/self-care/wiki/Samples-of-vegetarian-recipes)
 * [Meat or poultry 🍖 🍗 🥩](https://github.com/muhamed-hassan/self-care/wiki/Meats-section)
   - Keep away 🛡 ⚠ ⛔ 🚫 ❌ from [processed meats](https://github.com/muhamed-hassan/self-care/wiki/Uneatable-meats)
-* [The safe way ✅ of cooking eggs 🥚 🍳 without having bad smell](https://github.com/muhamed-hassan/self-care/wiki/The-safe-way-of-cooking-eggs-without-having-bad-smell)
+* [The safe way ✅ of cooking eggs 🥚 without having bad smell](https://github.com/muhamed-hassan/self-care/wiki/The-safe-way-of-cooking-eggs-without-having-bad-smell)
 * [Salt](https://github.com/muhamed-hassan/self-care/wiki/Salt)
 * [Spices](https://en.wikipedia.org/wiki/Spice)
   - What is [seasoning](https://en.wikipedia.org/wiki/Seasoning)?

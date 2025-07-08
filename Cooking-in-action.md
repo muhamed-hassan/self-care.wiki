@@ -27,11 +27,12 @@ Quantity of ingredients is based on your personal preference.
   - [Samples of vegetarian recipes](https://github.com/muhamed-hassan/self-care/wiki/Samples-of-vegetarian-recipes)
 * [Meat or poultry 🍖 🍗 🥩](https://github.com/muhamed-hassan/self-care/wiki/Meats-section)
   - Keep away 🛡 ⚠ ⛔ 🚫 ❌ from [processed meats](https://github.com/muhamed-hassan/self-care/wiki/Uneatable-meats)
-* [Spices](https://en.wikipedia.org/wiki/Spice)
-  - Keep away 🛡 ⚠ ⛔ 🚫 ❌ from [exotic spices](https://github.com/muhamed-hassan/self-care/wiki/Exotic-spices-that-should-be-avoided)
 * [Salt](https://github.com/muhamed-hassan/self-care/wiki/Salt)
+* [Spices](https://en.wikipedia.org/wiki/Spice)
+  - What is [seasoning](https://en.wikipedia.org/wiki/Seasoning)?
+  - Keep away 🛡 ⚠ ⛔ 🚫 ❌ from [exotic spices](https://github.com/muhamed-hassan/self-care/wiki/Exotic-spices-that-should-be-avoided)
 * [Water](https://en.wikipedia.org/wiki/Water) 💧
-* Cooking Oil
+* Cooking oil
   - Suggested common types
     - [Sunflower oil](https://en.wikipedia.org/wiki/Sunflower_oil)
     - [Corn oil](https://en.wikipedia.org/wiki/Corn_oil)

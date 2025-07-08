@@ -32,3 +32,5 @@
 ***
 
 # Eating tools:
+
+![vitblecka-plate-white](https://github.com/user-attachments/assets/987e395e-4132-4341-856d-0896e56c0aa3)

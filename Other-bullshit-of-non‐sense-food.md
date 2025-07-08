@@ -16,6 +16,10 @@
 
 ![91MYsu16Q1L](https://github.com/user-attachments/assets/14a2ed1e-7d26-4259-a6b1-2cc63b8d8638)
 
+![how-to-make-bulgur-wheat-305-scaled](https://github.com/user-attachments/assets/53b434f6-1363-4a17-994e-bf9eeadc66f3)
+
+![Spiced-Beef-Bulgur-Tomato-Pilaf](https://github.com/user-attachments/assets/096e1a3a-f777-4309-b40c-3f5ef39c1e3a)
+
 ![Zaytoun-Green-Wheat-Freekeh](https://github.com/user-attachments/assets/7d2ed2a3-8486-4940-880d-4c623ab74432)
 
 ![Freekeh-5](https://github.com/user-attachments/assets/6f068c22-f00a-4147-ba58-b22e490c1362)

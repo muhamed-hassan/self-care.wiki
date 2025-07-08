@@ -27,6 +27,7 @@ Quantity of ingredients is based on your personal preference.
   - [Samples of vegetarian recipes](https://github.com/muhamed-hassan/self-care/wiki/Samples-of-vegetarian-recipes)
 * [Meat or poultry 🍖 🍗 🥩](https://github.com/muhamed-hassan/self-care/wiki/Meats-section)
   - Keep away 🛡 ⚠ ⛔ 🚫 ❌ from [processed meats](https://github.com/muhamed-hassan/self-care/wiki/Uneatable-meats)
+* [The safe way ✅ of cooking eggs 🥚 🍳 without having bad smell](https://github.com/muhamed-hassan/self-care/wiki/The-safe-way-of-cooking-eggs-without-having-bad-smell)
 * [Salt](https://github.com/muhamed-hassan/self-care/wiki/Salt)
 * [Spices](https://en.wikipedia.org/wiki/Spice)
   - What is [seasoning](https://en.wikipedia.org/wiki/Seasoning)?

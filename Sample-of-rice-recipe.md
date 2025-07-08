@@ -4,7 +4,7 @@
 
 * washed rice
 * [ghee](https://en.wikipedia.org/wiki/Ghee)
-* [salt](https://en.wikipedia.org/wiki/Salt)
+* [salt](https://github.com/muhamed-hassan/self-care/wiki/Salt)
 * hot water that covers the rice well in the pot
 
 You have to cook it using `low heat level` till it becomes well cooked.

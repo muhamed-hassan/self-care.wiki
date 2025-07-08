@@ -37,7 +37,7 @@ Make sure the cooking-water is get dried well via [evaporation](https://en.wikip
 
 * fill the pot with water till it reaches the pasta's level
 
-* add salt and black pepper
+* add [salt](https://github.com/muhamed-hassan/self-care/wiki/Salt) and [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
 
 * cook it on `low heat level`
 

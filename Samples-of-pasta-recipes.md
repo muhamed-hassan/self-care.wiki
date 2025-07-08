@@ -8,7 +8,7 @@
     - raw [tomato 🍅](https://en.wikipedia.org/wiki/Tomato) sauce
     - cubes of peeled [garlic](https://en.wikipedia.org/wiki/Garlic)
     - [ghee](https://en.wikipedia.org/wiki/Ghee)
-    - [salt](https://en.wikipedia.org/wiki/Salt)
+    - [salt](https://github.com/muhamed-hassan/self-care/wiki/Salt)
     - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
 
 * mix both cooked pasta with the cooked tomato sauce
@@ -23,7 +23,7 @@ Prepare the ground-meat as below before being added to the pasta later.
   * slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
   * raw [tomato](https://en.wikipedia.org/wiki/Tomato) sauce 🍅
   * [ghee](https://en.wikipedia.org/wiki/Ghee)
-  * [salt](https://en.wikipedia.org/wiki/Salt)
+  * [salt](https://github.com/muhamed-hassan/self-care/wiki/Salt)
   * [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
 
 ***

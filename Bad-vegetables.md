@@ -40,6 +40,8 @@
 
 ![mulukhiyah-with-roz-6-1](https://github.com/user-attachments/assets/afd99058-90cc-4414-a7bc-b1c984334b0f)
 
+![IMG_8209](https://github.com/user-attachments/assets/27c3ed1f-afb3-4262-bf63-1db850b57396)
+
 ![Coriander](https://github.com/user-attachments/assets/b23ec7ed-4ed7-4947-bcc6-286e6abac59d)
 
 ![dill-ac021c11b2dc41ac83b809819617f042](https://github.com/user-attachments/assets/256482b5-5a7d-4022-8da6-4b66c8e1610c)

@@ -48,14 +48,16 @@
 
 # [Watermelon](https://en.wikipedia.org/wiki/Watermelon)
 
-
+![watermelon](https://github.com/user-attachments/assets/a6bd11ba-88eb-4d7e-b525-6de60cd9c4fd)
 
 ***
 
 # [Cantaloupe](https://en.wikipedia.org/wiki/Cantaloupe)
 
-
+![3138_20201021154203](https://github.com/user-attachments/assets/984b8c0a-fc09-4b06-b8da-84696250d362)
 
 ***
 
 # [Pineapple](https://en.wikipedia.org/wiki/Pineapple)
+
+![Pineapple](https://github.com/user-attachments/assets/57ca4bb6-bca6-4a07-a536-50d7298f2877)

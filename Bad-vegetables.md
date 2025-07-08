@@ -52,6 +52,8 @@
 
 ![romaine-lettuce-1296x728-body](https://github.com/user-attachments/assets/9ab60d5e-d49b-41cd-9e8d-e47f35c8e668)
 
+![what-is-celery-5199268-hero-01-cb9c645dfb614f0a8eef5b0c316ce16d](https://github.com/user-attachments/assets/73d0ed06-1b4a-4d1d-8f01-55e3c3449caf)
+
 ![Spinach](https://github.com/user-attachments/assets/a6f3836c-f4eb-4dfc-bcb8-7538799cf6e1)
 
 ![Creamed-spinach-recipe](https://github.com/user-attachments/assets/92ed4dfd-eea2-4d8d-bad5-944c63489726)
@@ -62,7 +64,9 @@
 
 ![sweet-potato](https://github.com/user-attachments/assets/8f17d298-e8ca-4ede-b167-bd097ad31a84)
 
-![what-is-celery-5199268-hero-01-cb9c645dfb614f0a8eef5b0c316ce16d](https://github.com/user-attachments/assets/73d0ed06-1b4a-4d1d-8f01-55e3c3449caf)
+![maxresdefault](https://github.com/user-attachments/assets/1d388c5f-9bf0-4451-9200-4ae8352a22ec)
+
+![Roasted-Sweet-Potatoes-9](https://github.com/user-attachments/assets/4445ba80-9561-4d92-8e0b-14b9e626fb95)
 
 ![shutterstock_192190676](https://github.com/user-attachments/assets/43353fad-6d04-43fc-858a-e5b890944251)
 

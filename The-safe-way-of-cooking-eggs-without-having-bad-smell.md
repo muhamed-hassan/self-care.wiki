@@ -17,4 +17,9 @@
 ***
 ***
 
+# Recommended recipes:
+
+* [Recipe 1](https://github.com/muhamed-hassan/self-care/wiki/Recipe-1-of-cooking-eggs)
+
+* [Recipe 2](https://github.com/muhamed-hassan/self-care/wiki/Recipe-2-of-cooking-eggs)
 

@@ -1,5 +1,9 @@
 ![Crockpot-chickpeas-1200](https://github.com/user-attachments/assets/366eb867-e03d-426e-853d-4553e9b6e89a)
 
+![Recipe-quick-hummus-canned-chickpeas-rotated](https://github.com/user-attachments/assets/c8454eb7-6803-40cc-8b4d-f75ee0363df4)
+
+![TMD-Chickpea-Salad-Leads-01-Angle-Horizontal](https://github.com/user-attachments/assets/baa51bd0-f527-4973-867a-2c1eeb04401a)
+
 ![-و100-جرام-ترمس-مسعر-حراري](https://github.com/user-attachments/assets/f1e75916-a4b3-462c-acf4-b4585290c8bc)
 
 ![68](https://github.com/user-attachments/assets/5434c0bc-4562-402e-b0a8-d1b60eff3fa6)

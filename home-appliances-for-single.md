@@ -19,6 +19,7 @@
       - [Cooktop](https://en.wikipedia.org/wiki/Cooktop) [2 burners capacity] **`OR`**
       - [Gas stove](https://en.wikipedia.org/wiki/Gas_stove) [3 burners capacity] 
     - [Clothes washing machine](https://github.com/muhamed-hassan/self-care/wiki/Clothes-washing-machine)
+    - [Food preparation table](https://github.com/muhamed-hassan/self-care/wiki/Food-preparation-table)
     - [Kitchenware](https://github.com/muhamed-hassan/self-care/wiki/Kitchenware)
     - [Cupboard](https://en.wikipedia.org/wiki/Cupboard)
     - [Dish rack drainer](https://github.com/muhamed-hassan/self-care/wiki/Dish-rack-drainer)

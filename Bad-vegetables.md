@@ -6,7 +6,7 @@
 
 ![116-webp](https://github.com/user-attachments/assets/eb57ec82-eeab-4f21-94a9-183fa315e8df)
 
-![dsc_0785](https://github.com/user-attachments/assets/ae8dfa75-57fb-461d-8e07-7026b2dd3f04)
+![IMG_5385](https://github.com/user-attachments/assets/129ec40a-8101-45af-8c83-0fe2a5881f24)
 
 ![dried-eggplant-and-capsicum-dolma-recipe-01-959883-2](https://github.com/user-attachments/assets/a0c274a7-480f-47a1-8c7c-6307fe9675b5)
 

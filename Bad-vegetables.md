@@ -44,6 +44,8 @@
 
 ![Spinach](https://github.com/user-attachments/assets/a6f3836c-f4eb-4dfc-bcb8-7538799cf6e1)
 
+![Creamed-spinach-recipe](https://github.com/user-attachments/assets/92ed4dfd-eea2-4d8d-bad5-944c63489726)
+
 ![81TOcf5o51L _AC_UF1000,1000_QL80_](https://github.com/user-attachments/assets/a055fd13-4a0a-4f17-b198-dacc42dae404)
 
 ![sweet-potato](https://github.com/user-attachments/assets/8f17d298-e8ca-4ede-b167-bd097ad31a84)

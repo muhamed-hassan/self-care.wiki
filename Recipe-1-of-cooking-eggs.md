@@ -16,3 +16,19 @@
 
 ***
 ***
+
+# Raw eggs:
+
+![whats_in_egg_white_1600x](https://github.com/user-attachments/assets/3e9d20d7-7fd6-460f-9b46-bff4ec16ed81)
+
+***
+
+# Cooking tools:
+
+![98315_henckels-pro-skimmer_210830161425745_pfulodkkzq4n8cb6](https://github.com/user-attachments/assets/4d03b6d8-2cf4-4e7f-b1f4-b6aaec49b4ae)
+
+![71h2CaANdeL _AC_SL1500_](https://github.com/user-attachments/assets/6f891e07-e524-4287-86dd-16bdaed8cc87)
+
+***
+
+# Eating tools:

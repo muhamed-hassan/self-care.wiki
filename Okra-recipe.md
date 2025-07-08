@@ -4,7 +4,7 @@
   - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
   - raw [tomato](https://en.wikipedia.org/wiki/Tomato) sauce 🍅
   - [ghee](https://en.wikipedia.org/wiki/Ghee)
-  - [salt](https://en.wikipedia.org/wiki/Salt)
+  - [salt](https://github.com/muhamed-hassan/self-care/wiki/Salt)
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
   - fill the water by 75% of the pot that insures covering the okra well
 

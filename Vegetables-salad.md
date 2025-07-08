@@ -8,7 +8,7 @@ Dice the vegetables into small eatable pieces, then mix them together as below.
 
 # Seasoning: 
 
-Salt, and cumin
+[Salt](https://github.com/muhamed-hassan/self-care/wiki/Salt), and [cumin](https://en.wikipedia.org/wiki/Cumin)
 
 ***
 ***

@@ -25,9 +25,18 @@
 
 * Can be eaten with [vegetables salad](https://github.com/muhamed-hassan/self-care/wiki/Vegetables-salad) or [tahini salad](https://github.com/muhamed-hassan/self-care/wiki/Tahini-salad)
 
+***
+***
+
+# Cooking tools:
+
 ![98315_henckels-pro-skimmer_210830161425745_pfulodkkzq4n8cb6](https://github.com/user-attachments/assets/4d03b6d8-2cf4-4e7f-b1f4-b6aaec49b4ae)
 
 ![Untitled-design-2023-07-03T163558 020](https://github.com/user-attachments/assets/e0043e73-6923-4f16-9a3f-2a8c83d23029)
+
+***
+
+# Eating tools:
 
 ![vitblecka-plate-white](https://github.com/user-attachments/assets/987e395e-4132-4341-856d-0896e56c0aa3)
 

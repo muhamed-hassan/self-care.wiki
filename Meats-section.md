@@ -4,7 +4,7 @@ Note that [pork 🐷](https://en.wikipedia.org/wiki/Taenia_solium) shall not be 
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 173 ) He has only forbidden to you dead animals, blood, the flesh of swine, and that which has been dedicated to other than Allah. But whoever is forced [by necessity], neither desiring [it] nor transgressing [its limit], there is no sin upon him. Indeed, Allah is Forgiving and Merciful.` [Sura Al-Baqara - Aya 173]
 
-Good taste came from well cleaning beside using fresh vegetables and [salt](https://en.wikipedia.org/wiki/Salt) + [black pepper](https://en.wikipedia.org/wiki/Black_pepper) ONLY and well cooking time. Do not be in rush while cooking. No need for fucken [inventions](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents).
+Good taste came from well cleaning using running water beside using fresh vegetables and [salt](https://github.com/muhamed-hassan/self-care/wiki/Salt) + [black pepper](https://en.wikipedia.org/wiki/Black_pepper) ONLY and well cooking time. Do not be in a rush while cooking. No need for fucken [inventions](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents).
 
 Approximate cooking time on fire is **2 hours** with observation, to disjoint the meat tissues well using proper degree of heat.
 

@@ -18,7 +18,7 @@
 
 * Put the baking tray into the oven under 250 celsius-degree (482 fahrenheit-degrees) for around **30 minutes** with observation till it feels well cooked ✅
 
-* It is eaten with [bread 🥖](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread).
+* Can be eaten with [bread 🥖](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread).
 
 ***
 ***

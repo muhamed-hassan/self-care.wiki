@@ -4,7 +4,7 @@
   - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
   - raw [tomato](https://en.wikipedia.org/wiki/Tomato) sauce 🍅
   - [ghee](https://en.wikipedia.org/wiki/Ghee)
-  - [salt](https://en.wikipedia.org/wiki/Salt)
+  - [salt](https://github.com/muhamed-hassan/self-care/wiki/Salt)
   - fill the water by 75% of the pot that insures covering the lentil well
 
 * Cook it on `medium heat level` while the pot is covered to increase the [pressure](https://en.wikipedia.org/wiki/Pressure) of the [thermal energy](https://en.wikipedia.org/wiki/Thermal_energy) inside the food, hence it'll be cooked well.

@@ -6,6 +6,10 @@
 
 ***
 
+Quantity of ingredients is based on your personal preference.
+
+***
+
 **`Optimal balanced meal consists of:`** ([rice 🍚](https://github.com/muhamed-hassan/self-care/wiki/Sample-of-rice-recipe), OR [bread 🍞 🥖](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread), OR [pasta](https://github.com/muhamed-hassan/self-care/wiki/Samples-of-pasta-recipes)) + (vegetables OR processed dried plants as lentil) + (meat or poultry if any)
 
 What is [**cooking**](https://en.wikipedia.org/wiki/Cooking)?
@@ -14,10 +18,6 @@ What is [**cooking**](https://en.wikipedia.org/wiki/Cooking)?
 ***
 
 Before you start cooking, prepare the raw materials (diced or sliced washed vegetables, washed meat or poultry if any, washed rice, ..., etc) in a separate [bowls](https://github.com/muhamed-hassan/self-care/wiki/Preparation-bowls) before moving them to the final cooking pot, casserole, ..., etc.
-
-***
-
-Quantity of ingredients is based on your personal preference.
 
 ***
 

@@ -9,14 +9,14 @@
 
 * Mix the ingredients together well in a separate [bowl](https://github.com/muhamed-hassan/self-care/wiki/Preparation-bowls).
 
-* Heat 🔥 the oven for **10 minutes** before putting the [casserole](https://github.com/muhamed-hassan/self-care/wiki/Samples-of-casseroles) uncovered
+* Heat 🔥 the oven for **10 minutes** before putting the baking tray
 
-* Add an appropriate amount of liquid [ghee](https://en.wikipedia.org/wiki/Ghee) at the bottom of the casserole
-  - make sure the liquid ghee covers the entire bottom of the casserole
+* Add an appropriate amount of liquid [ghee](https://en.wikipedia.org/wiki/Ghee) at the bottom of the baking tray
+  - make sure the liquid ghee covers the entire bottom of the baking tray
 
-* Add the mixed ingredients into casserole
+* Add the mixed ingredients into the baking tray
 
-* Put the casserole into the oven under 250 celsius-degree (482 fahrenheit-degrees) for around **30 minutes** with observation till it feels well cooked ✅
+* Put the baking tray into the oven under 250 celsius-degree (482 fahrenheit-degrees) for around **30 minutes** with observation till it feels well cooked ✅
 
 * It is eaten with [bread 🥖](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread).
 
@@ -31,7 +31,7 @@
 
 # Cooking tools:
 
-
+![51igA4CHB9L _AC_SL1500_](https://github.com/user-attachments/assets/6cab46a8-ec3e-4360-9391-cad73fd07db8)
 
 ***
 

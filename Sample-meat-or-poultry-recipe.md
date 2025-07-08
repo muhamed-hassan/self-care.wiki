@@ -1,6 +1,6 @@
 # Instructions to cook pieces of meat or poultry:
 
-* Ingredients (quantity is based on your preference):
+* Ingredients:
   - pieces of meat or poultry 🍖 🍗 🥩 🐄 🐑 🐓 🦆 on top of the [casserole](https://github.com/muhamed-hassan/self-care/wiki/Samples-of-casseroles) after mixing them well with the ingredients 
   - slices of peeled [potatoes](https://en.wikipedia.org/wiki/Potato) 🥔
   - slices of peeled [onions](https://en.wikipedia.org/wiki/Onion)
@@ -40,7 +40,7 @@
 
 # Special case that applies on ground-meat ONLY:
 
-* Ingredients (quantity is based on your preference):
+* Ingredients:
   - [ground-meat](https://github.com/muhamed-hassan/self-care/wiki/Meats-section#ground)
   - cubes of peeled [potatoes](https://en.wikipedia.org/wiki/Potato) 🥔
   - cubes of peeled [onions](https://en.wikipedia.org/wiki/Onion)

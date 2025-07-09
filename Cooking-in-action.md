@@ -10,7 +10,7 @@ Quantity of ingredients is based on your personal preference.
 
 ***
 
-**`Optimal balanced meal consists of:`** ([rice 🍚](https://github.com/muhamed-hassan/self-care/wiki/Sample-of-rice-recipe), OR [bread 🍞 🥖](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread), OR [pasta](https://github.com/muhamed-hassan/self-care/wiki/Samples-of-pasta-recipes)) + (vegetables OR processed dried plants as lentil) + (meat or poultry if any)
+**`Optimal balanced meal consists of:`** ([rice 🍚](https://github.com/muhamed-hassan/self-care/wiki/Sample-of-rice-recipe), OR [bread 🍞 🥖](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread), OR [pasta](https://github.com/muhamed-hassan/self-care/wiki/Samples-of-pasta-recipes)) + (vegetables OR grains as lentil) + (meat or poultry if any)
 
 What is [**cooking**](https://en.wikipedia.org/wiki/Cooking)?
 

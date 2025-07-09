@@ -94,6 +94,8 @@ Avoid [livestock feed ☠ 💩 ❌](https://github.com/muhamed-hassan/self-care/
 
 [How to save raw vegetables and fruits in the kitchen safely?](https://github.com/muhamed-hassan/self-care/wiki/Saving-vegetables-and-fruits-outside-the-fridge-safely)
 
+Grains packs (lentil for instance) should be stored in a dry place that have no moisture as vegetables and fruits.
+
 **`Each person`** should has it's own [plate 🍽](https://en.wikipedia.org/wiki/Plate_(dishware)) to eat from it, to avoid being a [countryside savage dog](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents).
 
 You should have the eating-tools during having your meal, like spoon, fork, and knife. Wash your hands well before and after having your meal to avoid being a countryside savage dog using running clean water and soap.

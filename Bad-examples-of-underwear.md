@@ -30,8 +30,6 @@
 
 ![250132_250163_R0017 -6](https://github.com/user-attachments/assets/af044a49-f2e8-469e-bb8e-51fc32a6a5f6)
 
-![L2-webp](https://github.com/user-attachments/assets/e1fa9e7e-e8f3-4d6c-87d8-6899d9846f1b)
-
 ![levao-women-thongs-lace-underwear-tangas](https://github.com/user-attachments/assets/f7d83fed-d47e-49b3-a447-3f95a5e9aa1c)
 
 ![Moretta_T417_bianco_144](https://github.com/user-attachments/assets/dc5f9408-f676-4c0c-9b30-97d437e38a1d)

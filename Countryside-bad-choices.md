@@ -1,22 +1,12 @@
 * [Samples of bad clothes](https://github.com/muhamed-hassan/self-care/wiki/bad-clothes)
 
-![14447555-8375181573975558](https://github.com/user-attachments/assets/f539a2dd-557e-4833-946a-afb106a26151)
-
 ![AdeleFuchsia8_3024x](https://github.com/user-attachments/assets/d6ec0b10-baf2-4b81-9188-992f8ade7c6b)
 
 ![cd307_hotpink](https://github.com/user-attachments/assets/d1f94917-38cd-429b-a7e1-582b2e97390c)
 
 ![DST015_CEM_001_W24_24-10-16_RT_24-10-17_C](https://github.com/user-attachments/assets/fcf7b01f-3319-4e56-a166-6621360fc99e)
 
-![ellolace-sensual-lingerie-bandage-transp_description-18_1445x](https://github.com/user-attachments/assets/eab2c27b-ac9a-445a-a83d-d730c67bfa35)
-
 ![il_fullxfull 3934450932_7l8l](https://github.com/user-attachments/assets/9165d22e-b480-4fe3-8cff-3cf97935e86d)
-
-![017809](https://github.com/user-attachments/assets/a1213e77-254a-49f5-a0a3-8510378bf5d5)
-
-![024494](https://github.com/user-attachments/assets/3b9282a3-27ef-4f30-b4bb-00ea00f79719)
-
-![BummerCatalogueNov_20-211_clipped_rev_1_22baf4cd-6777-4122-8ee8-ca42c3a26e5c](https://github.com/user-attachments/assets/e622e282-e851-4764-bade-51b6bf421b1b)
 
 ![20_c75ac9a8-2b87-4bf6-8efe-56dd438cd3f6](https://github.com/user-attachments/assets/5dc248c6-9df2-4027-9d14-1157169992cb)
 

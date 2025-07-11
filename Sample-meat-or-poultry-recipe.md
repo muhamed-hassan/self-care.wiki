@@ -138,6 +138,10 @@
 
 ***
 
+![maxresdefault](https://github.com/user-attachments/assets/75cb19bb-9442-4162-8375-1908950d880f)
+
+***
+
 # Eating tools:
 
 ![vitblecka-plate-white](https://github.com/user-attachments/assets/987e395e-4132-4341-856d-0896e56c0aa3)

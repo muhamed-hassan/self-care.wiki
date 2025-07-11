@@ -1,19 +1,5 @@
 * [Samples of bad clothes](https://github.com/muhamed-hassan/self-care/wiki/bad-clothes)
 
-![AdeleFuchsia8_3024x](https://github.com/user-attachments/assets/d6ec0b10-baf2-4b81-9188-992f8ade7c6b)
-
-![cd307_hotpink](https://github.com/user-attachments/assets/d1f94917-38cd-429b-a7e1-582b2e97390c)
-
-![DST015_CEM_001_W24_24-10-16_RT_24-10-17_C](https://github.com/user-attachments/assets/fcf7b01f-3319-4e56-a166-6621360fc99e)
-
-![il_fullxfull 3934450932_7l8l](https://github.com/user-attachments/assets/9165d22e-b480-4fe3-8cff-3cf97935e86d)
-
-![20_c75ac9a8-2b87-4bf6-8efe-56dd438cd3f6](https://github.com/user-attachments/assets/5dc248c6-9df2-4027-9d14-1157169992cb)
-
-![thelmna_blouse_delicatefloral](https://github.com/user-attachments/assets/59b95d12-7487-45cc-a3da-9058cbb5d8ce)
-
-![VF-0182-GREN_1_c3d42e5c-8006-49b8-aada-e7ab631cc019](https://github.com/user-attachments/assets/8fec9859-1ff6-4e3a-afee-c7e98a2fe2fd)
-
 ![Banner_0000s_0001_Lucca-Vudor-17](https://github.com/user-attachments/assets/f2aa8985-45b5-4a12-aeb4-640e5d4aaf1f)
 
 ![best-summer-shoes-for-women-scaled](https://github.com/user-attachments/assets/066f7176-b754-4b06-b00f-1f472c2d97ef)

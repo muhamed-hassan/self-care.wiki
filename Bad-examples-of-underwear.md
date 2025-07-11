@@ -60,3 +60,6 @@
 
 ![ellolace-sensual-lingerie-bandage-transp_description-18_1445x](https://github.com/user-attachments/assets/eab2c27b-ac9a-445a-a83d-d730c67bfa35)
 
+![138648_3](https://github.com/user-attachments/assets/2d07ad19-48d2-42e4-ba1c-72a74accf866)
+
+![205158_4](https://github.com/user-attachments/assets/e82a7e1a-385e-48bb-bd45-1ac23cdd7002)

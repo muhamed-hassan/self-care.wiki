@@ -8,13 +8,9 @@
 
 ![ss9](https://github.com/user-attachments/assets/aa163dd6-ae43-4c48-9875-ccdcddfd64cc)
 
-![138648_3](https://github.com/user-attachments/assets/2d07ad19-48d2-42e4-ba1c-72a74accf866)
-
 ![bumblebees-and-books-knee-socks](https://github.com/user-attachments/assets/f345c317-2b81-41f7-a1ff-991f068787e0)
 
 ![FT200-rainbow-front](https://github.com/user-attachments/assets/376235d9-22c0-47a2-8c37-03f5541c73d2)
-
-![205158_4](https://github.com/user-attachments/assets/e82a7e1a-385e-48bb-bd45-1ac23cdd7002)
 
 ![6C14944C-D224-435C-A6B4-3E56B01174FE](https://github.com/user-attachments/assets/4723a374-0bb8-4342-a7d1-99f5aa9dd576)
 

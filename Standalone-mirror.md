@@ -6,4 +6,4 @@
 
 ![1_ac1bd953-06c9-464b-a8ef-0e285da1e865](https://github.com/user-attachments/assets/3935e4a4-25a7-4337-b147-caf844c97643)
 
-![black-free-standing-cheval-mirror-155cm-x-60cm_MM33122-01](https://github.com/user-attachments/assets/8a9c4a95-d8ec-4110-97f9-d69989595cc8)
+![goldArdenChev](https://github.com/user-attachments/assets/1877c584-bc21-472d-bbb7-5d239ea92b8c)

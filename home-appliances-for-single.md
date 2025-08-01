@@ -16,6 +16,7 @@
 * [Kitchen](https://en.wikipedia.org/wiki/Kitchen)
   - is equipped with:
     - [Fridge](https://en.wikipedia.org/wiki/Refrigerator) => **You can clean it via dried cleaning rag not as countryside savage dogs do using running water, then it'll need an immediate maintenance if it's not shutdown completely**
+    - [Cold water dispenser](https://github.com/muhamed-hassan/self-care/wiki/Cold-water-dispenser)
     - You have 2 options for cooking based on your need:
       - [Cooktop](https://en.wikipedia.org/wiki/Cooktop) [2 burners capacity] **`OR`**
       - [Gas stove](https://en.wikipedia.org/wiki/Gas_stove) [3 burners capacity] 

@@ -11,11 +11,12 @@
   - is empty and get equipped upon need AKA having kids 👶
 * Room 3
   - is empty and get equipped upon need AKA having kids 👶
-* [Living](https://en.wikipedia.org/wiki/Living_room) 
+* [Living room](https://en.wikipedia.org/wiki/Living_room) 
   - is equipped with:
     - [sofa](https://en.wikipedia.org/wiki/Couch) beside [desktop computer and small printer](https://github.com/muhamed-hassan/self-care/wiki/Computer-desk-sample)
     - [iron table and iron](https://github.com/muhamed-hassan/self-care/wiki/iron-table-and-iron)
     - [shoe cabinet](https://github.com/muhamed-hassan/self-care/wiki/shoe-cabinet)
+    - [standalone mirror](https://github.com/muhamed-hassan/self-care/wiki/Standalone-mirror)
 * [Kitchen](https://en.wikipedia.org/wiki/Kitchen)
   - is equipped with:
     - [Fridge](https://en.wikipedia.org/wiki/Refrigerator) => **You can clean it via dried cleaning rag not as countryside savage dogs do using running water, then it'll need an immediate maintenance if it's not shutdown completely**

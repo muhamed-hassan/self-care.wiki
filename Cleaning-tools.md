@@ -1,6 +1,19 @@
+# Bathroom:
+
+## Toilet cleaning:
+
 ![61p0P1JEMiL _AC_SL1500_](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/27857b69-abf7-4068-89f6-239381a70e01)
 
+![61hOJkw3YbL](https://github.com/user-attachments/assets/3a8e96c9-5c01-4801-b7da-d164bf6ac6ca)
+
+***
+
 ![91MTQHTEgAL _AC_SL1500_](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/d5c4b610-deac-43f7-a2ef-fc102a0a2b10)
+
+***
+***
+
+# Handling home garbage:
 
 ![71OU4ENgawL _SL1500_](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/fcd7797d-d989-4a04-a387-b7dc9d64d5d7)
 

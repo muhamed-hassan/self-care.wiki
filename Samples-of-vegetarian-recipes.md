@@ -4,7 +4,7 @@
 
 * Potatoes
   - [Mashed potatoes recipe](https://github.com/muhamed-hassan/self-care/wiki/Mashed-potatoes-recipe)
-  -
+  - [Fried potatoes recipe](https://github.com/muhamed-hassan/self-care/wiki/Fried-potatoes-recipe)
 
 * [Legumes](https://en.wikipedia.org/wiki/Legume)
   - [Peas recipe](https://github.com/muhamed-hassan/self-care/wiki/Peas-recipe)

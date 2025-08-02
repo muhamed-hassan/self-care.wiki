@@ -43,6 +43,7 @@
 ![Fried-Chicken-Strips_EXPS_FT24_25184_JR_0301_1](https://github.com/user-attachments/assets/675f9c3b-7c36-414b-94fe-66af6a820d59)
 
 ***
-***
 
+# Eating tools:
 
+![vitblecka-plate-white](https://github.com/user-attachments/assets/987e395e-4132-4341-856d-0896e56c0aa3)

@@ -30,7 +30,7 @@
 
 ![72e2ccc855f24bbaa4ea121de17982ab](https://github.com/user-attachments/assets/9806b6ca-4f7e-49b1-b4cb-9b1eee31808d)
 
-![1-5-webp](https://github.com/user-attachments/assets/b8b1d9d1-c1a6-4b58-abc7-83a0ab880802)
+![chicken-skewer-ingredients](https://github.com/user-attachments/assets/5e0031d1-35b3-4fb2-a434-5d053c440352)
 
 ***
 

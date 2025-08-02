@@ -6,3 +6,6 @@
 
 * [Recipe 1 of frying chicken breast](https://github.com/muhamed-hassan/self-care/wiki/Recipe-1-of-frying-chicken-breast)
 
+***
+
+![friend3-e1422431224829](https://github.com/user-attachments/assets/fe7f1897-825c-4164-bfae-43244a02529e)

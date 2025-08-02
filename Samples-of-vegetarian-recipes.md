@@ -2,7 +2,9 @@
 
 * [Okra recipe](https://github.com/muhamed-hassan/self-care/wiki/Okra-recipe)
 
-* [Potatoes recipe](https://github.com/muhamed-hassan/self-care/wiki/Potatoes-recipe)
+* Potatoes
+  - [Mashed potatoes recipe](https://github.com/muhamed-hassan/self-care/wiki/Potatoes-recipe)
+  -
 
 * [Legumes](https://en.wikipedia.org/wiki/Legume)
   - [Peas recipe](https://github.com/muhamed-hassan/self-care/wiki/Peas-recipe)

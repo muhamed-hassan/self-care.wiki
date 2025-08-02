@@ -24,7 +24,7 @@
 
 ***
 
-# [Breading](https://en.wikipedia.org/wiki/Breadcrumbs#Breading) the strips of chicken breast with raw breadcrumbs
+# [Breading](https://en.wikipedia.org/wiki/Breadcrumbs#Breading) the strips of chicken breast with raw breadcrumbs:
 
 ![breadcrumbs](https://github.com/user-attachments/assets/4c7c4666-043c-4b99-b27d-fb98790449bc)
 
@@ -32,7 +32,13 @@
 
 ***
 
-# Fry it using [deep frying technique](https://github.com/muhamed-hassan/self-care/wiki/Various-methods-in-using-oil-during-frying)
+# Add the breaded strips of chicken breast into a clean tray:
+
+![Agnelli-Aluminum-Flat-Tray_-13 7-x-11](https://github.com/user-attachments/assets/7b433393-b4fa-4d13-bf86-95ce102ffa0f)
+
+***
+
+# Fry it using [deep frying technique](https://github.com/muhamed-hassan/self-care/wiki/Various-methods-in-using-oil-during-frying):
 
 ![Fried-Chicken-Strips_EXPS_FT24_25184_JR_0301_1](https://github.com/user-attachments/assets/675f9c3b-7c36-414b-94fe-66af6a820d59)
 

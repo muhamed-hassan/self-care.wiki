@@ -6,7 +6,13 @@
 
 # Frying tools:
 
-![71YOPL4YARL _AC_SL1500_](https://github.com/user-attachments/assets/ae1a9792-a4cf-44ab-8a96-d059a24139e7)
+![deep-fryer](https://github.com/user-attachments/assets/4a6d2c91-2211-4c9b-a06e-295d1758c567)
+
+![fc36e1c44ec39dba7e2bdab36677b82b2e9973c6-1800x920](https://github.com/user-attachments/assets/14bbd431-4395-4176-ba5f-5ff254c1759f)
+
+![aluminum-tramontina-stock-pots-80114-512ds-64_1000](https://github.com/user-attachments/assets/06da9774-5150-4cbd-a5ef-6ceab79d262d)
+
+![02478-4_1024x1024@2x](https://github.com/user-attachments/assets/122fb89a-5e83-4b34-a1f2-d34d090a70fa)
 
 ![91EIMclzzHL _AC_SL1500_](https://github.com/user-attachments/assets/73108f00-002e-490a-9bbf-643aca801c40)
 

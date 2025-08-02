@@ -4,6 +4,9 @@
   - [salt](https://github.com/muhamed-hassan/self-care/wiki/Salt)
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
 
+* Finalization:
+  - sprinkle some of salt and black pepper over the fried strips of chicken breast 
+
 * Can be eaten with [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread) or [fried potatoes](https://github.com/muhamed-hassan/self-care/wiki/Fried-potatoes-recipe) or [vegan pasta](https://github.com/muhamed-hassan/self-care/wiki/Samples-of-pasta-recipes)
 
 * Can be eaten with [vegetables salad](https://github.com/muhamed-hassan/self-care/wiki/Vegetables-salad) or [tahini salad](https://github.com/muhamed-hassan/self-care/wiki/Tahini-salad)

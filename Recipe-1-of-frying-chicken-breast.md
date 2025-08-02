@@ -28,6 +28,8 @@
 
 ![breadcrumbs](https://github.com/user-attachments/assets/4c7c4666-043c-4b99-b27d-fb98790449bc)
 
+![german-bread-dumplings-step-9](https://github.com/user-attachments/assets/e51cf925-5677-4641-959e-32d63222b957)
+
 ***
 
 # Fry it using [deep frying technique](https://github.com/muhamed-hassan/self-care/wiki/Various-methods-in-using-oil-during-frying)

@@ -2,7 +2,7 @@
   - cubes of chicken breast
   - cubes of peeled [onions](https://en.wikipedia.org/wiki/Onion)
   - cubes of [tomato](https://en.wikipedia.org/wiki/Tomato) 🍅
-  - [ghee](https://en.wikipedia.org/wiki/Ghee) in a liquid state
+  - [ghee](https://en.wikipedia.org/wiki/Ghee)
   - [salt](https://github.com/muhamed-hassan/self-care/wiki/Salt)
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
   - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **

@@ -1,8 +1,4 @@
-### `Fried potatoes` that can be eaten along with [vegetables salad](https://github.com/muhamed-hassan/self-care/wiki/Vegetables-salad) or [tahini salad](https://github.com/muhamed-hassan/self-care/wiki/Tahini-salad).
-
-![AR-35963-french-fried-potatoes-DDMFS-Beauty-3x4-3cdc08f0a9d64bb785fa2564425fe4dd](https://github.com/user-attachments/assets/f2c420d9-4483-48fe-86c4-49ab8e31a4ab)
-
-![crispiest-potato-chips](https://github.com/user-attachments/assets/30d16bf0-47bb-4190-aa0f-46b4e10771b1)
+`Fried potatoes` that can be eaten along with [vegetables salad](https://github.com/muhamed-hassan/self-care/wiki/Vegetables-salad) or [tahini salad](https://github.com/muhamed-hassan/self-care/wiki/Tahini-salad).
 
 ***
 ***
@@ -24,6 +20,10 @@
 ***
 
 # Fry it using [deep frying technique](https://github.com/muhamed-hassan/self-care/wiki/Various-methods-in-using-oil-during-frying)
+
+![AR-35963-french-fried-potatoes-DDMFS-Beauty-3x4-3cdc08f0a9d64bb785fa2564425fe4dd](https://github.com/user-attachments/assets/f2c420d9-4483-48fe-86c4-49ab8e31a4ab)
+
+![crispiest-potato-chips](https://github.com/user-attachments/assets/30d16bf0-47bb-4190-aa0f-46b4e10771b1)
 
 ***
 

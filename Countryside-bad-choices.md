@@ -1,5 +1,3 @@
-* [Samples of bad clothes](https://github.com/muhamed-hassan/self-care/wiki/bad-clothes)
-
 * [Samples of bad footwear](https://github.com/muhamed-hassan/self-care/wiki/bad-footwear)
 
 ***

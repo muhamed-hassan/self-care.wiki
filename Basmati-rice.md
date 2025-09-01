@@ -19,6 +19,12 @@ You have to cook it using `low heat level` till it becomes well cooked.
 
 ***
 
+# After cooking:
+
+![How-to-Cook-Basmati-Rice-08](https://github.com/user-attachments/assets/dbc84b67-7bc1-4143-a4d6-d1a84d588618)
+
+***
+
 # Eating tools:
 
 ![ikea-365-bowl-rounded-sides-white__0712934_pe729146_s5](https://github.com/user-attachments/assets/d5b32d58-1e92-4159-af29-3d5487dc6547)

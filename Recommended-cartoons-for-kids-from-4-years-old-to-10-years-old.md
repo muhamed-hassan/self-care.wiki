@@ -1,4 +1,6 @@
-![donald-duck-disney](https://github.com/user-attachments/assets/7b30633e-722d-4037-9e9e-0537c907edc6)
+![600077-webp](https://github.com/user-attachments/assets/ff0b7f42-b728-4ca7-ac52-0ea7375c1c35)
+
+![aedda1137d77fcd3fd8bdc8cda8e09fd_7df1b70ec47e965267e240699b793148](https://github.com/user-attachments/assets/5447bf0f-dca8-4dc3-95cb-ed17c6eafe2c)
 
 ![lion-king](https://github.com/user-attachments/assets/a43a66f7-0418-45c7-b91a-70440b2b96fb)
 

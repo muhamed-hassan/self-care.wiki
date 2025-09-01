@@ -1,3 +1,4 @@
+![Authentic_Jammu_R S _Pura_Basmati_Rice_Aromatic_Bliss_-_Hamiast-51791_840](https://github.com/user-attachments/assets/c5674be8-b192-4074-be53-36561ea51889)
 
 # [Basmati](https://en.wikipedia.org/wiki/Basmati): **`it takes around 20 minutes on fire 🔥`**
 

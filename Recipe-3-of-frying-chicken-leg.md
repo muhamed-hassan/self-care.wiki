@@ -17,7 +17,7 @@
 
 # Raw chicken leg preparation:
 
-
+![Chicken_Leg_2-e3ec26694121](https://github.com/user-attachments/assets/5fd16bf9-426a-4aa9-bc36-fcdb23afaef2)
 
 ***
 

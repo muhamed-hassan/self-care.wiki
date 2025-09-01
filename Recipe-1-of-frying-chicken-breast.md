@@ -1,5 +1,5 @@
 * Ingredients:
-  - cleaned chicken breast via running water
+  - cleaned skinless chicken breast via running water
   - [breadcrumbs](https://en.wikipedia.org/wiki/Breadcrumbs) 
   - [salt](https://github.com/muhamed-hassan/self-care/wiki/Salt)
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)

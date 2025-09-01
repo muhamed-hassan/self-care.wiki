@@ -27,6 +27,12 @@ You have to cook it using `low heat level` till it becomes well cooked.
 
 ***
 
+# After cooking:
+
+![how-to-cook-rice](https://github.com/user-attachments/assets/fbe559ca-8845-4b31-9cfc-2fc2b91bd376)
+
+***
+
 # Eating tools:
 
 ![ikea-365-bowl-rounded-sides-white__0712934_pe729146_s5](https://github.com/user-attachments/assets/d5b32d58-1e92-4159-af29-3d5487dc6547)

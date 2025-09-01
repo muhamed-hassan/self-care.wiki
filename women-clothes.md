@@ -15,6 +15,10 @@ Be a good person ✅ by having **`Saint Mary ✝ (Mariam in Arabic)`** a good ex
 ![ex3gdkweqihcXX1](https://github.com/user-attachments/assets/6b436570-1488-4c43-a1ef-7ca0a0cf0255)
 
 ***
+
+It's recommended to select cotton ones when buying shirts.
+
+***
 ***
 
 # Cold weather:

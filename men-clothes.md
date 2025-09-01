@@ -1,6 +1,10 @@
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 14 ) Beautified for people is the love of that which they desire - of women and sons, heaped-up sums of gold and silver, fine branded horses, and cattle and tilled land. That is the enjoyment of worldly life, but Allah has with Him the best return.` [Sura Aal-Imran - Aya 14]
 
 ***
+
+It's recommended to select cotton ones when buying shirts.
+
+***
 ***
 
 # Cold weather:

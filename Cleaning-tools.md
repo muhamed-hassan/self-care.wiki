@@ -8,7 +8,11 @@
 
 ***
 
+## Floor cleaning:
+
 ![91MTQHTEgAL _AC_SL1500_](https://github.com/muhamed-hassan/production_deployment_syndrome/assets/17825804/d5c4b610-deac-43f7-a2ef-fc102a0a2b10)
+
+![fpc_80355258_master_preview](https://github.com/user-attachments/assets/ade33392-c9f9-489a-b337-146d403b4664)
 
 ***
 ***

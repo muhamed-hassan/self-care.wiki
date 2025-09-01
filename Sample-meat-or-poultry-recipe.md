@@ -4,9 +4,10 @@
   - [Recipe 1](https://github.com/muhamed-hassan/self-care/wiki/Recipe-1-of-ground-meat)
   - [Recipe 2](https://github.com/muhamed-hassan/self-care/wiki/Recipe-2-of-ground-meat) [Fillo dough with ground meat]
 
-* Chicken breast
+* Chicken
   - [Recipe 1](https://github.com/muhamed-hassan/self-care/wiki/Recipe-1-of-frying-chicken-breast)
   - [Recipe 2](https://github.com/muhamed-hassan/self-care/wiki/Recipe-2-of-cooking-chicken-breast)
+  - [Recipe 3](https://github.com/muhamed-hassan/self-care/wiki/Recipe-3-of-frying-chicken-leg)
 
 ***
 

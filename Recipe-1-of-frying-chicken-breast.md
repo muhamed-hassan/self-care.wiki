@@ -5,6 +5,7 @@
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
 
 * Finalization:
+  - squeeze some [lemon](https://en.wikipedia.org/wiki/Lemon) or [lime](https://en.wikipedia.org/wiki/Lime_(fruit)) based on your preference
   - sprinkle some of salt and black pepper over the fried strips of chicken breast 
 
 * Can be eaten with [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread) or [fried potatoes](https://github.com/muhamed-hassan/self-care/wiki/Fried-potatoes-recipe) or [vegan pasta](https://github.com/muhamed-hassan/self-care/wiki/Samples-of-pasta-recipes)

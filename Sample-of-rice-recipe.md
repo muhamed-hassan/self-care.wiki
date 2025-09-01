@@ -32,3 +32,10 @@ You have to cook it using `low heat level` till it becomes well cooked.
 ![ikea-365-bowl-rounded-sides-white__0712934_pe729146_s5](https://github.com/user-attachments/assets/d5b32d58-1e92-4159-af29-3d5487dc6547)
 
 ![Soup_Spoon](https://github.com/user-attachments/assets/3fcf54c4-94a7-497e-9b49-152a96679a56)
+
+***
+***
+***
+***
+
+Another unusual type of rice called [basmati](https://github.com/muhamed-hassan/self-care/wiki/Basmati-rice) can be tried if you want.

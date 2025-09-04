@@ -1,5 +1,7 @@
 ![bigstock-Close-Up-Of-Jasmine-Rice-On-Da-271985698](https://github.com/user-attachments/assets/97a97614-f28b-4b14-a1d4-1cf704eac9ba)
 
+![vermicelli-pasta-texture-background-traditional-italian-food](https://github.com/user-attachments/assets/038173b9-5a9e-402b-b345-400fd78058a4)
+
 # [Rice](https://en.wikipedia.org/wiki/Rice): **`it takes around 30 minutes on fire 🔥`**
 
 * washed rice

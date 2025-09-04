@@ -20,7 +20,7 @@ You have to cook it using `low heat level` till it becomes well cooked.
 
 ![013d5947-1aec-4685-9eb4-2e6026811dab_1338076631](https://github.com/user-attachments/assets/5b7e6ba7-e9c1-4999-ae95-603990caaad5)
 
-
+![633945_main](https://github.com/user-attachments/assets/b06f567f-ec1e-4841-9f9a-d418e57cd5ce)
 
 ***
 

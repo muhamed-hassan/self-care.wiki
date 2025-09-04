@@ -44,4 +44,8 @@ You have to cook it using `low heat level` till it becomes well cooked.
 ***
 ***
 
-Another unusual type of rice called [basmati](https://github.com/muhamed-hassan/self-care/wiki/Basmati-rice) can be tried if you want.
+# Another rice recipes:
+
+* [Rice with vermicelli recipe](https://github.com/muhamed-hassan/self-care/wiki/Rice-with-vermicelli-recipe) 
+
+* Unusual type of rice called [basmati](https://github.com/muhamed-hassan/self-care/wiki/Basmati-rice) can be tried if you want

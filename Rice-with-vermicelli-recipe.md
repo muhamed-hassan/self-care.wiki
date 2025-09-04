@@ -34,7 +34,7 @@ You have to cook it using `low heat level` till it becomes well cooked.
 
 # After cooking:
 
-
+![IMG_20161013_134632](https://github.com/user-attachments/assets/05de5881-c69c-48c2-9614-c31ed65f9709)
 
 ***
 

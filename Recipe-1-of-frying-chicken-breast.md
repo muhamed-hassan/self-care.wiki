@@ -1,6 +1,6 @@
 * Ingredients:
   - cleaned skinless chicken breast via running water
-  - [breadcrumbs](https://en.wikipedia.org/wiki/Breadcrumbs) 
+  - breadcrumbs or wheat flour
   - [salt](https://github.com/muhamed-hassan/self-care/wiki/Salt)
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
 
@@ -25,17 +25,7 @@
 
 ***
 
-# [Breading](https://en.wikipedia.org/wiki/Breadcrumbs#Breading) the strips of chicken breast with raw breadcrumbs:
-
-![breadcrumbs](https://github.com/user-attachments/assets/4c7c4666-043c-4b99-b27d-fb98790449bc)
-
-![german-bread-dumplings-step-9](https://github.com/user-attachments/assets/e51cf925-5677-4641-959e-32d63222b957)
-
-***
-
-# Add the breaded strips of chicken breast into a clean tray:
-
-![Agnelli-Aluminum-Flat-Tray_-13 7-x-11](https://github.com/user-attachments/assets/7b433393-b4fa-4d13-bf86-95ce102ffa0f)
+# [Breading](https://github.com/muhamed-hassan/self-care/wiki/Breading) the strips of chicken breast with raw breadcrumbs, then add the breaded strips of chicken breast into a clean tray
 
 ***
 

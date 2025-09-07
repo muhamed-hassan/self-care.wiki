@@ -1,6 +1,6 @@
 * Ingredients:
   - cleaned skinless chicken leg via running water
-  - breadcrumbs 
+  - breadcrumbs or wheat flour
   - [salt](https://github.com/muhamed-hassan/self-care/wiki/Salt)
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
 

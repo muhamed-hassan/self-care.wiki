@@ -38,7 +38,7 @@
 
 # Recommendations for kids from 4 years old to 10 years old:
 
-* [self-toys 🔫 🧸 ✅](https://github.com/muhamed-hassan/self-care/wiki/Recommended-toys-for-kids-from-4-years-old-till-10-years-old)
+* [Comics and self-toys 🔫 🧸 ✅](https://github.com/muhamed-hassan/self-care/wiki/Recommended-toys-for-kids-from-4-years-old-till-10-years-old)
 
 * [Cartoons](https://github.com/muhamed-hassan/self-care/wiki/Recommended-cartoons-for-kids-from-4-years-old-to-10-years-old)
 

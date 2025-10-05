@@ -2,8 +2,6 @@
 
 ![tp-how-to-trim-your-sideburnss-2](https://github.com/user-attachments/assets/b129b504-7403-4a04-a2b6-b3e85baa934a)
 
-![GX9fp9iMeD-ceNuu6ykRsigeDkTrTtnIAS9Ay8IQJEc](https://github.com/user-attachments/assets/c66be450-a6b8-4d3f-b5c0-20eda9c7fa51)
-
 ![how-to-beard-styles-red-long-without-mustache](https://github.com/user-attachments/assets/cf9616a0-66fe-4895-b55a-d1e132d6bc45)
 
 ![AMP_img_5efec4016bdde](https://github.com/user-attachments/assets/92dca656-0957-453b-bbac-b3b7798be36d)
@@ -17,7 +15,5 @@
 ![07-long-top-with-undercut](https://github.com/user-attachments/assets/fa90f0d8-5c6f-407b-8db3-8b5b5e995336)
 
 ![15-top-knot](https://github.com/user-attachments/assets/0d2e74f8-26b0-43e2-a015-14210567cfec)
-
-![mens_barbershop_Taper_Fade_comb_over](https://github.com/user-attachments/assets/ab9c4f32-cf03-4fe0-a74e-01e4ac94b19a)
 
 ![The-Soft-Transition-Burst-Fade-Haircut-with-Elegance-895x1024](https://github.com/user-attachments/assets/9885af69-2dd6-4253-b658-12f448888708)

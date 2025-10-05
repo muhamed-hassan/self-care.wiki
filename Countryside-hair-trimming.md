@@ -1,3 +1,13 @@
+![burst-fade-mullet](https://github.com/user-attachments/assets/609375f8-af58-453a-bf3f-391643eb2965)
+
+![curly-hair-mullet-men](https://github.com/user-attachments/assets/8ca1d3c2-e7ee-4c78-a58a-aa0976659cdc)
+
+![middle-part-mullet](https://github.com/user-attachments/assets/2eeb21ae-6bfc-4c45-b4f0-c6aed92938f7)
+
+![man-modern-mullet-hairstyle](https://github.com/user-attachments/assets/3077045d-b2c2-4f56-bb6c-64decccbbbd2)
+
+![stylish-young-man-with-curly-hair-beard-min-scaled](https://github.com/user-attachments/assets/68f66117-5d2e-4ab5-9217-89095bb955f8)
+
 ![avc-mpg-card-how-to-trim-sideburns-long](https://github.com/user-attachments/assets/7f98129c-e846-4e2a-ad8b-06441c4409bc)
 
 ![tp-how-to-trim-your-sideburnss-2](https://github.com/user-attachments/assets/b129b504-7403-4a04-a2b6-b3e85baa934a)

@@ -17,3 +17,26 @@
 * Move the bread to the oven for **20 minutes**
 
 * Can be eaten with [vegetables salad](https://github.com/muhamed-hassan/self-care/wiki/Vegetables-salad) or [tahini salad](https://github.com/muhamed-hassan/self-care/wiki/Tahini-salad)
+
+***
+***
+
+# Bread types:
+
+![IMG_6080](https://github.com/user-attachments/assets/4ab73c38-1cca-47fe-a45f-077cc0dcf0c8)
+
+![Baladi-Bread-small-8-pcs-1-scaled](https://github.com/user-attachments/assets/5221c61c-f220-415d-8f74-d6c793924140)
+
+***
+
+# Cooking tools:
+
+![1 1_Bakeware_Halfrack_BLACK_1080x](https://github.com/user-attachments/assets/03c46204-5de0-4ff8-91b3-993a8100196f)
+
+![61czsycCwPL _AC_SL1500_](https://github.com/user-attachments/assets/4cab99bf-238e-4ac6-8f46-0012453e5c6a)
+
+***
+
+# Eating tools:
+
+![vitblecka-plate-white](https://github.com/user-attachments/assets/987e395e-4132-4341-856d-0896e56c0aa3)

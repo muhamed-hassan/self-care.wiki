@@ -10,7 +10,7 @@
   - mix the ground-meat with the grinded onions well, then add salt and black pepper
 
 * Prepare the bread before moving it to the oven
-  - open it using cooking knife till its half
+  - open it using kitchen scissor till its half
   - fill it with the prepared ground-meat
   - polish the bread from the 2 sides using the liquid ghee
 

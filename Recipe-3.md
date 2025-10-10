@@ -26,6 +26,16 @@
 ***
 ***
 
+# Onion preparation:
+
+![32763_main](https://github.com/user-attachments/assets/d3575491-d5da-456d-a6d5-bf95076d2f01)
+
+![Stainless-Steel-Grater-Onion-Slicer-Vegetable-Kitchen-Cutter-Food-Shredder](https://github.com/user-attachments/assets/0345952c-5e56-4379-9b36-c3d6b4cebe63)
+
+![How-Chefs-Cut-an-Onion-FT-BLOG0925-grate](https://github.com/user-attachments/assets/4c014754-3cd7-4d37-b171-80c045111baf)
+
+***
+
 # Bread types:
 
 ![IMG_6080](https://github.com/user-attachments/assets/4ab73c38-1cca-47fe-a45f-077cc0dcf0c8)

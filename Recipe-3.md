@@ -10,7 +10,7 @@
   - proper heat in the oven is 200 celsius-degree (392 fahrenheit-degrees)
 
 * Prepare the ground-meat
-  - mix the ground-meat with the grinded onions well, then add salt and black pepper
+  - mix the ground-meat with the grinded onions well in a bowl, then add salt and black pepper
 
 * Prepare the bread before moving it to the oven
   - open it using kitchen scissor till its half

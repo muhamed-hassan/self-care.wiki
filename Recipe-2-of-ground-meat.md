@@ -12,6 +12,7 @@
     - make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) on `high heat level` while the pot is uncovered upon need.
 
 * Heat 🔥 the oven for **10 minutes**
+  - proper heat in the oven is 200 celsius-degree (392 fahrenheit-degrees)
 
 * Adding the sheets of fillo dough:
   - add sheet by sheet into the baking tray while you cover each one with some of milk using a spoon to do that to add some moisture to it

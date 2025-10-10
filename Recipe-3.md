@@ -16,6 +16,8 @@
 
 * Move the bread to the oven for **20 minutes**
 
+* Can be eaten with [fried potatoes](https://github.com/muhamed-hassan/self-care/wiki/Fried-potatoes-recipe)
+
 * Can be eaten with [vegetables salad](https://github.com/muhamed-hassan/self-care/wiki/Vegetables-salad) or [tahini salad](https://github.com/muhamed-hassan/self-care/wiki/Tahini-salad)
 
 ***

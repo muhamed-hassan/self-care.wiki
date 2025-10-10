@@ -6,6 +6,9 @@
   - [salt](https://github.com/muhamed-hassan/self-care/wiki/Salt)
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
 
+* Heat 🔥 the oven for **10 minutes**
+  - proper heat in the oven is 200 celsius-degree (392 fahrenheit-degrees)
+
 * Prepare the ground-meat
   - mix the ground-meat with the grinded onions well, then add salt and black pepper
 

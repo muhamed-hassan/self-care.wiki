@@ -40,9 +40,17 @@
 
 ***
 
+# Shaped dough:
+
+You have to cover it using a towel, then let it rest for **1 hour** until it ferments
+
+![homemade-pizza-dough](https://github.com/user-attachments/assets/647b2587-c7a1-45ca-9c71-ebcbecde28b6)
+
+***
+
 # Fermented dough:
 
-![Die-Gärung-der-Pizza-scaled](https://github.com/user-attachments/assets/0a00e281-88d7-42e2-bf18-d31efc3c4237)
+![the-perfecr-yeast-dough-recipe-1-scaled](https://github.com/user-attachments/assets/6e88d5c2-9f7e-460d-82b3-4392776a6176)
 
 ***
 

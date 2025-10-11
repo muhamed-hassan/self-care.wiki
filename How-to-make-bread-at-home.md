@@ -40,6 +40,12 @@
 
 ***
 
+# Fermented dough:
+
+![Die-Gärung-der-Pizza-scaled](https://github.com/user-attachments/assets/0a00e281-88d7-42e2-bf18-d31efc3c4237)
+
+***
+
 # Shaping the raw bread:
 
 You have to spread some wheat flour on the baking table to avoid sticking the dough into it.

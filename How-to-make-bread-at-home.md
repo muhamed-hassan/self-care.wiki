@@ -10,7 +10,7 @@
   - leave the dough for **1 hour** until it ferments
 
 * You can shape the bread based on your personal preference, then add it to the baking tray
-  - you might need XXX 
+  - you might need wooden roller
 
 * Heat 🔥 the oven for 10 minutes
   - proper heat in the oven is 200 celsius-degree (392 fahrenheit-degrees)

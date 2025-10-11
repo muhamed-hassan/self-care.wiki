@@ -9,6 +9,9 @@
     - knead the dough with your hands manually for around **15 minutes** OR in the kneading machine for around **5 minutes**
   - leave the dough for **1 hour** until it ferments
 
+* You can shape the bread based on your personal preference, then add it to the baking tray
+  - you might need XXX 
+
 * Heat 🔥 the oven for 10 minutes
   - proper heat in the oven is 200 celsius-degree (392 fahrenheit-degrees)
 
@@ -18,3 +21,24 @@
 * How to save it safely for future use
   - let it rest a bit outside the oven till it cool down a bit
   - add it into plastic bag, then into the freezer for long term usage
+
+***
+
+# Ingredients:
+
+![Wheat-Flour-Title-Page](https://github.com/user-attachments/assets/9cb5166e-bd52-4ff8-9aa2-411901dbf4b6)
+
+
+## Manual method:
+
+
+
+## Automated method:
+
+![c37195dd-1d62-4e7f-a55e-8badf6c4f169_size3840_cropCenter](https://github.com/user-attachments/assets/dce8c380-42fc-4bba-b187-b3e1ee7a85d9)
+
+***
+
+# Baking tray:
+
+![1 1_Bakeware_Halfrack_BLACK_1080x](https://github.com/user-attachments/assets/03c46204-5de0-4ff8-91b3-993a8100196f)

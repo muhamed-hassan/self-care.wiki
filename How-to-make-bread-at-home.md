@@ -28,6 +28,7 @@
 
 ![Wheat-Flour-Title-Page](https://github.com/user-attachments/assets/9cb5166e-bd52-4ff8-9aa2-411901dbf4b6)
 
+![active-vs-dry-yeast-036](https://github.com/user-attachments/assets/b796e34a-a4a8-403b-9860-1221bfc5957b)
 
 ## Manual method:
 

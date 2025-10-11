@@ -1,7 +1,7 @@
 * Ingredients:
-  - wheat flour
+  - [wheat flour](https://en.wikipedia.org/wiki/Wheat_flour)
   - water
-  - yeast in powder form
+  - dried yeast
 
 * Dough preparation:
   - the ratio of wheat flour to water is 1 to 1/2

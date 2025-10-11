@@ -30,13 +30,21 @@
 
 ![active-vs-dry-yeast-036](https://github.com/user-attachments/assets/b796e34a-a4a8-403b-9860-1221bfc5957b)
 
-## Manual method:
+## Manual method of kneading the dough:
 
+![2035224649](https://github.com/user-attachments/assets/c5203a49-6c2c-4b10-bf22-bf319cb21189)
 
-
-## Automated method:
+## Automated method of kneading the dough:
 
 ![c37195dd-1d62-4e7f-a55e-8badf6c4f169_size3840_cropCenter](https://github.com/user-attachments/assets/dce8c380-42fc-4bba-b187-b3e1ee7a85d9)
+
+***
+
+# Shaping the raw bread:
+
+You have to spread some wheat flour on the baking table to avoid sticking the dough into it.
+
+
 
 ***
 

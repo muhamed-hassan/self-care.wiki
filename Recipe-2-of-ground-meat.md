@@ -20,7 +20,7 @@
   - do the same process of adding the sheets of the fillo dough
   - brush the last sheet with some liquid ghee
 
-* Leave it for around **30 minutes** with observation
+* Leave it for around **20 minutes** with observation
 
 * Can be eaten with [vegetables salad](https://github.com/muhamed-hassan/self-care/wiki/Vegetables-salad) or [tahini salad](https://github.com/muhamed-hassan/self-care/wiki/Tahini-salad)
 

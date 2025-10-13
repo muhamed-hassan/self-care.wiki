@@ -18,6 +18,7 @@
   - add sheet by sheet into the baking tray while you cover each one with some of milk using a spoon to do that to add some moisture to it
   - add the ground meat when your reach to the half quantity of the fillo dough
   - do the same process of adding the sheets of the fillo dough
+  - brush the last sheet with some liquid ghee
 
 * Leave it for around **30 minutes** with observation
 

@@ -36,6 +36,12 @@
 
 ***
 
+# Flattened dough:
+
+![img_5e80919cdcd0c](https://github.com/user-attachments/assets/d7f53eba-b805-41ea-aff0-631f988f3fcd)
+
+***
+
 # Cooking tools:
 
 ![1 1_Bakeware_Halfrack_BLACK_1080x](https://github.com/user-attachments/assets/03c46204-5de0-4ff8-91b3-993a8100196f)

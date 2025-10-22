@@ -55,6 +55,8 @@ It's recommended to select cotton ones when buying shirts.
 
 ***
 
+It's recommended to follow this [`guide`](https://github.com/muhamed-hassan/self-care/wiki/Keeping-a-healthy-hair) for a health hair.
+
 # Hair care:
 
 ![71s4ej71miL _SL1500_](https://github.com/user-attachments/assets/30ca99e2-dec0-476c-9f65-ecca7f4caec3)
@@ -70,8 +72,6 @@ It's recommended to select cotton ones when buying shirts.
 ![61HAWNJQ+sL _AC_SL1002_](https://github.com/user-attachments/assets/77bb72b4-e4b8-413b-baf2-a9460d989ead)
 
 ![61-P9OaeVeL _AC_SL1500_](https://github.com/user-attachments/assets/85a432d7-2c5d-472c-a4a5-16ccaf618242)
-
-***
 
 # Sample of a clean head-cover (Veil): 
 

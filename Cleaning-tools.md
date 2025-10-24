@@ -93,3 +93,7 @@
 ***
 
 # Insecticides:
+
+![187660_main-avif](https://github.com/user-attachments/assets/f3618fb1-a11a-4478-b5bd-f22666185e38)
+
+![01196994_688182_bw-avif](https://github.com/user-attachments/assets/80100795-2892-4619-8875-4ee19cd7d56b)

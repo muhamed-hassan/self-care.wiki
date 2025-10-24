@@ -94,6 +94,8 @@
 
 # Insecticides:
 
-![187660_main-avif](https://github.com/user-attachments/assets/f3618fb1-a11a-4478-b5bd-f22666185e38)
+![Doom Defend Crawling Insects 300ml_630x800 pixels](https://github.com/user-attachments/assets/6132df62-41a9-416f-8a5c-309b68b762d0)
 
-![01196994_688182_bw-avif](https://github.com/user-attachments/assets/80100795-2892-4619-8875-4ee19cd7d56b)
+![Doom Extreme Flying Insects 300ml_630x800 pixels](https://github.com/user-attachments/assets/a7abbc87-fa47-4635-b92e-4ea29f385379)
+
+

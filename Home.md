@@ -4,7 +4,7 @@ Having a [shower](https://en.wikipedia.org/wiki/Shower) via warm (acceptable tem
 
 ***
 
-It's recommended ✅ to have a spoon 🥄 of honey 🍯 with cup of water at the morning before going to work. Then you can eat the lunch when you get back to home.
+It's recommended ✅ to have a spoon 🥄 of [honey 🍯](https://github.com/muhamed-hassan/self-care/wiki/Information-about-honey) with cup of water at the morning before going to work. Then you can eat the lunch when you get back to home.
 
 You can eat the 3 meals freely during the 2 days of the weekend.
 

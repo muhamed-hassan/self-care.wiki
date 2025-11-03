@@ -33,6 +33,8 @@
 
 ![Glass_of_milk](https://github.com/user-attachments/assets/bc55bcf6-c6df-46fd-89d8-c14ff8bdff2e)
 
+![Ghee](https://github.com/user-attachments/assets/bc64d26c-e504-4607-8b6f-20b0f8d08926)
+
 ![Soup_Spoon](https://github.com/user-attachments/assets/3fcf54c4-94a7-497e-9b49-152a96679a56)
 
 ***

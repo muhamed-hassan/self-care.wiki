@@ -15,7 +15,7 @@
   - proper heat in the oven is 200 celsius-degree (392 fahrenheit-degrees)
 
 * Adding the sheets of fillo dough:
-  - add sheet by sheet into the baking tray while you cover each one with some of milk using a spoon to do that to add some moisture to it
+  - add sheet by sheet into the baking tray while you cover each one with some milk or liquid ghee using a spoon to do that to add some moisture to it
   - add the ground meat when your reach to the half quantity of the fillo dough
   - do the same process of adding the sheets of the fillo dough
   - brush the last sheet with some liquid ghee

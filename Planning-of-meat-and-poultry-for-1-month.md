@@ -1,0 +1,1 @@
+# How to freeze it safely using freezer bags during that period in the freezer?

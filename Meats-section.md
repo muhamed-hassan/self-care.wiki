@@ -38,6 +38,10 @@ Also keep away from uneatable parts in the animal. Just check the below eatable 
   - in eatable pieces as a leg or a breast
 
 ***
+
+[Planning of meat and poultry for 1 month](https://github.com/muhamed-hassan/self-care/wiki/Planning-of-meat-and-poultry-for-1-month)
+
+***
 *** 
 
 # Beef 🐄 meat:

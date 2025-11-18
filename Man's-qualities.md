@@ -1,3 +1,7 @@
+The proper period ✅ of buying a flat plus its preparation is **`5 years`** after graduation, not as the case globally 🌍 due to the [terrorism of countryside savage dogs ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌ and their fake money ☠](https://github.com/muhamed-hassan/safe_planet/wiki/mercenaries-of-private%E2%80%90sector). Besides having a proper balance ✅ in your bank account 💰.
+
+***
+
 # Questions to be asked via a counselor:
 
 * Checking the [signs of fagots ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-fagots) before letting him entering the home.
@@ -36,3 +40,8 @@ Also teach yourselves to be a good husband and wife beside father and mother in 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 235 ) There is no blame upon you for that to which you [indirectly] allude concerning a proposal to women or for what you conceal within yourselves. Allah knows that you will have them in mind. But do not promise them secretly except for saying a proper saying. And do not determine to undertake a marriage contract until the decreed period reaches its end. And know that Allah knows what is within yourselves, so beware of Him. And know that Allah is Forgiving and Forbearing.` [Sura Al-Baqara - Aya 235]
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 189 ) They ask you, [O Muhammad], about the new moons. Say, "They are measurements of time for the people and for Hajj." And it is not righteousness to enter houses from the back, but righteousness is [in] one who fears Allah. And enter houses from their doors. And fear Allah that you may succeed.` [Sura Al-Baqara - Aya 189]
+
+![1087513](https://github.com/user-attachments/assets/e332711d-2d3f-41d3-800c-9c83e7c20893)
+
+
+

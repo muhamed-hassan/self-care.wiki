@@ -93,8 +93,6 @@ It's recommended to follow this [`guide`](https://github.com/muhamed-hassan/self
 
 ![71UWCyXrMlL _AC_SX569_](https://github.com/user-attachments/assets/d7ef8154-36db-4322-a29e-804e46e30964)
 
-![3_bc222108-0ed2-4cc5-83a9-a5630ccd08f9](https://github.com/user-attachments/assets/631bb26e-f04d-4bb6-9e35-0aca9bfaa450)
-
 ![61XYFMmFjhL _AC_SL1500_](https://github.com/user-attachments/assets/8bd2ff96-bd9b-4e29-ab13-0c4100f5d54c)
 
 ![71GmMtygJcL _AC_SX522_](https://github.com/user-attachments/assets/67492e66-d654-4944-9a6f-288dd66ef826)

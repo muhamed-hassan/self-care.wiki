@@ -81,6 +81,10 @@ You do not have to go to [summer resorts ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 �
 
 Note that you have to marry someone from the same the nationality as yourself, besides your religion (islam OR christianity) as yourself.
 
+### If you felt incompatibility (uncomfortable with the female ♀️ as a future wife) during any stage of the pre-marriage process:
+
+Then you can stop 🚫 the process and tell the female's counselor that there is no compatibility and you'll stop the process, then thank them for their time.
+
 ***
 
 # Note to [males](https://en.wikipedia.org/wiki/Male) ♂️ who turned to MEN 💪 🧠:

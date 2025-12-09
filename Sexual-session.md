@@ -76,7 +76,7 @@ It's not necessary to enter the penis into the vagina on the first time or every
 
 ***
 
-It's recommended to have it **one time per week** ✅ during the weekend till you feel both are satisfied to end it. Please do not follow the savage manners of countryside savage dogs that do their shit every hour ❌ because of their emptiness and fake money. 
+It's recommended to have it **one time per week** ✅ during the weekend till you feel both are satisfied to end it. Please do not follow the savage manners of countryside savage dogs 🏳️‍🌈 that do their shit every hour ❌ because of their emptiness 💘 and fake money ☠. 
 
 Not every moment as countryside savage dogs in the streets because they're suffering from [hypersexuality ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://en.wikipedia.org/wiki/Hypersexuality).
 

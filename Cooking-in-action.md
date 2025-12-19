@@ -33,12 +33,8 @@ Before you start cooking, prepare the raw materials (diced or sliced washed vege
   - What is [seasoning](https://en.wikipedia.org/wiki/Seasoning)?
   - Keep away 🛡 ⚠ ⛔ 🚫 ❌ from [exotic spices](https://github.com/muhamed-hassan/self-care/wiki/Exotic-spices-that-should-be-avoided)
 * [Water](https://en.wikipedia.org/wiki/Water) 💧
-* Cooking oil
-  - Suggested common types
-    - [Sunflower oil](https://en.wikipedia.org/wiki/Sunflower_oil)
-    - [Corn oil](https://en.wikipedia.org/wiki/Corn_oil)
+* [Cooking oil](https://en.wikipedia.org/wiki/Sunflower_oil)
   - [Various methods in using oil during frying](https://github.com/muhamed-hassan/self-care/wiki/Various-methods-in-using-oil-during-frying)
-    - [Corn shall not be eaten as a raw food, it's made for making oil](https://en.wikipedia.org/wiki/Maize)
 * [Ghee](https://en.wikipedia.org/wiki/Ghee)
 
 ### 2. The `next phase` is preparing the meal via [kitchen](https://en.wikipedia.org/wiki/Kitchen) [tools](https://en.wikipedia.org/wiki/Kitchenware) as knives 🔪.

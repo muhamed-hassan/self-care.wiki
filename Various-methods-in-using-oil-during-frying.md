@@ -1,3 +1,13 @@
+# Sunflower oil:
+
+![napraforgo_hidegen_sajtolt_olaj_bio_1_l](https://github.com/user-attachments/assets/2eac505b-29ee-4589-9cd3-a2c688afa644)
+
+![1 5l-alokozay-sunflower-oil](https://github.com/user-attachments/assets/6519f974-b1ba-4d29-9ff5-bb72b2357f93)
+
+![5027876057186](https://github.com/user-attachments/assets/bfafa955-b71e-40de-8793-baecdeba481a)
+
+***
+
 # What is [frying](https://en.wikipedia.org/wiki/Frying)?
 
 # What is [deep frying](https://en.wikipedia.org/wiki/Deep_frying)?

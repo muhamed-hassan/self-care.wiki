@@ -1,10 +1,10 @@
+# [Hygiene](https://en.wikipedia.org/wiki/Hygiene):
+
 ![free-hygiene-icons-vector](https://user-images.githubusercontent.com/17825804/221238052-e0e7d29c-f003-47db-a246-e436e8b64c35.jpg)
 
 ***
 
 # Suggested readings:
-
-* [Hygiene - wiki](https://en.wikipedia.org/wiki/Hygiene)
 
 * [Tooth brushing](https://github.com/muhamed-hassan/self-care/wiki/Tooth-brushing)
 

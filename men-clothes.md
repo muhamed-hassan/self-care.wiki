@@ -112,4 +112,7 @@ It's recommended to select cotton ones when buying shirts.
 
 # Watches upon need:
 
+![Casio-A158WA-1-Men-s-Vintage-Metal-Band-Chronograph-Alarm-Digital-Watch](https://github.com/user-attachments/assets/1ac0aaa9-7615-40c2-8836-e1ff8b253b87)
+
 ![F-91WB-8A](https://github.com/user-attachments/assets/b719cb85-1f28-47a4-b70d-05ce2fa8cd0a)
+

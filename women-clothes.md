@@ -133,3 +133,11 @@ It's recommended to follow this [`guide`](https://github.com/muhamed-hassan/self
 ![71KFMwSkI2L _AC_SX522_](https://github.com/user-attachments/assets/f2ca1012-347f-46dc-bda1-3e00c5ea7f81)
 
 ![815QDVMuY2L _AC_SX569_](https://github.com/user-attachments/assets/034d51ba-64f4-42ef-832d-5f7dd06bddaa)
+
+***
+
+# Watches upon need:
+
+![1015G-TQ_fd58ee51-3349-4c1b-869f-f9c781aa1df1](https://github.com/user-attachments/assets/b1757e13-b25b-49aa-9c89-d4cd3b852788)
+
+![shadow_6016ccd8-ca70-4486-9ec8-9ab84100682c](https://github.com/user-attachments/assets/c54c980f-7bde-4f23-9a75-f11d999d1575)

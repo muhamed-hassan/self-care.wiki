@@ -112,3 +112,4 @@ It's recommended to select cotton ones when buying shirts.
 
 # Watches upon need:
 
+![F-91WB-8A](https://github.com/user-attachments/assets/b719cb85-1f28-47a4-b70d-05ce2fa8cd0a)

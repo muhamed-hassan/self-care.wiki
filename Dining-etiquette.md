@@ -15,6 +15,8 @@
 
 * Do not use your bare hands ❌ to get the food 🍽 from other containers on the dining table to fill your plate. There is a specific tools for that ✅.
 
+* **`Each person`** should has his\her own plate 🍽 to eat from it, to avoid being a countryside savage dog ☠.
+
 ***
 
 ![ikea-365-bowl-rounded-sides-white__0712934_pe729146_s5](https://github.com/user-attachments/assets/d5b32d58-1e92-4159-af29-3d5487dc6547)

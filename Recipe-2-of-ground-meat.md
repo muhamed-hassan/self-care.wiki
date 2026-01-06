@@ -59,4 +59,4 @@
 
 ![vitblecka-plate-white](https://github.com/user-attachments/assets/987e395e-4132-4341-856d-0896e56c0aa3)
 
-![Soup_Spoon](https://github.com/user-attachments/assets/3fcf54c4-94a7-497e-9b49-152a96679a56)
+![CAL23B-Stanley-Rogers-Albany-Table-Fork-Loose-RS-HR_1920x](https://github.com/user-attachments/assets/41939bf7-4d40-448e-895b-0886a4871fd3)

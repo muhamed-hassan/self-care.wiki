@@ -13,6 +13,18 @@
 
 ***
 
+![ikea-365-bowl-rounded-sides-white__0712934_pe729146_s5](https://github.com/user-attachments/assets/d5b32d58-1e92-4159-af29-3d5487dc6547)
+
+![vitblecka-plate-white](https://github.com/user-attachments/assets/987e395e-4132-4341-856d-0896e56c0aa3)
+
+![Soup_Spoon](https://github.com/user-attachments/assets/3fcf54c4-94a7-497e-9b49-152a96679a56)
+
+![CAL23B-Stanley-Rogers-Albany-Table-Fork-Loose-RS-HR_1920x](https://github.com/user-attachments/assets/0ce80068-6b46-4ebb-8534-7669964af20e)
+
+![gastronomy-plain-dinner-knife-dinner-knives-3673-15-B](https://github.com/user-attachments/assets/e06c1774-99bb-43c5-adad-466b7d4002f7)
+
+***
+
 ![Hoedemaker20Haris%20Kenjar_1](https://github.com/user-attachments/assets/9a249d57-69e2-4947-a763-21baad9bb7c5)
 
 ![Shannon Davis by Victoria Pearson](https://github.com/user-attachments/assets/a082fb25-9fcd-4906-90fc-ee0d0a747f2e)

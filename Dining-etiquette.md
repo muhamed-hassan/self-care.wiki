@@ -1,7 +1,3 @@
-![503109749-4b383fe3-6a9f-4993-85aa-1b37307a21e6](https://github.com/user-attachments/assets/07d45b8d-c737-42ed-a82f-a0dbebd90037)
-
-***
-
 * Wash ✅ your hands ✋ with running water and soap well before and after having a meal 🍽.
 
 * Make sure you have the necessary tools ✅ to be able to eat 🍽 well unlike countryside savage dogs ☠.
@@ -31,8 +27,5 @@
 
 ***
 
-![Hoedemaker20Haris%20Kenjar_1](https://github.com/user-attachments/assets/9a249d57-69e2-4947-a763-21baad9bb7c5)
+![503109749-4b383fe3-6a9f-4993-85aa-1b37307a21e6](https://github.com/user-attachments/assets/07d45b8d-c737-42ed-a82f-a0dbebd90037)
 
-![Shannon Davis by Victoria Pearson](https://github.com/user-attachments/assets/a082fb25-9fcd-4906-90fc-ee0d0a747f2e)
-
-![139448_2_lorenzo-fulton-extend](https://github.com/user-attachments/assets/1bd1362b-e38c-4249-8287-5d812e5d79dd)

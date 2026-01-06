@@ -1,3 +1,7 @@
+![503109749-4b383fe3-6a9f-4993-85aa-1b37307a21e6](https://github.com/user-attachments/assets/07d45b8d-c737-42ed-a82f-a0dbebd90037)
+
+***
+
 * Wash ✅ your hands ✋ with running water and soap well before and after having a meal 🍽.
 
 * Make sure you have the necessary tools ✅ to be able to eat 🍽 well unlike countryside savage dogs ☠.

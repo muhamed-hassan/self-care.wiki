@@ -27,5 +27,11 @@
 
 ***
 
+![GettyImages-535639761-ba2bcf0](https://github.com/user-attachments/assets/b50d6ede-b2c6-43ca-9d3a-9bfb8c03ac9c)
+
+![71zuLp5+I7L _AC_SX679_](https://github.com/user-attachments/assets/2093c531-c503-41d5-9dca-019a56671443)
+
+***
+
 ![503109749-4b383fe3-6a9f-4993-85aa-1b37307a21e6](https://github.com/user-attachments/assets/07d45b8d-c737-42ed-a82f-a0dbebd90037)
 

@@ -108,9 +108,11 @@ After mastering the basic level of cooking, you can level yourself up a bit in c
 
 It's recommended to cover the dinning table using the **`tablecloth`**. Note that it's washable to keep the table itself clean.
 
-![broeggan-tablecloth-dot-pattern-white-yellow__1290525_ph196749_s5](https://github.com/user-attachments/assets/cc64a5ca-1f67-493f-ac07-c2da73d78fd3)
+![Hoedemaker20Haris%20Kenjar_1](https://github.com/user-attachments/assets/9a249d57-69e2-4947-a763-21baad9bb7c5)
 
-![cotton-square-tablecloth-black-white-1_25733ed7-94f5-45c7-93fa-d89594609679_1200x](https://github.com/user-attachments/assets/1f8fbc71-6ae5-475c-834d-d44f04721b22)
+![Shannon Davis by Victoria Pearson](https://github.com/user-attachments/assets/a082fb25-9fcd-4906-90fc-ee0d0a747f2e)
+
+![139448_2_lorenzo-fulton-extend](https://github.com/user-attachments/assets/1bd1362b-e38c-4249-8287-5d812e5d79dd)
 
 ***
 ***

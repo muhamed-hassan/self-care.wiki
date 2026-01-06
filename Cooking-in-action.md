@@ -90,8 +90,6 @@ Avoid [livestock feed ☠ 💩 ❌](https://github.com/muhamed-hassan/self-care/
 
 Grains packs (lentil for instance) should be stored in a dry place that have no moisture as vegetables and fruits.
 
-**`Each person`** should has it's own [plate 🍽](https://en.wikipedia.org/wiki/Plate_(dishware)) to eat from it, to avoid being a [countryside savage dog](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents).
-
 After mastering the basic level of cooking, you can level yourself up a bit in cooking by adding more complexity to the recipes. Try the traditional recipes at your home country or another one for instance.
 
 [List of world cuisines](https://en.wikipedia.org/wiki/List_of_cuisines)

@@ -30,7 +30,11 @@ You can eat the 3 meals freely during the 2 days of the weekend.
 ***
 ***
 
-![1](https://user-images.githubusercontent.com/17825804/215682908-5c221a5b-23d6-494e-8fca-8cf29c82b81a.jpg)
+![1-indexl-6953f644f3d6c](https://github.com/user-attachments/assets/699c2ddb-87ef-46ce-933e-47acf9be8a9f)
+
+![77-718-add-77-718 Clinex Mydło w płynie 500ml (2)](https://github.com/user-attachments/assets/93c7958e-6319-45f9-b682-6ed6b0a39d74)
+
+***
 
 ![DYFiL3rWAAAsKDu](https://user-images.githubusercontent.com/17825804/215683146-bb9ceaf4-7b92-4e5f-9bc7-d5b1de317116.jpg)
 

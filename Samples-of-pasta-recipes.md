@@ -81,6 +81,4 @@ Make sure the cooking-water is get dried well via [evaporation](https://en.wikip
 
 ![vitblecka-plate-white](https://github.com/user-attachments/assets/987e395e-4132-4341-856d-0896e56c0aa3)
 
-![foernuft-fork-stainless-steel__0714592_pe730133_s5](https://github.com/user-attachments/assets/22e49d5f-e597-49f0-9ed3-faf16a2289f6)
-
-![foernuft-spoon-stainless-steel__0714606_pe730141_s5](https://github.com/user-attachments/assets/3837d368-9572-4299-b184-d0b89c153450)
+![Soup_Spoon](https://github.com/user-attachments/assets/3fcf54c4-94a7-497e-9b49-152a96679a56)

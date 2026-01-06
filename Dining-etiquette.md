@@ -1,5 +1,3 @@
-# General instructions:
-
 * Wash ✅ your hands ✋ with running water and soap well before and after having a meal 🍽.
 
 * Make sure you have the necessary tools ✅ to be able to eat 🍽 well unlike countryside savage dogs ☠.

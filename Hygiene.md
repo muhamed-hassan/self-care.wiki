@@ -6,6 +6,8 @@
 
 # Suggested readings:
 
+* [Nails trimming](https://github.com/muhamed-hassan/self-care/wiki/Nails-trimming)
+
 * [Tooth brushing](https://github.com/muhamed-hassan/self-care/wiki/Tooth-brushing)
 
 * [Deodorant](https://github.com/muhamed-hassan/self-care/wiki/Deodorant)

@@ -35,3 +35,5 @@
 * [Shaving armpits and pubic hair [**`optional-habit`**]](https://github.com/muhamed-hassan/self-care/wiki/Shaving-armpits-and-pubic-hair)
 
 * [Balanced physical conditioning routine](https://github.com/muhamed-hassan/reference-in-physical-conditioning/wiki/Basic-self-physical-conditioning-program)
+
+* [Dining etiquette 🍽](https://github.com/muhamed-hassan/self-care/wiki/Dining-etiquette)

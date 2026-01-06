@@ -5,7 +5,7 @@
 
 * Do not talk ❌ while eating 🍽. 
 
-* Chew your food 🍽 well while your mouth is closed ✅ unlike countryside savage dogs ☠.
+* Chew your food 🍽 well while your mouth is closed ✅ without making savage sounds ❌ unlike countryside savage dogs ☠.
 
 * Do not full your mouth ❌ with food 🍽. Just a proper amount of it ✅ to be able to chew it well.
 

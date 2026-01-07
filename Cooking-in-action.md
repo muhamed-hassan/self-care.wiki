@@ -67,8 +67,6 @@ Before you start cooking, prepare the raw materials (diced or sliced washed vege
 ***
 ***
 
-**`DO NOT`** 🛡 eat something your instincts rejects it, because your body will fail to [digest](https://en.wikipedia.org/wiki/Digestion) them properly due to unnecessary BAD-[CHEMICAL-REACTION](https://en.wikipedia.org/wiki/Chemical_reaction)S 💥 ☠ as bad-smell of food.
-
 To get the best cooking experience, just follow [KISS](https://en.wikipedia.org/wiki/KISS_principle). Avoid mixing a lot of illogical unnecessary things 🛡 ⚠ together because it will affect the main flavor as **countryside savage dogs ☠ 🏳️‍🌈 🛡 ⚠ 🚫 ❌** do in their shit 💩.
 
 **`FYI / FYA:`** you have to wait around **1 hour**, when you turn-off the fire 🔥, so you can be able to eat your meal properly in an acceptable 🍽 💯 ✅ temperature.
@@ -79,12 +77,6 @@ To get the best cooking experience, just follow [KISS](https://en.wikipedia.org/
 # Caution 🛡:
 
 You have to wash vegetables, fruits, meats and similar things **before eating or cooking** using `running clean water` to avoid diseases as [typhoid](https://en.wikipedia.org/wiki/Typhoid_fever) or [ascaris](https://en.wikipedia.org/wiki/Ascaris_lumbricoides) besides quick-body-bad-smell as the bad smell of sweat ❌ and periodical issues in stomach as undesirable [locked-in gases](https://en.wikipedia.org/wiki/Flatulence) 💨 🤢 🤮, because these raw vegetables and fruits will be rotten if you washed them then saved them for long time whether in fridge or in kitchen without using them directly in cooking. Despite that meats shall be cleaned first then prepared in eatable pieces then they shall be stored in freezer using small plastic bags.
-
-It's nice to read a bit about [**`gastrointestinal disease`**](https://en.wikipedia.org/wiki/Gastrointestinal_disease) 🛡.
-
-[Don't follow the rumors of countryside savage dogs regarding farting 💨 in public.](https://github.com/muhamed-hassan/self-care/wiki/Rumors-about-farting-in-public)
-
-Avoid [livestock feed ☠ 💩 ❌](https://github.com/muhamed-hassan/self-care/wiki/livestock-feed) for your own health as much as you can.
 
 [How to save raw vegetables and fruits in the kitchen safely?](https://github.com/muhamed-hassan/self-care/wiki/Saving-vegetables-and-fruits-outside-the-fridge-safely)
 

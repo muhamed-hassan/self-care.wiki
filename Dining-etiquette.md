@@ -13,6 +13,14 @@
 
 * **`Each person`** should has his\her own plate 🍽 to eat from it, to avoid being a countryside savage dog ☠.
 
+* **`DO NOT`** 🛡 eat something your instincts rejects it, because your body will fail to [digest](https://en.wikipedia.org/wiki/Digestion) it properly due to unnecessary BAD-[CHEMICAL-REACTION](https://en.wikipedia.org/wiki/Chemical_reaction)S 💥 ☠ as bad-smell of food.
+
+* It's nice to read a bit about [**`gastrointestinal disease`**](https://en.wikipedia.org/wiki/Gastrointestinal_disease) 🛡.
+
+* [Don't follow the rumors of countryside savage dogs regarding farting 💨 in public.](https://github.com/muhamed-hassan/self-care/wiki/Rumors-about-farting-in-public)
+
+* Avoid [livestock feed ☠ 💩 ❌](https://github.com/muhamed-hassan/self-care/wiki/livestock-feed) for your own health as much as you can.
+
 ***
 
 ![ikea-365-bowl-rounded-sides-white__0712934_pe729146_s5](https://github.com/user-attachments/assets/d5b32d58-1e92-4159-af29-3d5487dc6547)

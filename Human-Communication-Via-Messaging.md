@@ -15,3 +15,7 @@ Do not expect an instantaneous response from the other person. People take their
 Countryside savage attitude AKA ex-criminal uses direct calls 📲 ☎ 📞 📠 📵 via a mobile, then they add a negative killing pressure to kill others indirectly. 
 
 However direct-calls have other usage in certain cases, so don't mix for effective communication as a civilized person.
+
+***
+
+![emerald-lake-canadian-rockies](https://github.com/user-attachments/assets/babe33a8-9970-4514-8476-419cb8bdb5f0)

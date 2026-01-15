@@ -3,7 +3,7 @@
 ***
 ***
 
-# [Rumors of countryside savage dogs about menstrual ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://github.com/muhamed-hassan/self-care/wiki/Rumors-of-countryside-savage-dogs-about-menstrual)
+# [Rumors of countryside savage dogs about the fucken period ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://github.com/muhamed-hassan/self-care/wiki/Rumors-of-countryside-savage-dogs-about-menstrual)
 
 ***
 ***

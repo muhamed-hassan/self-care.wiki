@@ -9,4 +9,4 @@ When you want send a [parcel](https://en.wikipedia.org/wiki/Parcel_post), you ha
 ***
 ***
 
-![the_fiery_rider_of_the_apocalypse_by_abstractpalette_dj3o4f6-fullview](https://github.com/user-attachments/assets/11801a86-6d3d-42b1-9a45-47d293602749)
+![FaroeLake_uhd](https://github.com/user-attachments/assets/c59a16f0-6a4b-44f5-85a3-5dfc1e7b14af)

@@ -19,9 +19,9 @@ V
 ***
 ***
 
-# [Menstrual pads ✅](https://en.wikipedia.org/wiki/Menstrual_pad) during [`period`](https://en.wikipedia.org/wiki/Menstruation):
+# [Menstrual pads ✅](https://en.wikipedia.org/wiki/Menstrual_pad) during [`menstruation`](https://en.wikipedia.org/wiki/Menstruation):
 
-## Follow this daily routine ✅ during your `period`:
+## Follow this daily routine ✅ during your `menstrual`:
 
 * At the end of day (Before going to sleep)
   - take off your `menstrual pad` to be washed, or being trashed 🗑️ based on its type

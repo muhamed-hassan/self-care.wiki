@@ -24,6 +24,8 @@ As a female ♀️, your hair should be [well tied up ✅](https://github.com/mu
 
 You have to had a shower in the day of going to the clothes store to avoid spreading any kind of bad smell to the clothes that you're going to check in the **fitting room**.
 
+[Improper clothes 🤢 🤡 💩 🐷 ☠ to conduct business.](https://github.com/muhamed-hassan/self-care/wiki/Improper-clothes-to-conduct-business)
+
 ![20240625_093035-min-scaled](https://github.com/user-attachments/assets/21e1fca2-82fd-4d76-8886-3db432207944)
 
 ![24_OCT_2024_2-57](https://github.com/user-attachments/assets/9a081aa2-1b9b-4c31-9310-51196c076c1a)

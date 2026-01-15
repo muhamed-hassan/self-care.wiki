@@ -1,6 +1,6 @@
 # [What is burning-out at work?](https://en.wikipedia.org/wiki/Occupational_burnout)
 
-### [Stress management](https://en.wikipedia.org/wiki/Stress_management)
+## [Stress management](https://en.wikipedia.org/wiki/Stress_management)
 
 ![Spot-early-sign-s-of-burnout-LinkedIn-768x1086](https://github.com/user-attachments/assets/e9e26f1b-6b02-4d2e-a179-8a94c329adba)
 
@@ -11,4 +11,4 @@
 ***
 ***
 
-![the_last_stand_at_dawn_by_socialgatheringstar_dhssvae-fullview](https://github.com/user-attachments/assets/939df5b4-0644-460d-84c2-c05e14742efa)
+![d7313df413e972232ba81d49bfc74d4b2081a59f](https://github.com/user-attachments/assets/78a5ed18-ab64-48dd-804a-e2016d47ea26)

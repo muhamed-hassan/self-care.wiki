@@ -6,4 +6,6 @@
   - Socializing with others starting with your relatives to level-up your self in spoken language besides applying your acquired skills in real life which will level them up as well, and it might be a charity activity to the kids of your relatives as well upon need.
   - Leveling-up yourself in your career-path as reading books and watching videos as tutorials and documentaries in your field of specialization according to your free-time schedule.
 
-![batman_rooftop_by_uncannyknack_di4exxj-414w-2x](https://github.com/user-attachments/assets/922f903c-3f44-4215-95e4-a9d0dd07ab5f)
+***
+
+![forest-3804001_1280](https://github.com/user-attachments/assets/d3fda96d-a540-45e4-a0f4-6b3d9bceff8e)

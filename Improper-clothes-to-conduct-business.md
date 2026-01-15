@@ -4,7 +4,7 @@
 
 * [Dress code of slaves](https://github.com/muhamed-hassan/self-care/wiki/Dress-code-of-slaves)
 
-* [Feminists](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki/Feminists) 💘 😻 💋
+* [Feminists](https://github.com/muhamed-hassan/self-care/wiki/Feminists) 💘 😻 💋
   - النسوان المفضوحة المسترجلة اللى مخلفة عيال من غير جواز واللى بتيجى مؤسسات العمل بعيالها بلطجة
   - The fucken single mothers who have kids without a legal marriage
 

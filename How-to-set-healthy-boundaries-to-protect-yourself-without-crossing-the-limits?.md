@@ -19,4 +19,4 @@ Always teach 📚 yourself keeping your personal boundaries. Each person in the 
 ***
 ***
 
-![knight_dawn_by_consensusstudios_di39qfb-414w-2x](https://github.com/user-attachments/assets/9e628369-6555-440c-a0bc-757eb95e535d)
+![copertina-1](https://github.com/user-attachments/assets/3a9714c3-5315-4c37-becb-573976456d68)

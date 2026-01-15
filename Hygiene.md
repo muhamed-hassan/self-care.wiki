@@ -37,3 +37,8 @@
 * [Balanced physical conditioning routine](https://github.com/muhamed-hassan/reference-in-physical-conditioning/wiki/Basic-self-physical-conditioning-program)
 
 * [Dining etiquette 🍽](https://github.com/muhamed-hassan/self-care/wiki/Dining-etiquette)
+
+***
+
+![Colorful_Autumn_Landscape_Wallpaper](https://github.com/user-attachments/assets/cb8f3469-c8d3-4688-907f-fd2946e5a94f)
+

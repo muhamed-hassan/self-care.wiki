@@ -1,4 +1,6 @@
-![death_of_the_knight_hrv_by_warhollium_dit8mn9-fullview](https://github.com/user-attachments/assets/c1195e0a-f46b-4db1-a966-d4b0045003c4)
+![Eruption20Reykjanes20of%20Iceland-2024_GettyImages-2095068373](https://github.com/user-attachments/assets/c5c65a10-42a2-45a2-953c-ff454ed96d12)
+
+***
 
 When you have a legal [claim](https://en.wikipedia.org/wiki/Complaint) over someone with legal proofs, then you have to report that in a polite way utilizing less words with a proper voice tone to describe your issue as much as you can. 
 

@@ -28,6 +28,10 @@ You can eat the 3 meals freely during the 2 days of the weekend.
   - Also plan for [home appliances](https://github.com/muhamed-hassan/self-care/wiki/home-appliances-for-single)
 
 ***
+
+# [Girls, This is a bad example in reality](https://github.com/muhamed-hassan/self-care/wiki/Girls,-This-is-a-bad-example-in-reality)
+
+***
 ***
 
 ![1-indexl-6953f644f3d6c](https://github.com/user-attachments/assets/699c2ddb-87ef-46ce-933e-47acf9be8a9f)

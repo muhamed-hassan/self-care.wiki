@@ -103,6 +103,12 @@ They are characterized by their lack of proficiency in their work, always causin
 
 القطاع الخاص يعتبر من ضمن بؤر التعريص الإرهابية بكل دولة والتى يجب القضاء عليها نظراَ لخطورتها البالغة
 
+[أشخاص هوائية غير مستقرة نفسيأ بدون أصل أو ثوابت ومبادئهم فى الحياة مثل المجرمين والإرهابيين لأن أهوائهم وغرائزهم هى التى تحكمهم](https://youtu.be/eeQWKNhFfPQ)
+
+معناه أنهم غير خاضعين لنظم وقوانين الدول كلها
+
+They have a mental disease called [Immature_personality_disorder](https://en.wikipedia.org/wiki/Immature_personality_disorder). When have 2 choices good and bad, then why you choose bad choice and still insisting on it.
+
 ![lgbtq-scaled](https://github.com/user-attachments/assets/93781afb-7d5b-4880-849f-0525a65e30cc)
 
 ![1920_yagorigypsydanceandtheatregroup-591539](https://github.com/user-attachments/assets/21696d46-4334-4ef4-9054-7d9c5aeef1e3)

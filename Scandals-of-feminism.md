@@ -1,4 +1,4 @@
-# [Ignorance ☠](https://en.wikipedia.org/wiki/Ignorance), [Extremism ☠](https://en.wikipedia.org/wiki/Extremism), [Terrorism ☠](https://en.wikipedia.org/wiki/Terrorism), [Criminality ☠](https://en.wikipedia.org/wiki/Crime), [Workplace bullying ☠](https://en.wikipedia.org/wiki/Workplace_bullying), [Racism ☠](https://en.wikipedia.org/wiki/Racism):
+# [Ignorance ☠](https://en.wikipedia.org/wiki/Ignorance), [Extremism ☠](https://en.wikipedia.org/wiki/Extremism), [Terrorism ☠](https://en.wikipedia.org/wiki/Terrorism), [Criminality ☠](https://en.wikipedia.org/wiki/Crime), [Workplace bullying ☠](https://en.wikipedia.org/wiki/Workplace_bullying), [Racism ☠](https://en.wikipedia.org/wiki/Racism), [Child sexual abuse of feminists ☠](https://github.com/muhamed-hassan/self-care/wiki/Child-sexual-abuse-of-feminists):
 
 ![ersatile-and-casual-ol-contrast-color-single-breasted-suit-vest-perfect-for-commuting-and-workplace](https://github.com/user-attachments/assets/f8376576-4b90-4eef-b678-2b40013cbf6c)
 
@@ -63,7 +63,3 @@
 ![05](https://github.com/user-attachments/assets/3f587799-2dda-4613-bd25-e104e17982ea)
 
 ![276397-mother-039-s-day-nude](https://github.com/user-attachments/assets/79b8f560-96c2-41e9-986b-011bf567521f)
-
-***
-
-# [Child sexual abuse of feminists](https://github.com/muhamed-hassan/self-care/wiki/Child-sexual-abuse-of-feminists)

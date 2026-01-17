@@ -6,7 +6,7 @@ So, don't worry from [ILLEGAL FAMILIES](https://en.wikipedia.org/wiki/Uncontacte
 
 It's concluded from the previous text that [Judaism](https://en.wikipedia.org/wiki/Judaism) 😈 is connected to [stinginess](https://en.wikipedia.org/wiki/Uncontacted_peoples) 💩 and nasty habits as being [psychopaths](https://en.wikipedia.org/wiki/Psychopathy) 😼 🤪 🤡 which we can see in countryside savage dogs peoples who are not civilized AKA not raised in legal families who have the ability to enroll them into legal education. Just mark ❌ them as the OPPOSITE 👎 of this [git-repository](https://github.com/muhamed-hassan/self-care).
 
-Jewish ✡️ people might take a religious cover by having a hijab 🧕 and others. Also they are not connected to a certain land on the plant which means they're are the most nasty people 😈 💩 🤮 on the planet who have bad habits as [countryside savage people](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) who can not integrate well into the society per country. Jewish ✡️ people = terrorists.
+Jewish ✡️ people might take a religious cover by having a hijab 🧕 and others. Also they are not connected to a certain land on the plant which means they're are the most nasty people 😈 💩 🤮 on the planet who have bad habits as [countryside savage people](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) who can not integrate well into the society per country. Jewish ✡️ people = terrorists ☠️ = rabble ☠️ = gypsys ☠️ = countryside people ☠️.
 
 Due to the wars history after the [last prophet](https://en.wikipedia.org/wiki/Prophets_and_messengers_in_Islam). You can do self-research to find the right name of religion which is diverged through the wars history but it doesn't matter the name that much 🤔. But don't bother yourself with that, just focus on the [doings](https://github.com/muhamed-hassan/safe_planet/wiki#allah-the-god-of-this-universe-gives-us-the-brain--to-think-and-reasoning-about---everything-to-make-our-lives-better-and-gives-us-2-options-whether) of the people to see if it breaks the [law](https://en.wikipedia.org/wiki/Law) or not **[Justice = Causality + Damage Effect]**. Just focus on the science 📚 mate 😇 and its good affect on the society by re-using not fucken down as those mother fuckers.
 
@@ -26,7 +26,7 @@ Always use the [pure logic](https://en.wikipedia.org/wiki/Logical_reasoning) �
 
 The aforementioned text 😈 🙈 🙉 🙊 🤡 can be translated in action as mother fuckers savage dogs countryside people who pick up their actions from movies because they were born within [illegal families](https://en.wikipedia.org/wiki/Prostitution) which get evaporated upon identification universally.
 
-**Movie** is defined as `fake virtual reality` that is made via fagots 🤡 😼 🎠 which is a bad example that shall not be followed as their [PORN-CONTENT](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/make-up-is-a-dirt-to-the-face).
+**Movie** is defined as `fake virtual reality` that is made via fagots 🤡 😼 🎠 which is a bad example that shall not be followed as their [PORN-CONTENT](https://github.com/muhamed-hassan/self-care/wiki/make-up-is-a-dirt-to-the-face).
 
 ***
 

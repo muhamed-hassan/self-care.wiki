@@ -1,4 +1,14 @@
-# [Ignorance ☠](https://en.wikipedia.org/wiki/Ignorance), [Extremism ☠](https://en.wikipedia.org/wiki/Extremism), [Terrorism ☠](https://en.wikipedia.org/wiki/Terrorism), [Criminality ☠](https://en.wikipedia.org/wiki/Crime), [Workplace Bullying ☠](https://en.wikipedia.org/wiki/Workplace_bullying), [Racism ☠](https://en.wikipedia.org/wiki/Racism):
+# [Ignorance ☠](https://en.wikipedia.org/wiki/Ignorance), [Extremism ☠](https://en.wikipedia.org/wiki/Extremism), [Terrorism ☠](https://en.wikipedia.org/wiki/Terrorism), [Criminality ☠](https://en.wikipedia.org/wiki/Crime), [Workplace bullying ☠](https://en.wikipedia.org/wiki/Workplace_bullying), [Racism ☠](https://en.wikipedia.org/wiki/Racism):
+
+![ersatile-and-casual-ol-contrast-color-single-breasted-suit-vest-perfect-for-commuting-and-workplace](https://github.com/user-attachments/assets/f8376576-4b90-4eef-b678-2b40013cbf6c)
+
+![jacquard-suit-single-buckle-shows-thin-temperament-commuter-workplace-jacket-women](https://github.com/user-attachments/assets/a07473b3-8df8-49b9-a8d0-501af75e8b16)
+
+![laura_branding_dfw--Morgan_Wirth_Photo-155](https://github.com/user-attachments/assets/bd57b2ed-151a-4076-a566-ce3702da1382)
+
+![OfficeOutfitIdeas2023-8-2f3ce578eeda4cce82f330e7196d7c21](https://github.com/user-attachments/assets/668f4bd8-40d1-434d-a51b-c15fbfc1e6aa)
+
+![what-to-wear-to-fall-winter-interviews-business-formal-workwear-suit-dress](https://github.com/user-attachments/assets/f1ef3a09-fbd3-4f41-94c8-3dfb80a73869)
 
 ***
 

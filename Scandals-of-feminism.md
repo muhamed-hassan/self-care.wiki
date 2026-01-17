@@ -1,6 +1,8 @@
 # [Ignorance ☠](https://en.wikipedia.org/wiki/Ignorance), [Extremism ☠](https://en.wikipedia.org/wiki/Extremism), [Terrorism ☠](https://en.wikipedia.org/wiki/Terrorism), [Criminality ☠](https://en.wikipedia.org/wiki/Crime), [Workplace Bullying ☠](https://en.wikipedia.org/wiki/Workplace_bullying), [Racism ☠](https://en.wikipedia.org/wiki/Racism):
 
-## [Feminism ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://en.wikipedia.org/wiki/Feminism)
+***
+
+# [Feminism ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://en.wikipedia.org/wiki/Feminism)
 
 ![Feminist-Theory-Sociology-1](https://github.com/user-attachments/assets/0a18b794-4edb-4be7-a76b-52c2db5e800a)
 
@@ -8,7 +10,9 @@
 
 ![3](https://github.com/user-attachments/assets/b37ce472-d2eb-4af3-bbb1-08a543ffcb3f)
 
-## [Women's rights](https://en.wikipedia.org/wiki/Women%27s_rights) or [family rights](https://en.wikipedia.org/wiki/Family_rights) or [divorce 💩](https://en.wikipedia.org/wiki/Divorce) or [renting slaves 💩](https://en.wikipedia.org/wiki/Bride_price) or [illegal marriage 💩](https://en.wikipedia.org/wiki/Cohabitation) or [dating 💩](http://en.wikipedia.org/wiki/Dating) or [single mothers 💩](https://en.wikipedia.org/wiki/Single_parent) or [adultery 💩](https://en.wikipedia.org/wiki/Adultery) or [khul' 💩](https://en.wikipedia.org/wiki/Khul%27) or [mahr 💩](https://en.wikipedia.org/wiki/Mahr) or [lesbians 💩](https://en.wikipedia.org/wiki/Lesbian) or [gays 💩](https://en.wikipedia.org/wiki/Gay) or even WTF is [family court 💩](https://en.wikipedia.org/wiki/Family_court)
+***
+
+# [Women's rights](https://en.wikipedia.org/wiki/Women%27s_rights) or [family rights](https://en.wikipedia.org/wiki/Family_rights) or [divorce 💩](https://en.wikipedia.org/wiki/Divorce) or [renting slaves 💩](https://en.wikipedia.org/wiki/Bride_price) or [illegal marriage 💩](https://en.wikipedia.org/wiki/Cohabitation) or [dating 💩](http://en.wikipedia.org/wiki/Dating) or [single mothers 💩](https://en.wikipedia.org/wiki/Single_parent) or [adultery 💩](https://en.wikipedia.org/wiki/Adultery) or [khul' 💩](https://en.wikipedia.org/wiki/Khul%27) or [mahr 💩](https://en.wikipedia.org/wiki/Mahr) or [lesbians 💩](https://en.wikipedia.org/wiki/Lesbian) or [gays 💩](https://en.wikipedia.org/wiki/Gay) or even WTF is [family court 💩](https://en.wikipedia.org/wiki/Family_court)
 
 ![War_on_women_protest_ap_img](https://github.com/user-attachments/assets/4eafa9ee-e686-46d9-8114-869a2af83444)
 
@@ -26,7 +30,9 @@
 
 ![Depositphotos_410595726_L](https://github.com/user-attachments/assets/e71b619f-34ec-450c-8cd4-3e4e98704d03)
 
-## Mother's day ☠ 🤪 💩 🏳️‍🌈 😱 🤡 🛡 ⚠ 🚫 ❌ 💋 💓 😻 🖕
+***
+
+# mother's-day-syndrome ☠ 🤪 💩 🏳️‍🌈 😱 🤡 🛡 ⚠ 🚫 ❌ 💋 💓 😻 🖕
 
 ![LaConte+Tower](https://github.com/user-attachments/assets/c33573d3-d4a6-4240-86d8-359b29f66f40)
 
@@ -50,4 +56,4 @@
 
 ***
 
-## [Child sexual abuse of feminists](https://github.com/muhamed-hassan/self-care/wiki/Child-sexual-abuse-of-feminists)
+# [Child sexual abuse of feminists](https://github.com/muhamed-hassan/self-care/wiki/Child-sexual-abuse-of-feminists)

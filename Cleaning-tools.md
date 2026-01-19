@@ -98,4 +98,12 @@
 
 ![Doom Extreme Flying Insects 300ml_630x800 pixels](https://github.com/user-attachments/assets/a7abbc87-fa47-4635-b92e-4ea29f385379)
 
+***
+
+# Electric bug zapper:
+
+![71MUk3F4hOL _AC_SL1500_](https://github.com/user-attachments/assets/41310339-cb8c-4261-94ad-c9b7acf32849)
+
+![ah07700-03-thumbnail-1080x1080-70](https://github.com/user-attachments/assets/3aa5a074-9c08-4f43-b4ae-915a587b2add)
+
 

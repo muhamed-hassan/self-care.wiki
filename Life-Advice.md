@@ -8,7 +8,7 @@ It's concluded from the previous text that [Judaism](https://en.wikipedia.org/wi
 
 Jewish ✡️ people might take a religious cover by having a hijab 🧕 and others. Also they are not connected to a certain land on the plant which means they're are the most nasty people 😈 💩 🤮 on the planet who have bad habits as [countryside savage people](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) who can not integrate well into the society per country. 
 
-**Jewish ✡️ people = terrorists ☠️ = rabble ☠️ = gypsys ☠️ = countryside people ☠️ = thugs ☠️ = atheists ☠️ = nomad ☠️ = feminists ☠️ = single mothers ☠️ = transgenders ☠️.**
+**Jewish ✡️ people = terrorists ☠️ = rabble ☠️ = gypsys ☠️ = countryside people (peasants) ☠️ = thugs ☠️ = atheists ☠️ = nomad ☠️ = feminists ☠️ = single mothers ☠️ = transgenders ☠️.**
 
 Due to the wars history after the [last prophet](https://en.wikipedia.org/wiki/Prophets_and_messengers_in_Islam). You can do self-research to find the right name of religion which is diverged through the wars history but it doesn't matter the name that much 🤔. But don't bother yourself with that, just focus on the [doings](https://github.com/muhamed-hassan/safe_planet/wiki#allah-the-god-of-this-universe-gives-us-the-brain--to-think-and-reasoning-about---everything-to-make-our-lives-better-and-gives-us-2-options-whether) of the people to see if it breaks the [law](https://en.wikipedia.org/wiki/Law) or not **[Justice = Causality + Damage Effect]**. Just focus on the science 📚 mate 😇 and its good affect on the society by re-using not fucken down as those mother fuckers.
 

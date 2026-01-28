@@ -27,7 +27,7 @@ The proper period ✅ of buying a flat plus its preparation is **`5 years`** aft
 
 Start an open discussion as a counselor that exposes the [life skills](https://github.com/muhamed-hassan/safe_planet/wiki/Life-Skills) implicitly which determines if he is a **MAN 🧠 💪** that can start a healthy ✅ stable family 👨‍👩‍👧‍👦 or an [asshole 🤡](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-fagots) that came from an [illegal family](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) who can not do his shit 💩 properly.
 
-As a male ♂️ be cautious 🛡 from the crazy the whore ☠ that has this [fucken habit ❌](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/animal-barn-habit) by checking her habits and cleanness during your conversations together. 
+As a male ♂️ be cautious 🛡 from the crazy the whore ☠ that has this [fucken habit ❌](https://github.com/muhamed-hassan/self-care/wiki/animal-barn-habit) by checking her habits and cleanness during your conversations together. 
 
 ***
 

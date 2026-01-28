@@ -2,7 +2,7 @@
  
 * Raising [animals](https://en.wikipedia.org/wiki/Animal) as [sheeps 🐏](https://en.wikipedia.org/wiki/Sheep), [ducks 🦆](https://en.wikipedia.org/wiki/Duck), [chickens 🐔](https://en.wikipedia.org/wiki/Chicken), [dogs 🐶](https://en.wikipedia.org/wiki/Dog), [cats 🐱](https://en.wikipedia.org/wiki/Cat), ..., etc.
 
-* [Pickling](https://en.wikipedia.org/wiki/Pickling) (It causes bad smell 💨 🤢 🤮 to both human body and home besides [poisoning](https://en.wikipedia.org/wiki/Poison) the [human body](https://github.com/muhamed-hassan/self-care/wiki/Human-body) at some point of time): [**Samples of nasty pickled things 💩**](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Samples-of-nasty-pickled-things)
+* [Pickling](https://en.wikipedia.org/wiki/Pickling) (It causes bad smell 💨 🤢 🤮 to both human body and home besides [poisoning](https://en.wikipedia.org/wiki/Poison) the [human body](https://github.com/muhamed-hassan/self-care/wiki/Human-body) at some point of time): [**Samples of nasty pickled things 💩**](https://github.com/muhamed-hassan/self-care/wiki/Samples-of-nasty-pickled-things)
   - Fish 🐟 🐠 🐡 🦈 🦐
   - Cheese 🧀
   - Vegetables 🍋 🍅 🍆 🥔 🥕 🌶 🥒 🥦

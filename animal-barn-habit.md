@@ -9,7 +9,7 @@
 
 * Raising plants into home whether you bought it yourself or did it at home based on the nasty [bio-garbage 🤢 💩 🤮](https://github.com/muhamed-hassan/self-care/wiki/bio%E2%80%90garbage) of unwanted food. 
 
-* Collecting waste of plastics, cans, old clothes, and others inside home to be used later as an alternative of [custom-specialized-stuff](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/custom%E2%80%90specialized%E2%80%90stuff-to-keep-food-and-similar-things).
+* Collecting waste of plastics, cans, old clothes, and others inside home to be used later as an alternative of [custom-specialized-stuff](https://github.com/muhamed-hassan/self-care/wiki/custom%E2%80%90specialized%E2%80%90stuff-to-keep-food-and-similar-things).
 
 ***
 ***

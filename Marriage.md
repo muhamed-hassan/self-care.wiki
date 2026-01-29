@@ -61,7 +61,7 @@ Think in the future as [males](https://en.wikipedia.org/wiki/Male) ♂️ and [f
 
 Also reading a bit in [**human rights**](https://en.wikipedia.org/wiki/Human_rights) to educate yourself well about your self-rights and its boundaries and avoiding crossing it subconsciously. Check this [guide](https://github.com/muhamed-hassan/self-care/wiki/Maintaining-privacy-between-couples) about maintaining privacy between couples.
 
-Beside that you need to teach yourselves how to [cook 🔪 🥄 🥘 🍱 🍖 🍲 🥧](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Cooking-in-action).
+Beside that you need to teach yourselves how to [cook 🔪 🥄 🥘 🍱 🍖 🍲 🥧](https://github.com/muhamed-hassan/reference-in-cooking).
 
 After marriage a **`new governmental procedure`** shall be made to change the ownership of the **bought flat** from the man to both husband and wife.
 

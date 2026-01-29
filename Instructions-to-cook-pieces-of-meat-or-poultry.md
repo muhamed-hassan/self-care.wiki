@@ -1,13 +1,13 @@
 * Ingredients:
-  - pieces of meat or poultry 🍖 🍗 🥩 🐄 🐑 🐓 🦆 on top of the [casserole](https://github.com/muhamed-hassan/self-care/wiki/Samples-of-casseroles) after mixing them well with the ingredients 
-  - slices of peeled [potatoes](https://en.wikipedia.org/wiki/Potato) 🥔
-  - slices of peeled [onions](https://en.wikipedia.org/wiki/Onion)
-  - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
-  - raw [tomato](https://en.wikipedia.org/wiki/Tomato) sauce 🍅
-  - [ghee](https://en.wikipedia.org/wiki/Ghee) in a liquid state
-  - [salt](https://github.com/muhamed-hassan/self-care/wiki/Salt)
-  - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
-  - fill the casserole with water
+  - pieces of meat or poultry on top of the [casserole](https://github.com/muhamed-hassan/self-care/wiki/Samples-of-casseroles) after mixing them well with the ingredients 
+  - slices of peeled potatoes
+  - slices of peeled onions
+  - raw tomato sauce
+  - ghee in a liquid state
+  - salt
+  - black pepper
+  - slices of chili pepper 🌶 **`upon need`** **
+  - fill the casserole with water by 80%
 
 * Cook it on `medium heat level` while the casserole is covered to increase the [pressure](https://en.wikipedia.org/wiki/Pressure) of the [thermal energy](https://en.wikipedia.org/wiki/Thermal_energy) inside the food, hence it'll be cooked well.
   - it takes around **1 hour** on fire 🔥.
@@ -17,11 +17,11 @@
   - heat 🔥 the oven for **10 mins** before putting the casserole uncovered
     - proper heat in the oven is 250 celsius-degree (482 fahrenheit-degrees)
     - 15 minutes to 30 minutes in the oven to [caramelize](https://en.wikipedia.org/wiki/Caramelization) the top level of the casserole well
-  - squeeze some [lemon](https://en.wikipedia.org/wiki/Lemon) or [lime](https://en.wikipedia.org/wiki/Lime_(fruit)) based on your preference
+  - squeeze some lemon or lime based on your preference
 
-* Can be eaten with [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread) or [rice](https://github.com/muhamed-hassan/self-care/wiki/Sample-of-rice-recipe)
+* Can be eaten with bread or rice
 
-* Can be eaten with [vegetables salad](https://github.com/muhamed-hassan/self-care/wiki/Vegetables-salad) or [tahini salad](https://github.com/muhamed-hassan/self-care/wiki/Tahini-salad)
+* Can be eaten with vegetables salad or tahini salad
 
 ***
 ***

@@ -1,12 +1,12 @@
 * Preparing the ground meat:
   - Ingredients:
-    - [ground-meat](https://github.com/muhamed-hassan/self-care/wiki/Meats-section#ground)
-    - cubes of peeled [onions](https://en.wikipedia.org/wiki/Onion)
-    - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
-    - raw [tomato](https://en.wikipedia.org/wiki/Tomato) sauce 🍅
-    - [ghee](https://en.wikipedia.org/wiki/Ghee)
-    - [salt](https://github.com/muhamed-hassan/self-care/wiki/Salt)
-    - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
+    - ground-meat
+    - cubes of peeled onions
+    - raw tomatoes sauce
+    - ghee
+    - salt
+    - black pepper
+    - slices of chili pepper 🌶 **`upon need`** **
   - Cook it on `medium heat level` while the pot is covered to increase the [pressure](https://en.wikipedia.org/wiki/Pressure) of the [thermal energy](https://en.wikipedia.org/wiki/Thermal_energy) inside the food, hence it'll be cooked well.
     - it takes around **1 hour** on fire 🔥.
     - make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) on `high heat level` while the pot is uncovered upon need.
@@ -22,7 +22,7 @@
 
 * Leave it for around **20 minutes** with observation
 
-* Can be eaten with [vegetables salad](https://github.com/muhamed-hassan/self-care/wiki/Vegetables-salad) or [tahini salad](https://github.com/muhamed-hassan/self-care/wiki/Tahini-salad)
+* Can be eaten with vegetables salad or tahini salad
 
 ***
 ***

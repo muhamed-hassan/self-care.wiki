@@ -1,10 +1,10 @@
 * Ingredients:
-  - [ground-meat](https://github.com/muhamed-hassan/self-care/wiki/Meats-section#ground)
-  - grinded [onions](https://en.wikipedia.org/wiki/Onion)
-  - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
-  - [ghee](https://en.wikipedia.org/wiki/Ghee) in a liquid state
-  - [salt](https://github.com/muhamed-hassan/self-care/wiki/Salt)
-  - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
+  - ground-meat
+  - grinded onions
+  - ghee in a liquid state
+  - salt
+  - black pepper
+  - slices of chili pepper 🌶 **`upon need`** **
 
 * Heat 🔥 the oven for **10 minutes**
   - proper heat in the oven is 200 celsius-degree (392 fahrenheit-degrees)
@@ -19,9 +19,9 @@
 
 * Move the bread to the oven for **20 minutes**
 
-* Can be eaten with [fried potatoes](https://github.com/muhamed-hassan/self-care/wiki/Fried-potatoes-recipe)
+* Can be eaten with fried potatoes
 
-* Can be eaten with [vegetables salad](https://github.com/muhamed-hassan/self-care/wiki/Vegetables-salad) or [tahini salad](https://github.com/muhamed-hassan/self-care/wiki/Tahini-salad)
+* Can be eaten with vegetables salad or tahini salad
 
 ***
 ***

@@ -25,7 +25,7 @@
     - [Kitchenware](https://github.com/muhamed-hassan/self-care/wiki/Kitchenware)
     - [Cupboard](https://en.wikipedia.org/wiki/Cupboard)
     - [Dish rack drainer](https://github.com/muhamed-hassan/self-care/wiki/Dish-rack-drainer)
-    - [Eating table](https://en.wikipedia.org/wiki/Table_(furniture)) => **1 person capacity**
+    - [Dining table](https://en.wikipedia.org/wiki/Table_(furniture)) => **1 person capacity**
     - You might need a [base for heavy appliances](https://github.com/muhamed-hassan/self-care/wiki/Bases-for-heavy-appliances) like fridge, clothes washing machine, ..., etc.
 * [Bathroom](https://en.wikipedia.org/wiki/Bathroom)
   - is equipped with:

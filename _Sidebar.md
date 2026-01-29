@@ -20,6 +20,4 @@
 
 * [Time management for self re‐healing](https://github.com/muhamed-hassan/self-care/wiki/Time-management-for-self-re%E2%80%90healing)
 
-* [How to cook?](https://github.com/muhamed-hassan/self-care/wiki/Cooking-in-action)
-
 * [Marriage](https://github.com/muhamed-hassan/self-care/wiki/Marriage)

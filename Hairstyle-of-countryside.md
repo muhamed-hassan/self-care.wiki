@@ -4,7 +4,11 @@
 
 ![Short haired older woman wearing sunglasses](https://github.com/user-attachments/assets/a83f2ce1-d075-4555-ba92-99bc80b2bada)
 
-![275766428_4856907894423035_5153195849740108689_n-e1741410779458](https://github.com/user-attachments/assets/f92b40a0-978f-430f-a153-0fab68c236d8)
+![7a4f5c06e4261cad22d25418e6f86653](https://github.com/user-attachments/assets/af5b61f4-dc44-49f2-9c36-a62bb1d1d456)
+
+![hairstyles-for-curly-hair](https://github.com/user-attachments/assets/e9535e38-fc54-4a86-a748-46afd509e8d3)
+
+![undercut-haircut-6-1](https://github.com/user-attachments/assets/3a1c7906-0c44-473d-ba67-dbc4c183c52b)
 
 ![Asymmetrical-Cuts](https://github.com/user-attachments/assets/fd94694d-c558-4463-b4e4-bcdacb8c18c4)
 

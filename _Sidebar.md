@@ -8,8 +8,6 @@
 
 * [Civilized human communication](https://github.com/muhamed-hassan/self-care/wiki/Human-Communication-Via-Messaging)
 
-* [Sick leave request template](https://github.com/muhamed-hassan/self-care/wiki/Sick-Leave-Request-Template)
-
 * [Clothes](https://github.com/muhamed-hassan/self-care/wiki/Clothes)
 
 * [First aid](https://github.com/muhamed-hassan/self-care/wiki/First-aid)

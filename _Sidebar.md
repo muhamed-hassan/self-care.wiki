@@ -10,8 +10,6 @@
 
 * [First aid](https://github.com/muhamed-hassan/self-care/wiki/First-aid)
 
-* [How to send OR receive a parcel using postal office](https://github.com/muhamed-hassan/self-care/wiki/How-to-send-OR-receive-a-parcel-using-postal-office)
-
 * [Time management for self re‐healing](https://github.com/muhamed-hassan/self-care/wiki/Time-management-for-self-re%E2%80%90healing)
 
 * [Marriage](https://github.com/muhamed-hassan/self-care/wiki/Marriage)

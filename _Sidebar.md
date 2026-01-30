@@ -6,8 +6,6 @@
 
 * [Hygiene](https://github.com/muhamed-hassan/self-care/wiki/Hygiene)
 
-* [Civilized human communication](https://github.com/muhamed-hassan/self-care/wiki/Human-Communication-Via-Messaging)
-
 * [Clothes](https://github.com/muhamed-hassan/self-care/wiki/Clothes)
 
 * [First aid](https://github.com/muhamed-hassan/self-care/wiki/First-aid)

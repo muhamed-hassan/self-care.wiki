@@ -24,8 +24,6 @@
 
 ![Custom-Women-s-Uniform-Women-Suit-Design-Women-Formal-Suit](https://github.com/user-attachments/assets/2f5ddfec-492d-4334-9a25-af398f7fe558)
 
-![formal-female-skirt-suits-women-buseinss-suits-work-wear-clothes-sets-black-white-striped-blazer-ladie](https://github.com/user-attachments/assets/4843e389-79fe-48ae-a351-e57e6f872b88)
-
 ![KNTR121BLAC_7320fbe6-2a59-4ffe-9608-1c1ac4501915](https://github.com/user-attachments/assets/373a0d62-af80-4458-ba7c-b271993bd618)
 
 ![1_ePG1GWDTHVYcSrqQ1nqZ9w](https://github.com/user-attachments/assets/291da244-5376-4b19-a581-f6bbb7fced92)

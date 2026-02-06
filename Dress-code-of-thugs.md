@@ -40,8 +40,6 @@
 
 ![Unisex-Jersey-Short-Sleeve-V-Neck-T-Shirt-NEON-PINK-3XL_e83d57c8-e2](https://github.com/user-attachments/assets/11b12861-be53-49f6-9bcc-ff2206002a3c)
 
-![0b0173808d296c04aea4abd02a88184f](https://github.com/user-attachments/assets/eb5300b0-e854-49c3-b81a-b1e1b106138e)
-
 ![66f3df08d8e4361f34128d3e-wdirara-men-39-s-cowl-neck-draped-long](https://github.com/user-attachments/assets/98022d8c-d77c-4a5d-b70d-fed783d65eec)
 
 ![67e4647da5d91422000c822e-kallspin-men-s-wool-blended-cable-knit](https://github.com/user-attachments/assets/3d3f04ab-b9b2-4dfc-8209-fe33374a4888)
@@ -55,12 +53,6 @@
 ![Busbee-Style-Fashion-Over-40-Paris-France-1](https://github.com/user-attachments/assets/811fa53a-dc77-4de6-8eec-a572b0c87872)
 
 ![slim-jeans-rib-cutout-t-shirt-6-scaled](https://github.com/user-attachments/assets/aa77fa48-d403-4218-9ab8-c325450009d9)
-
-![02180273049-a1](https://github.com/user-attachments/assets/d349c13b-d6fa-4131-a8f3-3362ec6a2a61)
-
-![991112878116_01](https://github.com/user-attachments/assets/6bc629f8-41fb-4146-b443-2943a2248b3a)
-
-![female-red-floral-print-plunge-tie-waist-midi-dress](https://github.com/user-attachments/assets/5fa5df57-d8b3-4c00-9b48-d1e76d362794)
 
 ![08101522101-c](https://github.com/user-attachments/assets/cb365712-a9ad-4602-b967-b8a461ff83f9)
 

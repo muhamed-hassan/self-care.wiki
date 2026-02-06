@@ -43,7 +43,3 @@
 ![what-to-wear-to-fall-winter-interviews-business-formal-workwear-suit-dress1](https://github.com/user-attachments/assets/5b194758-1403-405c-9cda-14bd5cae46ac)
 
 ![W1R-296J-L00001-79_31](https://github.com/user-attachments/assets/91e80a6a-7c04-40bb-ace9-5101014f52af)
-
-![GettyImages-2174607720-5a6492d825844bf88127d6a3fc5edbad](https://github.com/user-attachments/assets/677362fc-8bb3-47b5-bebe-310754bc6427)
-
-![bfa23750-dc3c-4415-bb9e-c0e18375f015](https://github.com/user-attachments/assets/ef512993-2d3c-4c30-a08e-72766dbe1044)

@@ -1,6 +1,6 @@
-# It makes females looks naked because this type of clothes is too tight 
+# It makes females looks naked 😈
 
-## 🌹 🌼 🌸 🤡 💩 😈 😻 💘 💋 🍳 🥚 🥂 🎠 🎊 🎀 👠 👡 🩰 💄 ⛔️
+## 🌹 🌼 🌸 🤡 💩 😻 💘 💋 🍳 🥚 🥂 🎠 🎊 🎀 👠 👡 🩰 💄 ⛔️
 
 ![uploaded_image_1_d53ew](https://github.com/user-attachments/assets/4c79b10f-a027-4e43-a2fc-c6fa9a92eaa1)
 

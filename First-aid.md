@@ -6,4 +6,10 @@
 
 3. [Handling superficial wounds](https://github.com/muhamed-hassan/self-care/wiki/Handling-superficial-wounds)
 
+4. [Guide to pharmacies](https://github.com/muhamed-hassan/self-care/wiki/Guide-to-pharmacies)
+
+5. [Guide to hospitals](https://github.com/muhamed-hassan/self-care/wiki/Guide-to-hospitals)
+
+***
+
 ![K20ECON_1_Zoom](https://github.com/user-attachments/assets/1d9f2064-060b-4b85-86c1-07278486adbe)

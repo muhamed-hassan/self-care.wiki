@@ -11,25 +11,9 @@ Upon confirmation you have to go to the nearest [governmental hospital 🏥](htt
 
 [`Eat well during the pregnancy period because the baby 👶 is getting food from you indirectly`](https://en.wikipedia.org/wiki/Nutrition_and_pregnancy).
 
-***
-
-**Used text 📝 to search in [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) which you can find in [google search engine 🔍](https://en.wikipedia.org/wiki/Google_Search):** `pharmacy in istanbul`
-
-You can use [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) via your cell-phone 📱 or your laptop 💻 to get the below results to choose from:
-
-![image](https://user-images.githubusercontent.com/17825804/226155689-94359aa8-a9fc-493b-b480-74496a959c68.png)
-
-***
-
 During checkups with doctors in the hospital, you have to ask for a **`future`** public-service (a taxi), to be comfortable in your trip.
 
 On giving birth, you have to call the [ambulance](https://en.wikipedia.org/wiki/Ambulance) to transport you from your home to the hospital.
-
-**Used text 📝 to search in [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) which you can find in [google search engine 🔍](https://en.wikipedia.org/wiki/Google_Search):** `hospital in washington`
-
-You can use [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) via your cell-phone 📱 or your laptop 💻 to get the below results to choose from:
-
-![image](https://user-images.githubusercontent.com/17825804/226155794-5d438c3e-2257-40fd-b193-dffbdbc5ac6b.png)
 
 ***
 ***

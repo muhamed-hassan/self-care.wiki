@@ -12,3 +12,16 @@ You can use [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) via yo
 
 ![fa9b763291be3fdacac55356506eb477988092ec](https://github.com/user-attachments/assets/5ced18d1-eb61-4d39-b531-8fbc3b75566a)
 
+![vaccine-administration-nurse-2021-covid-19-header](https://github.com/user-attachments/assets/6d640c6d-1498-4360-8519-7498288a86f4)
+
+![1V12T2PU9PMEQUXZH1TF](https://github.com/user-attachments/assets/7c1f17ec-05b7-4140-b49e-eea4dc34794f)
+
+![60a21329ce40f41fb2bccbc8ba044e508946bd4d-2500x1666](https://github.com/user-attachments/assets/4f1fd376-49d9-4da8-9c18-d84514458ffb)
+
+![DTTANGWQJII6LKZPAXJSTHOM4E](https://github.com/user-attachments/assets/a912668d-afb3-4cbb-bce9-83a12a0efccb)
+
+![GettyImages-913275706](https://github.com/user-attachments/assets/b407dbd9-26d0-49c5-b281-07b691f165bf)
+
+![IMG3554](https://github.com/user-attachments/assets/5e06a1c4-c495-4023-b745-793436ef9031)
+
+![mature-woman-undergoing-an-eye-surgery-at-ophthalmology-clinic-](https://github.com/user-attachments/assets/618a9eaa-7770-4f31-90c8-5a558d0c0bec)

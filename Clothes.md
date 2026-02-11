@@ -1,6 +1,6 @@
 ![fashion-store-with-industrial-aesthetic-41qyopx1bf2s0xix](https://github.com/user-attachments/assets/4be71662-f384-4b06-ab07-60aa979ea383)
 
-Buy your own clothes via [cash 💶](https://en.wikipedia.org/wiki/Cash) or [bank card 💳](https://en.wikipedia.org/wiki/Bank_card) from the [clothes store 👕 🧦 👖 👙 🩲 👚 👟 🧥 🧤 🧣](https://github.com/muhamed-hassan/self-care/wiki/Clothes-store):
+Buy your own clothes via [cash 💶](https://en.wikipedia.org/wiki/Cash) or [bank card 💳](https://en.wikipedia.org/wiki/Bank_card) from the [clothes store 👕 🧦 👖 👚 👟 🧥 🧤 🧣](https://github.com/muhamed-hassan/self-care/wiki/Clothes-store):
 * [men 👦 ♂️](https://github.com/muhamed-hassan/self-care/wiki/men-clothes) **=> Samples to be followed if you liked them**
 * [women 👧 ♀️](https://github.com/muhamed-hassan/self-care/wiki/women-clothes) **=> Samples to be followed if you liked them**
 

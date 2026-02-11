@@ -31,8 +31,6 @@ To know yourself well, it's not a shame to read. Check this guide about [puberty
 
 ![5d023894250000ae13e3fd06](https://github.com/user-attachments/assets/8ceef852-8e3d-46b2-91cf-a1c55278df8c)
 
-![0491454cb24f18742b75d35f26c6d2c5](https://user-images.githubusercontent.com/17825804/221348367-1ad469b2-6918-44d3-b6e1-85e7f94bec39.jpg)
-
 ![RSH_Brows_10-min](https://github.com/user-attachments/assets/e2e33758-f223-4461-88c2-6d0660f96560)
 
 ![men_waxing](https://github.com/user-attachments/assets/cd8430e4-cfc7-49f1-b331-50e9b362cb11)

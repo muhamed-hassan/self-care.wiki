@@ -14,8 +14,6 @@ Shoes 👞 or sneakers 👟 can be tried inside the store.
 
 You have to know the [`size 📏 📐`](https://en.wikipedia.org/wiki/Clothing_sizes) of your underwear in advance because you are not allowed to try it before buying it besides the socks 🧦.
 
-Watch out 🛡 ⚠ for such bad examples ❌ of underwear 🩲 👙 of [faggots ❌](https://github.com/muhamed-hassan/self-care/wiki/Bad-examples-of-underwear-for-faggots) and [whores ❌](https://github.com/muhamed-hassan/self-care/wiki/Bad-examples-of-underwear-for-whores).
-
 As a male ♂️, your [hair](https://github.com/muhamed-hassan/self-care/wiki/Hair-trimming) and [beard](https://github.com/muhamed-hassan/self-care/wiki/Beard-shaving) should be well cut ✅ not as [countryside savage dogs ❌](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-faggots).
 
 As a female ♀️, your hair should be [well tied up ✅](https://github.com/muhamed-hassan/self-care/wiki/women-clothes#hair-care) even if you're wearing a veil not as [countryside savage dogs ❌](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-fake-women).
@@ -64,9 +62,10 @@ You can use [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) via yo
 ***
 ***
 
-### Suggested home clothes:
+# Suggested home clothes:
 
 * [men 👦 ♂️](https://github.com/muhamed-hassan/self-care/wiki/home-clothes-for-men) **=> Samples to be followed if you liked them**
+
 * [women 👧 ♀️](https://github.com/muhamed-hassan/self-care/wiki/home-clothes-for-women) **=> Samples to be followed if you liked them**
 
 ***
@@ -74,4 +73,7 @@ You can use [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) via yo
 
 # Warning ⚠:
 
-[Be aware of nomadic clothes ☠ 💩 🏳️‍🌈 🛡 🚫 ❌](https://github.com/muhamed-hassan/self-care/wiki/nomadic-clothes)
+* [Nomadic clothes ☠ 💩 🏳️‍🌈 🛡 🚫 ❌](https://github.com/muhamed-hassan/self-care/wiki/nomadic-clothes)
+
+* Underwear 🩲 👙 of [faggots ❌](https://github.com/muhamed-hassan/self-care/wiki/Bad-examples-of-underwear-for-faggots) and [whores ❌](https://github.com/muhamed-hassan/self-care/wiki/Bad-examples-of-underwear-for-whores)
+

@@ -18,7 +18,11 @@
 
 # Warm weather:
 
-![51wzr1UIUuL _AC_SX466_](https://github.com/user-attachments/assets/97167b14-d145-4b5e-ba2a-d3126dc85e3e)
+![l_20232-w39605z8-dcy_u](https://github.com/user-attachments/assets/9e874660-db77-4962-8247-0062c07053f5)
+
+![l_20232-w39605z8-f7s_u](https://github.com/user-attachments/assets/82b5b32b-a0a3-468f-abb8-7517c2a0cf12)
+
+![l_20232-w39605z8-lac_u](https://github.com/user-attachments/assets/8e7248a4-1d91-4483-8e7a-fd91c4704b3a)
 
 ***
 ***

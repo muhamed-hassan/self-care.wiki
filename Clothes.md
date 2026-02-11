@@ -4,7 +4,7 @@ Buy your own clothes via [cash 💶](https://en.wikipedia.org/wiki/Cash) or [ban
 * [men 👦 ♂️](https://github.com/muhamed-hassan/self-care/wiki/men-clothes) **=> Samples to be followed if you liked them**
 * [women 👧 ♀️](https://github.com/muhamed-hassan/self-care/wiki/women-clothes) **=> Samples to be followed if you liked them**
 
-**Not ❌ ⛔ 🚫 🛡 ⚠ 🔥 🚨** the _clothes of [whores](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-fagots) or [gays](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-fake-women) as tight and torn ones and too wide clothes that makes you feel [humiliated](https://en.wikipedia.org/wiki/Humiliation) and uncomfortable_ 🤢 🤡 💩 🐷 ☠ because it belongs to [uneducated peoples](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents).
+**Not ❌ ⛔ 🚫 🛡 ⚠ 🔥 🚨** the _clothes of [whores](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-faggots) or [gays](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-fake-women) as tight and torn ones and too wide clothes that makes you feel [humiliated](https://en.wikipedia.org/wiki/Humiliation) and uncomfortable_ 🤢 🤡 💩 🐷 ☠ because it belongs to [uneducated peoples](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents).
 
 Also select **suitable colors** not the `repulsive colors ❌` of countryside savage dogs to avoid embarrassing yourself. As choosing `red clothes ❌` for instance for your entire body.
 
@@ -16,7 +16,7 @@ You have to know the [`size 📏 📐`](https://en.wikipedia.org/wiki/Clothing_s
 
 Watch out 🛡 ⚠ for such bad examples ❌ of underwear 🩲 👙 of [faggots ❌](https://github.com/muhamed-hassan/self-care/wiki/Bad-examples-of-underwear-for-faggots) and [whores ❌](https://github.com/muhamed-hassan/self-care/wiki/Bad-examples-of-underwear-for-whores).
 
-As a male ♂️, your [hair](https://github.com/muhamed-hassan/self-care/wiki/Hair-trimming) and [beard](https://github.com/muhamed-hassan/self-care/wiki/Beard-shaving) should be well cut ✅ not as [countryside savage dogs ❌](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-fagots).
+As a male ♂️, your [hair](https://github.com/muhamed-hassan/self-care/wiki/Hair-trimming) and [beard](https://github.com/muhamed-hassan/self-care/wiki/Beard-shaving) should be well cut ✅ not as [countryside savage dogs ❌](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-faggots).
 
 As a female ♀️, your hair should be [well tied up ✅](https://github.com/muhamed-hassan/self-care/wiki/women-clothes#hair-care) even if you're wearing a veil not as [countryside savage dogs ❌](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-fake-women).
 

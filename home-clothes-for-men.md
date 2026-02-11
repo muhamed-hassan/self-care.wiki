@@ -18,7 +18,9 @@
 
 # Warm weather:
 
-![81+O6GnEKyL _AC_SX522_](https://github.com/user-attachments/assets/c519b893-1c12-4aec-9e98-a1ed6d409e82)
+![atlantic-longsleeveshirt-quickdry-men-charcoal_1920x1920](https://github.com/user-attachments/assets/1f38300c-1e30-45c2-bb0d-e982077c3687)
+
+![atlantic-longsleeveshirt-quickdry-men-grey_1920x1920](https://github.com/user-attachments/assets/84ac1d70-3c96-420d-a823-95812a1f9c66)
 
 ![61xagX5CAPL _AC_SX569_](https://github.com/user-attachments/assets/6db98cfb-a421-4d8e-8404-aeb5a9800744)
 

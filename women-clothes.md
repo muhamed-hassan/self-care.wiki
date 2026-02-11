@@ -105,7 +105,7 @@ It's recommended to follow this [`guide`](https://github.com/muhamed-hassan/self
 
 ![whitesneakers-2048px-4187](https://user-images.githubusercontent.com/17825804/220280927-f11cceaf-bbc3-4ebe-83e1-571c54f73a91.jpg)
 
-![l_20222-w2g431z8-k00_a](https://user-images.githubusercontent.com/17825804/220281460-1497a7ae-cd29-4fe6-b7ee-61245287c3b9.png)
+![33155_right_feed1000](https://github.com/user-attachments/assets/d4a4a739-1564-40cf-bd1b-a8ba5f7a5fb3)
 
 ***
 

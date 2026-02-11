@@ -1,5 +1,3 @@
-# Be aware of nomadic clothes ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌:
-
 ![3y81FS3XIcia2mviIkn1jX9YeQe2u0JM3ZAgr89x](https://github.com/user-attachments/assets/82d59658-4695-4b79-acc3-dc4641c253b7)
 
 ![1015](https://github.com/user-attachments/assets/a4a48177-b12f-44da-8872-60c2093f1529)

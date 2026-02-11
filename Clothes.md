@@ -12,7 +12,7 @@ Also select **suitable colors** not the `repulsive colors ❌` of countryside sa
 
 Shoes 👞 or sneakers 👟 can be tried inside the store.
 
-You have to know the [`size 📏 📐`](https://en.wikipedia.org/wiki/Clothing_sizes) of your underwear in advance because you are not allowed to try it before buying it besides the [socks 🧦](https://en.wikipedia.org/wiki/Sock).
+You have to know the [`size 📏 📐`](https://en.wikipedia.org/wiki/Clothing_sizes) of your underwear in advance because you are not allowed to try it before buying it besides the socks 🧦.
 
 Watch out 🛡 ⚠ for such bad examples ❌ of underwear 🩲 👙 of [faggots ❌](https://github.com/muhamed-hassan/self-care/wiki/Bad-examples-of-underwear-for-faggots) and [whores ❌](https://github.com/muhamed-hassan/self-care/wiki/Bad-examples-of-underwear-for-whores).
 

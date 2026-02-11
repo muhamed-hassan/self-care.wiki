@@ -1,4 +1,4 @@
-![9](https://github.com/user-attachments/assets/434fb886-4410-4ecc-a269-3ea383333118)
+![b492edcb96a95079c748ce9358a69709](https://github.com/user-attachments/assets/44068d38-750a-4c12-8a74-cc10b4c1c36f)
 
 ![business-unterhemd-ohne-arm-berlin-wei](https://github.com/user-attachments/assets/501ee53d-4f84-4183-8710-8d2c13cf863d)
 

@@ -22,7 +22,9 @@
 
 ![atlantic-longsleeveshirt-quickdry-men-grey_1920x1920](https://github.com/user-attachments/assets/84ac1d70-3c96-420d-a823-95812a1f9c66)
 
-![61xagX5CAPL _AC_SX569_](https://github.com/user-attachments/assets/6db98cfb-a421-4d8e-8404-aeb5a9800744)
+![28540311r_1](https://github.com/user-attachments/assets/00b5bf26-95ff-4238-85c7-cf00410b5aef)
+
+![f84a96e5b6f2492d8dc6b11018b564d0](https://github.com/user-attachments/assets/b0404b89-b995-42e5-9cec-74a12384a1b4)
 
 ***
 ***

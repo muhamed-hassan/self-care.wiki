@@ -10,6 +10,10 @@
 
 ![81H9KReh9YL _AC_SX569_](https://github.com/user-attachments/assets/31f1cc86-801a-426e-bab7-f65039a13c29)
 
+![211018CommunityClothing1655_Portrait_0aeef83e-6895-466f-a884-c7edb101e1d6_1200x](https://github.com/user-attachments/assets/c1e0bb9f-5389-48d4-8d20-75ad35d097f4)
+
+![W25SWCA05BR_1](https://github.com/user-attachments/assets/357ad85e-4a8e-4733-a5a7-57345f0a7605)
+
 ***
 
 # Warm weather:

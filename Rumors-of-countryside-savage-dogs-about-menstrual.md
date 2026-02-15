@@ -26,7 +26,7 @@
       - pregnancy-vacation type
       - child-care-vacation type
 
-* Lesbian doings 🌍 🔞 💋 💘 💟 😻 ☠️
+* Lesbian doings 🌍 🏳️‍🌈 🔞 💋 💘 💟 😻 ☠️
   - having alcoholic drinks 🍻
   - dancing in night clubs 💃
   - [smoking 🚬](https://github.com/muhamed-hassan/self-care/wiki/Lesbian-smokers)

@@ -26,6 +26,11 @@
       - pregnancy-vacation type
       - child-care-vacation type
 
+* Lesbian doings 🌍 🔞 💋 💘 💟 😻 ☠️
+  - having alcoholic drinks 🍻
+  - dancing in night clubs 💃
+  - smoking 🚬
+
 ***
 
 # [How to be a whore for beginners ???!!! ☠ 💩 🤪 🤡](https://github.com/muhamed-hassan/self-care/wiki/How-to-be-a-whore-for-beginners)

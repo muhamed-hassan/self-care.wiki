@@ -20,6 +20,12 @@
 
 # [Scandals of feminism](https://github.com/muhamed-hassan/self-care/wiki/Scandals-of-feminism)
 
+* [Pregnants at office](https://github.com/muhamed-hassan/self-care/wiki/Pregnants-at-office)
+  - Why they can not take a proper pregnancy vacation till giving birth, then a proper child care vacation 🌍 ⁉️
+    - Regardless this kind of vacations shall be a paid vacation by type across the globe that is made by the local parliament 🌍 ⁉️
+      - pregnancy-vacation type
+      - child-care-vacation type
+
 ***
 
 # [How to be a whore for beginners ???!!! ☠ 💩 🤪 🤡](https://github.com/muhamed-hassan/self-care/wiki/How-to-be-a-whore-for-beginners)

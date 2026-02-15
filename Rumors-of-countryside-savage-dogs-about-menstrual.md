@@ -27,7 +27,7 @@
       - child-care-vacation type
 
 * Lesbian doings 🌍 🏳️‍🌈 🔞 💋 💘 💟 😻 ☠️
-  - having alcoholic drinks 🍻
+  - [having alcoholic drinks 🍻](https://github.com/muhamed-hassan/self-care/wiki/Lesbians-having-alcoholic-drinks)
   - dancing in night clubs 💃
   - [smoking 🚬](https://github.com/muhamed-hassan/self-care/wiki/Lesbian-smokers)
 

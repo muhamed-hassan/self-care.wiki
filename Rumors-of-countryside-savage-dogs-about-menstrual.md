@@ -29,7 +29,7 @@
 * Lesbian doings 🌍 🔞 💋 💘 💟 😻 ☠️
   - having alcoholic drinks 🍻
   - dancing in night clubs 💃
-  - smoking 🚬
+  - [smoking 🚬](https://github.com/muhamed-hassan/self-care/wiki/Lesbian-smokers)
 
 ***
 

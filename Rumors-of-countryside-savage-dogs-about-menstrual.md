@@ -30,6 +30,7 @@
   - [having alcoholic drinks 🍻](https://github.com/muhamed-hassan/self-care/wiki/Lesbians-having-alcoholic-drinks)
   - [dancing in night clubs 💃](https://github.com/muhamed-hassan/self-care/wiki/Lesbians-dancing-in-night-clubs)
   - [smoking 🚬](https://github.com/muhamed-hassan/self-care/wiki/Lesbian-smokers)
+  - [Intentional rumors about mandating giving birth ⁉️](https://github.com/muhamed-hassan/self-care/wiki/Infertility)
 
 ***
 

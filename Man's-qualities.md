@@ -1,5 +1,7 @@
 The proper period ✅ of buying a flat plus its preparation is **`5 years`** after graduation, not as the case globally 🌍 due to the [terrorism of countryside savage dogs ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌ and their fake money ☠](https://github.com/muhamed-hassan/safe_planet/wiki/mercenaries-of-private%E2%80%90sector). Besides having a proper balance ✅ in your bank account 💰.
 
+You can consider the proper age ✅ is 25 till 30 to start looking for a wife after preparing the marriage-flat 🌍.
+
 ***
 
 # Questions to be asked via a counselor:

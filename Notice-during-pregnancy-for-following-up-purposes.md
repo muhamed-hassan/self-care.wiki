@@ -33,6 +33,8 @@ On giving birth, you have to call the [ambulance](https://en.wikipedia.org/wiki/
 
 # [Rumors of countryside savage dogs:](https://github.com/muhamed-hassan/self-care/wiki/Rumors-of-countryside-savage-dogs-about-pregnancy)
 
+* [Countryside clothes during pregnancy](https://github.com/muhamed-hassan/self-care/wiki/Countryside-clothes-during-pregnancy)
+
 * There is no fucken special food that can be eaten during pregnancy. Those women are considered [whores](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-fake-women).
 
 * Peeing or pooping on the bed.

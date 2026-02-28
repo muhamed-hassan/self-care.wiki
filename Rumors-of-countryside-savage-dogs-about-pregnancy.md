@@ -1,3 +1,5 @@
+![pregnancy-guide-blog](https://github.com/user-attachments/assets/f34435bb-1f66-49ee-a22b-0d237a9536e5)
+
 ![What-to-eat-while-pregnant-1024x853-2](https://github.com/user-attachments/assets/d7f412d2-8d91-4331-a3b2-ba6a0c521a4a)
 
 ![9cc9787b8d71affe67efa85086275c80](https://github.com/user-attachments/assets/c4a619a9-3c28-49f5-89a6-ecb8f89a6616)

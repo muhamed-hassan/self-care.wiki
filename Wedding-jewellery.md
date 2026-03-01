@@ -27,3 +27,21 @@
 ![double-hoop-earrings-in-9ct-yellow-gold-wallace-bishop-2_c2c940e8-5138-4c18](https://github.com/user-attachments/assets/c32d2c2c-73f0-4ffd-86ff-6f15127638c5)
 
 ***
+
+![K77608s](https://github.com/user-attachments/assets/6b596c15-8184-48db-97f0-9dd77a6fc58c)
+
+![Shot6_137_2102c889-60e5-45b3-a552-b677a01c91f2_1250x](https://github.com/user-attachments/assets/01897d18-c6c8-478c-9ba8-0faa0479bcb5)
+
+![Wave-Earrings](https://github.com/user-attachments/assets/1a5b5758-fd5e-44d7-9c16-6276e5fc4e7a)
+
+![bohomoon-cruise-beaded-bracelet-waterproof-tarnish-free-stainless-bracelets-1168584069_1000x](https://github.com/user-attachments/assets/82a78d19-6816-4ccb-8fe0-58b1d60b5f8d)
+
+![bohomoon-goddess-necklace-waterproof-tarnish-free-stainless-steel-necklaces-36267289215153_1000x](https://github.com/user-attachments/assets/d263ccca-5ebe-4428-869c-080bd24ee932)
+
+![calla-gold-twisted-chain-necklace-835314](https://github.com/user-attachments/assets/2b878103-0dac-474c-8556-80be5cd73579)
+
+![DomeFigureRings](https://github.com/user-attachments/assets/b19bc991-581e-4f51-b945-0c8452e72388)
+
+![Gold_Medium_Hoop_Earrings](https://github.com/user-attachments/assets/a797b746-975b-41b6-af84-7bf349db689d)
+
+![How_to_Style_Bracelets_shiels_5](https://github.com/user-attachments/assets/9fb738eb-0c2e-4044-8bb4-8fab350fa979)

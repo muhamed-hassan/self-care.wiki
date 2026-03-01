@@ -4,9 +4,15 @@
 
 ![49562701957_6d627a157a_k](https://github.com/user-attachments/assets/127719cd-4a82-4ce5-a1a3-bc145f4bd404)
 
+![top-view-table-full-sweet-delicious-desserts-cupcakes-donuts-panna-cotta-desserts-candy-pops-tiramisu](https://github.com/user-attachments/assets/76afa48c-b414-4f3c-8f73-7cd3da584d37)
+
+![image_2198a5ca-f26a-49bc-8125-2daf83076008_1200x1200](https://github.com/user-attachments/assets/93b13dbd-0655-4987-812c-0d719cbcc69d)
+
 ![Stylish-Wine-Colored-Winter-Wedding-Photo_4276](https://github.com/user-attachments/assets/1bc6eb8e-be66-4d24-98d8-eec5ceb06e37)
 
 ![Two-sisters-vineyard-niagara-on-the-lake-wine-cellar-wedding](https://github.com/user-attachments/assets/42c9b264-32aa-4193-afed-5c03a6bee421)
+
+![wedding-dessert-table-ideas-paulina-weddings-primary](https://github.com/user-attachments/assets/fd8769d1-819e-4855-bf62-ae8604abfeb4)
 
 ![Stone-Tower-Winery-172902](https://github.com/user-attachments/assets/7ed16cec-4203-4661-bdcb-47ed1818f268)
 

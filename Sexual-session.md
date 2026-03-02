@@ -29,9 +29,9 @@
 
 * Is not allowed 🛡 🚫 ⛔ during:
   - the beginning of [pregnancy](https://en.wikipedia.org/wiki/Pregnancy) till a couple of weeks after giving birth AKA the stabilization of the [vagina](https://en.wikipedia.org/wiki/Female_reproductive_system).
-    - you have to leave the bed for her during that period.
+    - you have to leave the bed for her during that period. **`(It's better to leave the entire room for her)`**
   - the [menstruation](https://github.com/muhamed-hassan/self-care/wiki/Menstrual-Hygiene) of [female ♀️](https://en.wikipedia.org/wiki/Female) because it'll hurt 🤢 🤒 🤧 🤮 both of you.
-    - you have to leave the bed for her till her menstruation ends.
+    - you have to leave the bed for her till her menstruation ends. **`(It's better to leave the entire room for her)`**
     - note that menstruation has no visual signs as [countryside savage dogs claim](https://github.com/muhamed-hassan/self-care/wiki/Fake-claims-about-menstruation), so wait your wife till she let you know.
     - > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 222 ) And they ask you about menstruation. Say, "It is harm, so keep away from wives during menstruation. And do not approach them until they are pure. And when they have purified themselves, then come to them from where Allah has ordained for you. Indeed, Allah loves those who are constantly repentant and loves those who purify themselves."` [Sura Al-Baqara - Aya 222]
 

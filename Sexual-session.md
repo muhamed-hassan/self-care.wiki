@@ -28,7 +28,7 @@
 * [Penis](https://en.wikipedia.org/wiki/Human_penis) into [vagina](https://en.wikipedia.org/wiki/Female_reproductive_system) to avoid 🛡 sexual diseases ([Gonorrhea](https://en.wikipedia.org/wiki/Gonorrhea), [Scabies](https://en.wikipedia.org/wiki/Scabies), [Syphilis](https://en.wikipedia.org/wiki/Syphilis), [AIDS](https://en.wikipedia.org/wiki/HIV/AIDS), ... etc) with warm shower 🚿 after each session **ALONE** to avoid 🛡 bacterial [infection 🤮 🤢 🤒](https://en.wikipedia.org/wiki/Infection).
 
 * Is not allowed 🛡 🚫 ⛔ during:
-  - the beginning of [pregnancy](https://en.wikipedia.org/wiki/Pregnancy) till a couple of weeks after birth AKA the stabilization of the [vagina](https://en.wikipedia.org/wiki/Female_reproductive_system).
+  - the beginning of [pregnancy](https://en.wikipedia.org/wiki/Pregnancy) till a couple of weeks after giving birth AKA the stabilization of the [vagina](https://en.wikipedia.org/wiki/Female_reproductive_system).
   - the [menstruation](https://github.com/muhamed-hassan/self-care/wiki/Menstrual-Hygiene) of [female ♀️](https://en.wikipedia.org/wiki/Female) because it'll hurt 🤢 🤒 🤧 🤮 both of you.
     - you have to leave the bed for her till her menstruation ends.
     - note that menstruation has no visual signs as [countryside savage dogs claim](https://github.com/muhamed-hassan/self-care/wiki/Fake-claims-about-menstruation), so wait your wife till she let you know.

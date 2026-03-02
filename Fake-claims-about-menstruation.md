@@ -90,12 +90,9 @@
 
 ![6264_jackston_dress_blue_white_print_avalon__1895_MJ](https://github.com/user-attachments/assets/a60fa919-2559-46e8-b49f-009aaffd19db)
 
-![amaroso_10-05-23-733](https://github.com/user-attachments/assets/2e876b3d-0543-41d0-a6f3-faab91365d0c)
-
 ![BSE-11125-D_1_9549c5b9-5bda-47ae-b1f6-c45f46511582](https://github.com/user-attachments/assets/ae956613-41e4-43fa-9c7e-033babf581da)
 
 ![2fa71__multi-painterly-floral_4__57881](https://github.com/user-attachments/assets/d7499bf9-37d2-4088-b3b0-2dc59de94bfd)
 
-![172e8448-187a-45aa-903b-37118a487b8d](https://github.com/user-attachments/assets/c8c35e5f-3605-4eb1-88d3-0eeefba1337a)
 
 

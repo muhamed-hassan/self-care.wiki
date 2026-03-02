@@ -29,8 +29,10 @@
 
 * Is not allowed 🛡 🚫 ⛔ during:
   - the beginning of [pregnancy](https://en.wikipedia.org/wiki/Pregnancy) till a couple of weeks after birth AKA the stabilization of the [vagina](https://en.wikipedia.org/wiki/Female_reproductive_system).
-  - the [menstruation](https://github.com/muhamed-hassan/self-care/wiki/Menstrual-Hygiene) of [female ♀️](https://en.wikipedia.org/wiki/Female) because it'll hurt 🤢 🤒 🤧 🤮 both of them.
-    - > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 222 ) And they ask you about `[`menstruation`](https://en.wikipedia.org/wiki/Menstruation)`. Say, "It is harm, so keep away from wives during menstruation. And do not approach them until they are pure. And when they have purified themselves, then come to them from where Allah has ordained for you. Indeed, Allah loves those who are constantly repentant and loves those who purify themselves."` [Sura Al-Baqara - Aya 222]
+  - the [menstruation](https://github.com/muhamed-hassan/self-care/wiki/Menstrual-Hygiene) of [female ♀️](https://en.wikipedia.org/wiki/Female) because it'll hurt 🤢 🤒 🤧 🤮 both of you.
+    - you have to leave the bed for her till her menstruation ends.
+    - note that menstruation has no visual signs as countryside savage dogs claim, so wait your wife till she let you know.
+    - > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 222 ) And they ask you about menstruation. Say, "It is harm, so keep away from wives during menstruation. And do not approach them until they are pure. And when they have purified themselves, then come to them from where Allah has ordained for you. Indeed, Allah loves those who are constantly repentant and loves those who purify themselves."` [Sura Al-Baqara - Aya 222]
 
 * Those moves are not allowed because they're considered a [humiliation](https://en.wikipedia.org/wiki/Humiliation) to the [human-body](https://en.wikipedia.org/wiki/Human_body) and a sign of [domestic violence](https://en.wikipedia.org/wiki/Domestic_violence) ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌:
   - Touching ❌ or licking ❌ or squeezing ❌ or kissing ❌ the other one from the buttocks or anus or genitals or legs or chest by hand, because it means you're suffering from [homosexuality](https://en.wikipedia.org/wiki/Homosexuality)

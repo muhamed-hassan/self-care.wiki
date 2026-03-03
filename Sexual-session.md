@@ -30,6 +30,7 @@
 * Is not allowed 🛡 🚫 ⛔ during:
   - the beginning of [pregnancy](https://en.wikipedia.org/wiki/Pregnancy) till a couple of weeks after giving birth AKA the stabilization of the [vagina](https://en.wikipedia.org/wiki/Female_reproductive_system).
     - you have to leave the bed for her during that period. **`(It's better to leave the entire room for her)`**
+    - [rumors about having sex during pregnancy ❌ of countryside savage dogs.](https://github.com/muhamed-hassan/self-care/wiki/Sex-positions-during-pregnancy-of-countryside-savage-dogs)
   - the [menstruation](https://github.com/muhamed-hassan/self-care/wiki/Menstrual-Hygiene) of [female ♀️](https://en.wikipedia.org/wiki/Female) because it'll hurt 🤢 🤒 🤧 🤮 both of you.
     - you have to leave the bed for her till her menstruation ends. **`(It's better to leave the entire room for her)`**
     - note that menstruation has no visual signs as [countryside savage dogs claim](https://github.com/muhamed-hassan/self-care/wiki/Fake-claims-about-menstruation), so wait your wife till she let you know.

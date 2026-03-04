@@ -1,3 +1,9 @@
+"لَعنَ رسُولُ اللَّهِ ﷺ المُتَشبِّهين مِن الرِّجالِ بِالنساءِ، والمُتَشبِّهَات مِن النِّسَاءِ بِالرِّجالِ"
+
+"The Messenger of Allah (PBUH) cursed men who copy women and cursed women who copy men."
+
+***
+
 ![fashion-store-with-industrial-aesthetic-41qyopx1bf2s0xix](https://github.com/user-attachments/assets/4be71662-f384-4b06-ab07-60aa979ea383)
 
 Buy your own clothes via [cash 💶](https://en.wikipedia.org/wiki/Cash) or [bank card 💳](https://en.wikipedia.org/wiki/Bank_card) from the [clothes store 👕 🧦 👖 👚 👟 🧥 🧤 🧣](https://github.com/muhamed-hassan/self-care/wiki/Clothes-store):

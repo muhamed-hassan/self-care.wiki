@@ -42,6 +42,8 @@
 
 You can buy [carpets](https://github.com/muhamed-hassan/self-care/wiki/Carpets), [fans](https://github.com/muhamed-hassan/self-care/wiki/Fans) and [air conditioners](https://github.com/muhamed-hassan/self-care/wiki/Air-conditioners) based on your need according to your imaginary image about your future home.
 
+**Optional setup:** you can install [curtains](https://github.com/muhamed-hassan/self-care/wiki/Curtains).
+
 ***
 
 When you got a malfunctioning in clothes-washing-machine, fridge, ... etc. Then you have to go to the nearest **maintenance-center** related to the brand you have bought even if the warranty period is expired. 

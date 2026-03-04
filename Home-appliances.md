@@ -44,6 +44,8 @@
 
 You can buy [carpets](https://github.com/muhamed-hassan/self-care/wiki/Carpets), [fans](https://github.com/muhamed-hassan/self-care/wiki/Fans) and [air conditioners](https://github.com/muhamed-hassan/self-care/wiki/Air-conditioners) based on your need according to your imaginary image about your future home.
 
+**Optional setup:** you can install [curtains](https://github.com/muhamed-hassan/self-care/wiki/Curtains).
+
 Wife and husband ONLY without the intervention of any [mother fucker intruder](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents)
 
 ***

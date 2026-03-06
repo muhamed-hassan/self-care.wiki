@@ -72,3 +72,10 @@
 
 ![w1200_6be4_w1200_aed4_shutterstock_1185351841](https://github.com/user-attachments/assets/e132ad34-e2e8-4f97-82fe-5f2da4699b07)
 
+![c7ac1234-c372-453d-8b2d-47214ab87a76](https://github.com/user-attachments/assets/2139df87-391d-48bb-8a9f-d3799b583799)
+
+![quickest-to-fit](https://github.com/user-attachments/assets/f143b530-85ac-4120-9735-c833fecb26ea)
+
+![shutterstock_1302849463-scaled](https://github.com/user-attachments/assets/3ad935ca-52fd-412d-844d-14d5c541865a)
+
+![unnamed](https://github.com/user-attachments/assets/76e18a2a-0b85-4734-93a3-0d9f95530a62)

@@ -4,6 +4,10 @@ You can consider the proper age ✅ is 25 till 30 to start looking for a wife af
 
 ***
 
+It's better ✅ 🌍 to have a budget 💰 that let you bring a gift 🎁 from [the pastry 🍰](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Recommended-deserts).
+
+***
+
 # Questions to be asked via a counselor:
 
 * Checking the [signs of fagots ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-fagots) before letting him entering the home.

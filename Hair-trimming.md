@@ -2,6 +2,10 @@
 
 ***
 
+![b316463896dc58ea897530495e6d5084](https://github.com/user-attachments/assets/0a3fa81e-e8d1-4f58-a5d8-e3f0ba08363b)
+
+![Undercut-Classic-Haircut-Men](https://github.com/user-attachments/assets/85e77b2b-1bb2-4abb-b299-254b874b911a)
+
 # [Hairstyle:](https://en.wikipedia.org/wiki/Hairstyle)
 
 * [Trim your own hair](https://www.wikihow.life/Trim-Your-Own-Hair)

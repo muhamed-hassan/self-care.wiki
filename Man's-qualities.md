@@ -10,7 +10,7 @@ It's better ✅ 🌍 to have a budget 💰 that let you bring a gift 🎁 from [
 
 # Questions to be asked via a counselor:
 
-* Checking the [signs of fagots ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-fagots) before letting him entering the home.
+* Checking the [signs of faggots ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-faggots) before letting him entering the home.
 
 * What do you do for living AKA what is your job as your job name without violating the privacy of your work as working as an **`Accountant`**?
 

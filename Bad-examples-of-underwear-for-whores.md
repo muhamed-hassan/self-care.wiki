@@ -20,8 +20,6 @@
 
 ![250132_250163_R0017 -6](https://github.com/user-attachments/assets/af044a49-f2e8-469e-bb8e-51fc32a6a5f6)
 
-![levao-women-thongs-lace-underwear-tangas](https://github.com/user-attachments/assets/f7d83fed-d47e-49b3-a447-3f95a5e9aa1c)
-
 ![Moretta_T417_bianco_144](https://github.com/user-attachments/assets/dc5f9408-f676-4c0c-9b30-97d437e38a1d)
 
 ![rubinesa-komplet-2-czesciowy--109467](https://github.com/user-attachments/assets/a0617303-0112-4942-ac36-994a27b4bf19)

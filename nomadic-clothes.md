@@ -108,11 +108,7 @@
 
 ![il_fullxfull 3145522390_nptj](https://github.com/user-attachments/assets/0c96f167-fab3-40f1-906d-a4305a55ae36)
 
-![a30a2345](https://github.com/user-attachments/assets/203c67cf-7bff-4e07-b387-02e3c6633cef)
-
 ![black-bow-tie-149986](https://github.com/user-attachments/assets/f7a70a5b-5719-4fdd-9977-0c9f453b4777)
-
-![il_fullxfull 1629014104_7qfr](https://github.com/user-attachments/assets/2e74b6e8-90d5-4525-8749-94ada66140f0)
 
 ![il_fullxfull 4351253091_8uz1](https://github.com/user-attachments/assets/f99d6f7c-3364-4203-996e-4791183cba64)
 

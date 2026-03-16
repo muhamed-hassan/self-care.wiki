@@ -53,10 +53,6 @@ It's recommended to select cotton ones when buying shirts.
 
 ![74878_60900_44-4_1600x2500](https://github.com/user-attachments/assets/faa4c14b-684d-4f6c-98b1-e98246ca72b0)
 
-![s7-1277790_lifestyle](https://github.com/muhamed-hassan/self-care/assets/17825804/3ae012e0-f991-4690-aee5-920c8358e830)
-
-![30500504-6_sized_fba8bb26-4b3a-4a75-82fd-d6d19d73e8ea](https://github.com/user-attachments/assets/48a1f98f-4528-40df-8563-589c7ffaabfb)
-
 ***
 
 # Underwear (cotton ones):

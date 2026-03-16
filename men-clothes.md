@@ -35,6 +35,8 @@ It's recommended to select cotton ones when buying shirts.
 
 # Warm weather:
 
+## It's `better` to put the shirt outside your jeans:
+
 ![42638_GRMU_2048x](https://github.com/user-attachments/assets/bae25bee-278b-48bc-ae84-65542a392c8a)
 
 ![1045079_37259_7](https://github.com/user-attachments/assets/071b094f-acef-44a0-a7d2-82bcf8f91d33)

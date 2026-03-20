@@ -15,13 +15,11 @@ It's recommended to select cotton ones when buying shirts.
 
 ![3157fef3569aad79c8231c1ca7e643091df4b9de_xl-1](https://github.com/user-attachments/assets/d6cebfee-470f-4d14-8746-cafbc7c76819)
 
-![27586711r_1](https://github.com/user-attachments/assets/3c68d973-7e7a-4667-ad7c-0def11aa5b40)
-
 ![512m4L4-6IL _AC_UF894,1000_QL80_](https://user-images.githubusercontent.com/17825804/220279189-1e6394ce-3a1f-44e7-90f7-d524ffdb2c9d.jpg)
 
 ![002190714_FSTILL](https://github.com/user-attachments/assets/3ec8ee40-3d6b-4975-a055-15e2e1ca355c)
 
-![81WeB0PbldL _AC_SL1500_](https://github.com/user-attachments/assets/938cb362-015e-41fa-a78a-5ba0329d0ff4)
+![J6366_SU3494](https://github.com/user-attachments/assets/c1a88c99-1b43-4d1c-9f53-a34526439a4e)
 
 ![2189-ANTHRACITE-IM-MENS-COTTON-MOCK-NECK-JUMPER_1800x1800](https://github.com/user-attachments/assets/7f5a9450-c97a-4b6d-9ce0-69d4e54d1f3a)
 

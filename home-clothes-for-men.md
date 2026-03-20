@@ -1,11 +1,5 @@
 # Cold weather:
 
-![71k-bmyO1JL _AC_SY550_](https://github.com/user-attachments/assets/632ebc31-4005-4a81-873d-89f8aecf6e44)
-
-![717BzaRkYKL _AC_SX425_](https://github.com/user-attachments/assets/68c6a195-dc81-465c-91c7-4cda575803fa)
-
-![813XLNgnCiL _AC_SX425_](https://github.com/user-attachments/assets/9c19c590-0321-4785-bf3b-c4feb189a835)
-
 ![asket_zho-ma-gym_thumbnail](https://github.com/user-attachments/assets/d62ccc69-f906-439e-836e-65bb4cac6c6e)
 
 ![Men_sSweatshirt2026-W25SWCA13DOV_1](https://github.com/user-attachments/assets/ffb50c82-9f5b-495a-a352-5a8de7cb7574)

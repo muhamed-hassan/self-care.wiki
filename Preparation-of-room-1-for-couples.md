@@ -2,7 +2,7 @@
 
 ## Recommended [bed size](https://en.wikipedia.org/wiki/Bed_size), bed mattress, bed sheet is `KING`:
 
-![6360e60b690fec2b4e162fd3-hyprest-floral-bed-sheets-king-size-16](https://github.com/user-attachments/assets/1ad3e10f-9031-4a2d-b1f2-882cd0df15b4)
+![Banner-Image-12](https://github.com/user-attachments/assets/4ab14c32-acc5-4013-b797-4555ece2f882)
 
 ![AutherqueenbedwalnutWithstorageLS](https://github.com/user-attachments/assets/17164add-4f73-4058-bcf2-d57393c6bea1)
 

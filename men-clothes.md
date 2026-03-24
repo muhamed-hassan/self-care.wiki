@@ -13,8 +13,6 @@ It's recommended to select cotton ones when buying shirts.
 
 ![87010596_96_B](https://github.com/user-attachments/assets/0330a8b3-bba1-4124-b8f3-af05f562ecae)
 
-![3157fef3569aad79c8231c1ca7e643091df4b9de_xl-1](https://github.com/user-attachments/assets/d6cebfee-470f-4d14-8746-cafbc7c76819)
-
 ![512m4L4-6IL _AC_UF894,1000_QL80_](https://user-images.githubusercontent.com/17825804/220279189-1e6394ce-3a1f-44e7-90f7-d524ffdb2c9d.jpg)
 
 ![002190714_FSTILL](https://github.com/user-attachments/assets/3ec8ee40-3d6b-4975-a055-15e2e1ca355c)

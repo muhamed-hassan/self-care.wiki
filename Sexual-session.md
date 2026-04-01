@@ -62,6 +62,12 @@ Always keep yourself clean before and after for happy life to avoid fighting on 
 
 ***
 
+Leave the bed for her for 2 years after giving birth because she has to sleep with the baby till he/she grows up a bit and can leave him/her alone in a separate room.
+
+The routine of the sexual session will be the same, but you have to move the baby in another room during having the sex.
+
+***
+
 People, We are humans not fucken [demonic animals](https://youtu.be/2gwXDIiRmU8). Do not be like them 🛡 🚫 ⛔.
 
 **FYI:** Countryside savage dogs = [demonic animals](https://youtu.be/2gwXDIiRmU8)

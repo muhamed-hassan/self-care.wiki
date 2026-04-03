@@ -16,7 +16,8 @@
 
 ## Long sleeve t-shirt:
 
-![Russell-Athletic---Men_s-Dri-Power-Crewneck-Sweatshirt-_698HBM-QZB__01](https://github.com/user-attachments/assets/8d60a364-9d01-4e76-9b19-a8facc6f408f)
+
+
 
 ![812ZphrmKhL _AC_UY1000_](https://github.com/user-attachments/assets/4efe68d5-0930-4bf9-a143-0c4e6d0c122f)
 

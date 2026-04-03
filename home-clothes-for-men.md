@@ -1,8 +1,8 @@
 # Cold weather:
 
-![asket_zho-ma-gym_thumbnail](https://github.com/user-attachments/assets/d62ccc69-f906-439e-836e-65bb4cac6c6e)
+![ChatGPT_Image_Sep_18_2025_02_55_23_PM](https://github.com/user-attachments/assets/2b42fb42-f495-4017-9930-7a7eb79edd96)
 
-![211018CommunityClothing1655_Portrait_0aeef83e-6895-466f-a884-c7edb101e1d6_1200x](https://github.com/user-attachments/assets/c1e0bb9f-5389-48d4-8d20-75ad35d097f4)
+![MAC-ACE-Hooded-Sweatshirt-Gre-Heather-Front](https://github.com/user-attachments/assets/2905b3cd-76ec-4a86-995c-3697e9af1fe1)
 
 
 ***

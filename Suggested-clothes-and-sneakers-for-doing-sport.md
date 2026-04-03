@@ -34,7 +34,7 @@
 
 ***
 
-# Running shoes:
+# Running sneakers:
 
 ![P0](https://github.com/user-attachments/assets/de5774ba-3234-4a7a-aee8-02d4eacd5cde)
 

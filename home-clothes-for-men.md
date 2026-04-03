@@ -8,17 +8,15 @@
 
 ![W25SWCA05BR_1](https://github.com/user-attachments/assets/357ad85e-4a8e-4733-a5a7-57345f0a7605)
 
-***
-
-# Warm weather:
-
 ![atlantic-longsleeveshirt-quickdry-men-charcoal_1920x1920](https://github.com/user-attachments/assets/1f38300c-1e30-45c2-bb0d-e982077c3687)
 
 ![atlantic-longsleeveshirt-quickdry-men-grey_1920x1920](https://github.com/user-attachments/assets/84ac1d70-3c96-420d-a823-95812a1f9c66)
 
-![28540311r_1](https://github.com/user-attachments/assets/00b5bf26-95ff-4238-85c7-cf00410b5aef)
+***
 
-![f84a96e5b6f2492d8dc6b11018b564d0](https://github.com/user-attachments/assets/b0404b89-b995-42e5-9cec-74a12384a1b4)
+# Warm weather:
+
+![Regular_fit_Basic_tee-T-shirts-1010113-1073_Dark_Grey_Melange](https://github.com/user-attachments/assets/9f5a4703-1494-4481-94e0-18794ea1ac8f)
 
 ***
 ***

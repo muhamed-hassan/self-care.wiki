@@ -16,7 +16,9 @@
 
 ## Long sleeve t-shirt:
 
-![819-LightBlue-5-G2400LightBlueFlatFront3-1200W](https://github.com/user-attachments/assets/5e756fa0-4221-4083-8df9-37c77988ce2a)
+![Russell-Athletic---Men_s-Dri-Power-Crewneck-Sweatshirt-_698HBM-QZB__01](https://github.com/user-attachments/assets/8d60a364-9d01-4e76-9b19-a8facc6f408f)
+
+![812ZphrmKhL _AC_UY1000_](https://github.com/user-attachments/assets/4efe68d5-0930-4bf9-a143-0c4e6d0c122f)
 
 ## Hooded sweatshirts:
 

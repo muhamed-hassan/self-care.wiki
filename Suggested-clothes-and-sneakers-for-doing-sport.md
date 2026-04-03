@@ -8,6 +8,8 @@
 
 ![Regular_fit_Basic_tee-T-shirts-1010113-1073_Dark_Grey_Melange](https://github.com/user-attachments/assets/9f5a4703-1494-4481-94e0-18794ea1ac8f)
 
+![slim-fit-stretch-cotton-fitness-t-shirt](https://github.com/user-attachments/assets/64b001c2-1d78-472c-8a7a-b40aa334425d)
+
 ***
 
 # During cold weather:

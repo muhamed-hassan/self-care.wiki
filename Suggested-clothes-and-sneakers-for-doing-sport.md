@@ -8,10 +8,6 @@
 
 ![Regular_fit_Basic_tee-T-shirts-1010113-1073_Dark_Grey_Melange](https://github.com/user-attachments/assets/9f5a4703-1494-4481-94e0-18794ea1ac8f)
 
-## Cotton sporting sweatpants:
-
-![JC9575_01_laydown](https://github.com/user-attachments/assets/7920438c-031c-4947-a32b-09a8410dc3e9)
-
 ***
 
 # During cold weather:
@@ -25,6 +21,8 @@
 ![ChatGPT_Image_Sep_18_2025_02_55_23_PM](https://github.com/user-attachments/assets/2b42fb42-f495-4017-9930-7a7eb79edd96)
 
 ![MAC-ACE-Hooded-Sweatshirt-Gre-Heather-Front](https://github.com/user-attachments/assets/2905b3cd-76ec-4a86-995c-3697e9af1fe1)
+
+***
 
 ## Cotton sporting sweatpants:
 

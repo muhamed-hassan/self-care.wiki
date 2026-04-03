@@ -22,11 +22,9 @@
 
 ## Hooded sweatshirts:
 
-![Trefoil_Essentials_Hoodie_Black_IY4930_01_laydown](https://github.com/user-attachments/assets/a899210a-9929-4baa-90c5-e06444bacc4f)
+![ChatGPT_Image_Sep_18_2025_02_55_23_PM](https://github.com/user-attachments/assets/2b42fb42-f495-4017-9930-7a7eb79edd96)
 
-![Future_Icons_3-Stripes_Hoodie_Black_JD4838_01_laydown](https://github.com/user-attachments/assets/cf7da8ac-f9ba-47bf-b959-aa6589a7e1a5)
-
-![Trefoil_Essentials_Full-Zip_Hoodie_Black_IW5791_01_laydown](https://github.com/user-attachments/assets/706059b1-ef88-4145-978b-4614ba08d87c)
+![MAC-ACE-Hooded-Sweatshirt-Gre-Heather-Front](https://github.com/user-attachments/assets/2905b3cd-76ec-4a86-995c-3697e9af1fe1)
 
 ## Cotton sporting sweatpants:
 

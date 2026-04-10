@@ -21,7 +21,7 @@
   - is equipped with:
     - [Fridge](https://en.wikipedia.org/wiki/Refrigerator) => **You can clean it via dried cleaning rag not as countryside savage dogs do using running water, then it'll need an immediate maintenance if it's not shutdown completely**
     - [Cold water dispenser](https://github.com/muhamed-hassan/self-care/wiki/Cold-water-dispenser)
-    - [Gas stove](https://en.wikipedia.org/wiki/Gas_stove) [5 burners capacity]
+    - [Gas stove](https://github.com/muhamed-hassan/self-care/wiki/Gas-stove#family-class-5-burners-capacity) [5 burners capacity]
     - [Clothes washing machine](https://github.com/muhamed-hassan/self-care/wiki/Clothes-washing-machine)
     - [Food preparation table](https://github.com/muhamed-hassan/self-care/wiki/Food-preparation-table)
     - [Kitchenware](https://github.com/muhamed-hassan/self-care/wiki/Kitchenware)

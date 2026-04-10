@@ -18,8 +18,8 @@
     - [Fridge](https://en.wikipedia.org/wiki/Refrigerator) => **You can clean it via dried cleaning rag not as countryside savage dogs do using running water, then it'll need an immediate maintenance if it's not shutdown completely**
     - [Cold water dispenser](https://github.com/muhamed-hassan/self-care/wiki/Cold-water-dispenser)
     - You have 2 options for cooking based on your need:
-      - [Cooktop](https://en.wikipedia.org/wiki/Cooktop) [2 burners capacity] **`OR`**
-      - [Gas stove](https://en.wikipedia.org/wiki/Gas_stove) [3 burners capacity] 
+      - [Cooktop](https://github.com/muhamed-hassan/self-care/wiki/Gas-stove#option-2-2-burners-capacity-cooktop) [2 burners capacity] **`OR`**
+      - [Gas stove](https://github.com/muhamed-hassan/self-care/wiki/Gas-stove#option-1-3-burners-capacity-gas-stove-that-includes-an-oven) [3 burners capacity] 
     - [Clothes washing machine](https://github.com/muhamed-hassan/self-care/wiki/Clothes-washing-machine)
     - [Food preparation table](https://github.com/muhamed-hassan/self-care/wiki/Food-preparation-table)
     - [Kitchenware](https://github.com/muhamed-hassan/self-care/wiki/Kitchenware)

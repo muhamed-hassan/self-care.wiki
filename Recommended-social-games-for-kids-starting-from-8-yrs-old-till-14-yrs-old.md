@@ -1,5 +1,11 @@
 # Males ♂️: 
 
+![chess](https://github.com/user-attachments/assets/c5758006-984b-4d7b-8fdb-da521f5f1419)
+
+![monopoly board game](https://github.com/user-attachments/assets/3c337375-26ff-4379-886a-c5a577587ecd)
+
+![cards](https://github.com/user-attachments/assets/724ed427-ecd3-45b9-b8e7-6dc19681e326)
+
 ***
 
 # Females ♀️:

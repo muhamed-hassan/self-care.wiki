@@ -1,8 +1,8 @@
-# Males:
+# Males ♂️: 
 
 ***
 
-# Females:
+# Females ♀️:
 
 ![snakes and ladders board game](https://github.com/user-attachments/assets/b9d838aa-1664-4fc4-a396-5374fb3d5ed0)
 

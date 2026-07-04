@@ -44,6 +44,8 @@
 
 # [Recommended social games for kids starting from 8 yrs old till 14 yrs old](https://github.com/muhamed-hassan/self-care/wiki/Recommended-social-games-for-kids-starting-from-8-yrs-old-till-14-yrs-old)
 
+Social games are played between relatives during summer vacations. MUST be managed by adults wisely, to let the kids have a proper time for other activities. Note that the adults have to divide the kids into 2 groups by their gender as males and females. The males will play together into their own group and the females will do the same as well.
+
 ***
 
 # Note to both wives and husbands:

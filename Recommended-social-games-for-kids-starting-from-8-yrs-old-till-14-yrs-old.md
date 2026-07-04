@@ -4,7 +4,7 @@
 
 # Females ♀️:
 
-![snakes and ladders board game](https://github.com/user-attachments/assets/b9d838aa-1664-4fc4-a396-5374fb3d5ed0)
+![snakes and ladders board game](https://github.com/user-attachments/assets/8e8b8a0f-27f3-4062-ab28-8f6c3679b08d)
 
 ![ludo board game](https://github.com/user-attachments/assets/138a7012-647a-41d9-9e65-40c50d97a19f)
 

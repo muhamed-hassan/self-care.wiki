@@ -42,6 +42,8 @@
 
 * [Cartoons](https://github.com/muhamed-hassan/self-care/wiki/Recommended-cartoons-for-kids-from-4-years-old-to-10-years-old)
 
+# [Recommended social games for kids starting from 8 yrs old till 14 yrs old](https://github.com/muhamed-hassan/self-care/wiki/Recommended-social-games-for-kids-starting-from-8-yrs-old-till-14-yrs-old)
+
 ***
 
 # Note to both wives and husbands:

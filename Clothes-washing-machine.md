@@ -8,4 +8,14 @@
 
 # Laundry detergents:
 
+## Powder form:
+
 ![71b6QFkNGaL](https://github.com/user-attachments/assets/49a71587-9846-46d2-ad36-7c4313291f3b)
+
+## Liquid form:
+
+![fpc_80364747_master_preview](https://github.com/user-attachments/assets/8cd2166d-1c9d-40b7-9449-cdfd89141385)
+
+## Capsule form:
+
+![812i6f0kPaL](https://github.com/user-attachments/assets/e6455a01-26a9-4b3e-afab-69d38d75898f)

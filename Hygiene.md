@@ -23,7 +23,9 @@
   - [Beard shaving](https://github.com/muhamed-hassan/self-care/wiki/Beard-shaving)
   - [Hair trimming](https://github.com/muhamed-hassan/self-care/wiki/Hair-trimming)
 
-* [Healthy Breathing Habits](https://en.wikipedia.org/wiki/Breathing)
+* [How to refresh your energy weekly? 🔋](https://github.com/muhamed-hassan/self-care/wiki/How-to-refresh-your-energy-weekly%3F)
+
+* [Healthy breathing habits](https://en.wikipedia.org/wiki/Breathing)
   - [Improve your breathing](https://www.wikihow.com/Improve-Your-Breathing)
 
 * [How to set healthy boundaries to protect yourself without crossing the limits? 🧠 💪 🔋 💯](https://github.com/muhamed-hassan/self-care/wiki/How-to-set-healthy-boundaries-to-protect-yourself-without-crossing-the-limits%3F)

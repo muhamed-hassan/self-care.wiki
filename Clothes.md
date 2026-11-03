@@ -84,3 +84,5 @@ You can use [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) via yo
 * Underwear 🩲 👙 of [faggots ❌](https://github.com/muhamed-hassan/self-care/wiki/Bad-examples-of-underwear-for-faggots) and [whores ❌](https://github.com/muhamed-hassan/self-care/wiki/Bad-examples-of-underwear-for-whores)
 
 * [Respectful women do not dress as whores](https://github.com/muhamed-hassan/self-care/wiki/Respectful-women-do-not-dress-as-whores)
+
+* Transparent clothes ☠ 💩 🏳️‍🌈 🛡 🚫 ❌

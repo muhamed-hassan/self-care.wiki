@@ -85,4 +85,4 @@ You can use [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) via yo
 
 * [Respectful women do not dress as whores](https://github.com/muhamed-hassan/self-care/wiki/Respectful-women-do-not-dress-as-whores)
 
-* Transparent clothes ☠ 💩 🏳️‍🌈 🛡 🚫 ❌
+* [Transparent clothes ☠ 💩 🏳️‍🌈 🛡 🚫 ❌](https://github.com/muhamed-hassan/self-care/wiki/Transparent-clothes-in-corporates)

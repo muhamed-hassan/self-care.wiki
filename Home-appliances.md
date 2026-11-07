@@ -13,7 +13,7 @@
   - is empty and get equipped upon need AKA having kids 👶
 * [Living room](https://en.wikipedia.org/wiki/Living_room) 
   - is equipped with:
-    - [sofa](https://en.wikipedia.org/wiki/Couch) beside [desktop computer and small printer](https://github.com/muhamed-hassan/self-care/wiki/Computer-desk-sample)
+    - [sofa](https://github.com/muhamed-hassan/self-care/wiki/Sofa) beside [desktop computer and small printer](https://github.com/muhamed-hassan/self-care/wiki/Computer-desk-sample)
     - [iron table and iron](https://github.com/muhamed-hassan/self-care/wiki/iron-table-and-iron)
     - [shoes and sneakers cabinet](https://github.com/muhamed-hassan/self-care/wiki/Shoes-and-sneakers-cabinet)
     - [standalone mirror](https://github.com/muhamed-hassan/self-care/wiki/Standalone-mirror)
